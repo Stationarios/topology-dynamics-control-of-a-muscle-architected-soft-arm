@@ -75,7 +75,7 @@ Both papers provide plotted curves; a complete numerical time-series table was n
 
 ## Figure S8 curve recovery
 
-recover_s8.py uses a high-resolution render of SI p. 20, manual curve anchors, and linear axis calibration. It writes four reference TXT files and a check plot to recovered_reference_s8/.
+recover_reference.py uses a high-resolution render of SI p. 20, manual curve anchors, and linear axis calibration. It writes four reference TXT files and a check plot to reference/.
 
 | Coordinate | Pixel calibration |
 | --- | --- |
@@ -89,8 +89,46 @@ All four TXT files passed two-column format, finite-value, and increasing-time c
 
 ## Separate simulation and plotting
 
-- compute_squid.py reuses the original model settings and saves rod callbacks, pressure histories, and plotting parameters after integration. Metadata includes versions, inputs, source hashes, runtime, termination status, and position/velocity finite-value checks.
-- plot_squid.py loads trajectories and recovered references, then exports length and velocity figures and simulation TXT files.
+- compute.py reuses the original model settings and saves rod callbacks, pressure histories, and plotting parameters after integration. Metadata includes versions, inputs, source hashes, runtime, termination status, and position/velocity finite-value checks.
+- plot.py loads trajectories and recovered references, then exports length and velocity figures and simulation TXT files.
 - Files are written through temporary files followed by rename. Samples support post-processing; resuming integration requires a full-state checkpoint.
 
-Syntax and command-line checks passed. A three-frame synthetic trajectory passed loading, plotting, and TXT export checks; outputs are in .cache/plot-smoke-synthetic/. A baseline rerun is pending. See the [workflow](README.md) for commands.
+Syntax and command-line checks passed. A three-frame synthetic trajectory passed loading, plotting, and TXT export checks; outputs are in .cache/plot-smoke-synthetic/. See the [workflow](../cases/squid_tentacle/README.md) for commands.
+
+## 2026-12-06: Baseline rerun with separate plotting
+
+Run directory: `../runs/squid_tentacle/baseline-01/`. Compute log: `../runs/squid_tentacle/baseline-01/compute.log`.
+
+The run was moved into the case-based layout after completion. Existing metadata and log contents retain their original execution paths. Plotting was rerun successfully from the relocated observations using `cases/squid_tentacle/plot.py`; simulation was not repeated.
+
+Executed from the repository root:
+
+```powershell
+.\.venv\Scripts\python.exe reproduction/cases/squid_tentacle/compute.py --output reproduction/runs/squid_tentacle/baseline-01
+.\.venv\Scripts\python.exe reproduction/cases/squid_tentacle/plot.py --run reproduction/runs/squid_tentacle/baseline-01
+```
+
+The launch reused `D:\octopus_sim\.cache\numba-a` and `D:\octopus_sim\.cache\matplotlib` through environment variables. Both commands exited with code 0. The metadata records the source hashes and environment versions for this run.
+
+| Measure | Result |
+| --- | --- |
+| Initialization | 4.83 s |
+| Integration and observation save | 424.27 s |
+| Total recorded compute time | 429.10 s |
+| Steps completed | 63,999 |
+| Final integration time | 0.07999999999987986 s |
+| Recorded rods | 117 |
+| Samples per rod | 81 |
+| Sample time range | 0–79.9025 ms |
+| Position and velocity finite-value check | Passed |
+| Observation file size | 40,654,631 bytes |
+| Initial total tentacle length | 93.0023 mm |
+| Peak total tentacle length | 130.8479 mm at 59.9272 ms |
+| Last sampled length | 117.4127 mm |
+| Peak extension velocity | 2.2966 m/s at 41.9494 ms |
+| Minimum extension velocity | -0.9158 m/s |
+
+The integration timer includes observation serialization and the finite-value check. Sampling follows callback intervals, so the final recorded frame precedes the final integration time.
+
+The plotting process independently loaded `observations.pickle` and exported two PNGs, two SVGs, and two simulation TXT files into `plots/`. Both PNGs were inspected. The length rise, velocity peak, and subsequent recoil follow the present-method curves in SI Figure S8. The simulated recoil differs from the historical reference curves, as shown in that figure. Reference curves are the sparse manual digitizations documented above; no error metric was calculated in this run.
+

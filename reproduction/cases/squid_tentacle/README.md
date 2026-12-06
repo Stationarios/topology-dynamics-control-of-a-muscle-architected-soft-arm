@@ -1,0 +1,56 @@
+# SquidTentacle simulation and plotting
+
+Run the following commands from the repository root using the .venv environment.
+
+## Compute
+
+~~~powershell
+.\.venv\Scripts\python.exe reproduction/cases/squid_tentacle/compute.py --output reproduction/runs/squid_tentacle/baseline-01
+~~~
+
+--output specifies a new run directory. The script simulates 0.08 s using the original case's connection parameters and activation settings, then saves:
+
+| File | Contents |
+| --- | --- |
+| observations.pickle | Sampled callbacks for all rods, pressure histories, and plotting parameters |
+| metadata.json | Python and package versions, inputs, source SHA256 hashes, status, final time, and runtime |
+
+Trajectory data is written to a temporary file and renamed after writing. These samples support repeated post-processing; resuming integration requires a separate full-state checkpoint.
+
+## Plot
+
+~~~powershell
+.\.venv\Scripts\python.exe reproduction/cases/squid_tentacle/plot.py --run reproduction/runs/squid_tentacle/baseline-01
+~~~
+
+The script loads saved trajectories and reference curves, then exports length and velocity comparisons and two-column simulation TXT files to the run's plots/ directory.
+
+- --output PATH selects a plotting output directory.
+- --reference PATH selects the reference directory. The current script checks for the APPROXIMATE provenance marker.
+- Saved callbacks can also be used to generate videos.
+
+## Reference curves
+
+recover_reference.py converts manual pixel anchors from supplementary Figure S8 on page 20 into data coordinates and writes reference/:
+
+~~~powershell
+.\.venv\Scripts\python.exe reproduction/cases/squid_tentacle/recover_reference.py
+~~~
+
+Each file contains two whitespace-separated columns:
+
+| File | First column | Second column |
+| --- | --- | --- |
+| tentacle_length_vs_time_exp_Kier.txt | Time, ms | Experimental total tentacle length, mm |
+| tentacle_length_vs_time_sim_Kier.txt | Time, ms | Historical model total tentacle length, mm |
+| tentacle_velocity_vs_time_exp_Kier.txt | Time, ms | Experimental extension velocity relative to the base, m/s |
+| tentacle_velocity_vs_time_sim_Kier.txt | Time, ms | Historical model extension velocity relative to the base, m/s |
+
+The recovered curves use the figure's time coordinates and sparse manual anchors for approximate comparison. The script stores axis calibration and all anchors. recovery_check.png shows the extracted curves.
+
+## Execution record
+
+Syntax, command-line help, and plotting with a three-frame synthetic trajectory have been checked. Synthetic outputs are in .cache/plot-smoke-synthetic/. The baseline in ../../runs/squid_tentacle/baseline-01 completed integration, trajectory saving, and independent plotting. Recorded compute time was 429.10 s.
+
+See the [experiment log](../../reports/squid_tentacle.md) for parameters, errors, and literature sources.
+

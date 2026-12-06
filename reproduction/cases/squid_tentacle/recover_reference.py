@@ -1,6 +1,6 @@
 """Manual approximate digitization of SI p20 Fig S8; NOT original measurements.
 
-Pixel anchors refer to material_figures/si-s8-curves.png, cropped from a
+Pixel anchors refer to .cache/materials/figures/si-s8-curves.png, cropped from a
 3500-pixel-high render at (1700, 220, 2460, 1430). No fitted time shifts.
 Sparse anchors are intentional; do not infer original sample frequency.
 """
@@ -11,7 +11,7 @@ matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 
 ROOT = Path(__file__).resolve().parent
-OUT = ROOT / 'recovered_reference_s8'
+OUT = ROOT / 'reference'
 OUT.mkdir(exist_ok=True)
 # Approximate visible curve centers, selected manually. Overlapping curves
 # near the velocity peak are difficult to distinguish and carry extra uncertainty.

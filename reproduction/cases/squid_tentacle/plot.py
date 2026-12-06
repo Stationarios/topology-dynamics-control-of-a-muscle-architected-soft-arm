@@ -5,14 +5,14 @@ import os
 from pathlib import Path
 import pickle
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[3]
 os.environ.setdefault('MPLCONFIGDIR', str(ROOT / '.cache' / 'matplotlib'))
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--run', type=Path, required=True)
     parser.add_argument('--reference', type=Path,
-                        default=ROOT/'reproduction'/'recovered_reference_s8')
+                        default=Path(__file__).resolve().parent/'reference')
     parser.add_argument('--output', type=Path, help='Defaults to RUN/plots')
     args = parser.parse_args()
     run, reference = args.run.resolve(), args.reference.resolve()

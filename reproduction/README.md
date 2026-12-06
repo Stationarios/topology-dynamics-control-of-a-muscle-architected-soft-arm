@@ -1,55 +1,30 @@
-# SquidTentacle simulation and plotting
+# Reproduction workflows
 
-Run the following commands from the repository root using the .venv environment.
+Each case keeps its simulation, plotting, and reference tools together. Each run has its own data, metadata, log, and plots.
 
-## Compute
+```text
+reproduction/
+  cases/
+    squid_tentacle/
+      compute.py
+      plot.py
+      recover_reference.py
+      reference/
+      README.md
+  runs/
+    squid_tentacle/
+      baseline-01/
+        observations.pickle
+        metadata.json
+        compute.log
+        plots/
+  reports/
+    squid_tentacle.md
+```
 
-~~~powershell
-.\.venv\Scripts\python.exe reproduction/compute_squid.py --output reproduction/runs/squid-baseline-01
-~~~
+- [SquidTentacle workflow](cases/squid_tentacle/README.md)
+- [SquidTentacle experiment log](reports/squid_tentacle.md)
 
---output specifies a new run directory. The script simulates 0.08 s using the original case's connection parameters and activation settings, then saves:
+Run commands from the repository root. Add new cases under `cases/CASE_NAME/` and store their outputs under `runs/CASE_NAME/RUN_NAME/`. Shared utilities can be added when multiple cases need them.
 
-| File | Contents |
-| --- | --- |
-| observations.pickle | Sampled callbacks for all rods, pressure histories, and plotting parameters |
-| metadata.json | Python and package versions, inputs, source SHA256 hashes, status, final time, and runtime |
-
-Trajectory data is written to a temporary file and renamed after writing. These samples support repeated post-processing; resuming integration requires a separate full-state checkpoint.
-
-## Plot
-
-~~~powershell
-.\.venv\Scripts\python.exe reproduction/plot_squid.py --run reproduction/runs/squid-baseline-01
-~~~
-
-The script loads saved trajectories and reference curves, then exports length and velocity comparisons and two-column simulation TXT files to the run's plots/ directory.
-
-- --output PATH selects a plotting output directory.
-- --reference PATH selects the reference directory. The current script checks for the APPROXIMATE provenance marker.
-- Saved callbacks can also be used to generate videos.
-
-## Reference curves
-
-recover_s8.py converts manual pixel anchors from supplementary Figure S8 on page 20 into data coordinates and writes recovered_reference_s8/:
-
-~~~powershell
-.\.venv\Scripts\python.exe reproduction/recover_s8.py
-~~~
-
-Each file contains two whitespace-separated columns:
-
-| File | First column | Second column |
-| --- | --- | --- |
-| tentacle_length_vs_time_exp_Kier.txt | Time, ms | Experimental total tentacle length, mm |
-| tentacle_length_vs_time_sim_Kier.txt | Time, ms | Historical model total tentacle length, mm |
-| tentacle_velocity_vs_time_exp_Kier.txt | Time, ms | Experimental extension velocity relative to the base, m/s |
-| tentacle_velocity_vs_time_sim_Kier.txt | Time, ms | Historical model extension velocity relative to the base, m/s |
-
-The recovered curves use the figure's time coordinates and sparse manual anchors for approximate comparison. The script stores axis calibration and all anchors. recovery_check.png shows the extracted curves.
-
-## Execution record
-
-Syntax, command-line help, and plotting with a three-frame synthetic trajectory have been checked. Synthetic outputs are in .cache/plot-smoke-synthetic/. A baseline rerun is pending.
-
-See the [experiment log](BASELINE_REPORT.md) for parameters, errors, and literature sources.
+Paper PDFs are in `original_material/`. Extracted text and page images are in `.cache/materials/`.

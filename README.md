@@ -6,8 +6,8 @@ This repo aims to reproduce the work published as *Topology, dynamics and contro
 
 - [Paper](https://pmc.ncbi.nlm.nih.gov/articles/PMC11474103/)
 - [Cases and reference runtimes](Cases/README.md)
-- [SquidTentacle workflow](reproduction/README.md)
-- [Experiment log and data sources](reproduction/BASELINE_REPORT.md)
+- [SquidTentacle workflow](reproduction/cases/squid_tentacle/README.md)
+- [Experiment log and data sources](reproduction/reports/squid_tentacle.md)
 
 ## Repository structure
 
@@ -43,19 +43,19 @@ For video export, set Matplotlib's animation.ffmpeg_path to the path returned by
 Run these commands from the repository root:
 
 ~~~powershell
-.\.venv\Scripts\python.exe reproduction/compute_squid.py --output reproduction/runs/squid-baseline-01
-.\.venv\Scripts\python.exe reproduction/plot_squid.py --run reproduction/runs/squid-baseline-01
+.\.venv\Scripts\python.exe reproduction/cases/squid_tentacle/compute.py --output reproduction/runs/squid_tentacle/baseline-01
+.\.venv\Scripts\python.exe reproduction/cases/squid_tentacle/plot.py --run reproduction/runs/squid_tentacle/baseline-01
 ~~~
 
 The simulation script creates a new run directory and saves sampled trajectories, pressure histories, parameters, and metadata after integration. The plotting script loads these files and produces length and velocity comparisons and curve TXT files. Run the second command again to regenerate plots.
 
-Reference curves are manually digitized from supplementary Figure S8 and stored in reproduction/recovered_reference_s8/. Plot legends identify their source.
+Reference curves are manually digitized from supplementary Figure S8 and stored in reproduction/cases/squid_tentacle/reference/. Plot legends identify their source.
 
 ## Run other cases
 
 Change to the case directory and execute run_script.py with the virtual environment's Python interpreter. Case scripts use relative data paths. Some Figure3 cases run in the order Inject → Transport.
 
-Figure mappings are tracked in the [experiment log](reproduction/BASELINE_REPORT.md).
+Figure mappings are tracked in the [experiment log](reproduction/reports/squid_tentacle.md).
 
 ## Outputs
 
@@ -69,5 +69,6 @@ The repository's .gitignore includes NPZ, image, and log patterns. Include these
 ## Current status & progress
 
 Currently doing baseline tests to make sure the scripts work and to add and fix stuff to make things go smoothly.  
-The first SquidTentacle integration completed 63,999 steps over 0.08 s in about 9 min 52 s. The original entry point then stopped while reading a missing reference TXT. Simulation and plotting now have separate entry points. Synthetic plotting checks passed; a baseline rerun with the new scripts is pending.  
+The SquidTentacle baseline in reproduction/runs/squid_tentacle/baseline-01 completed 63,999 steps over 0.08 s, saved trajectories, and generated comparison plots. Recorded compute time was 429.10 s. See the experiment log for measured peaks and output details.
 Docs are also updated for more clarity.
+
