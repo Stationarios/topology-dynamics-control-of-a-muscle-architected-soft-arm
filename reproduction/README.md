@@ -1,55 +1,55 @@
-# SquidTentacle 计算与绘图
+# SquidTentacle simulation and plotting
 
-以下命令从仓库根目录执行，使用 `.venv` 环境。
+Run the following commands from the repository root using the .venv environment.
 
-## 计算
+## Compute
 
-```powershell
+~~~powershell
 .\.venv\Scripts\python.exe reproduction/compute_squid.py --output reproduction/runs/squid-baseline-01
-```
+~~~
 
-`--output` 指定一个新的运行目录。脚本按原算例的连接参数与激活设置计算 0.08 秒，随后保存：
+--output specifies a new run directory. The script simulates 0.08 s using the original case's connection parameters and activation settings, then saves:
 
-| 文件 | 内容 |
+| File | Contents |
 | --- | --- |
-| `observations.pickle` | 所有杆的采样回调、压力记录和绘图参数 |
-| `metadata.json` | Python 与依赖版本、输入参数、源码 SHA256、运行状态、终止时间和耗时 |
+| observations.pickle | Sampled callbacks for all rods, pressure histories, and plotting parameters |
+| metadata.json | Python and package versions, inputs, source SHA256 hashes, status, final time, and runtime |
 
-轨迹文件先写入临时文件，再重命名。采样轨迹用于重画结果，续算需另存完整仿真状态。
+Trajectory data is written to a temporary file and renamed after writing. These samples support repeated post-processing; resuming integration requires a separate full-state checkpoint.
 
-## 绘图
+## Plot
 
-```powershell
+~~~powershell
 .\.venv\Scripts\python.exe reproduction/plot_squid.py --run reproduction/runs/squid-baseline-01
-```
+~~~
 
-脚本加载已保存轨迹和参考曲线，生成长度、速度对照图以及本次模拟的两列 TXT。结果保存在运行目录 `plots/`。
+The script loads saved trajectories and reference curves, then exports length and velocity comparisons and two-column simulation TXT files to the run's plots/ directory.
 
-- `--output PATH`：指定绘图输出目录。
-- `--reference PATH`：指定参考曲线目录；当前脚本检查文件中的 `APPROXIMATE` 来源标记。
-- 视频可使用保存的回调数据另行生成。
+- --output PATH selects a plotting output directory.
+- --reference PATH selects the reference directory. The current script checks for the APPROXIMATE provenance marker.
+- Saved callbacks can also be used to generate videos.
 
-## 参考曲线
+## Reference curves
 
-`recover_s8.py` 将补充材料第20页 Figure S8 的人工像素锚点转换为坐标，输出到 `recovered_reference_s8/`：
+recover_s8.py converts manual pixel anchors from supplementary Figure S8 on page 20 into data coordinates and writes recovered_reference_s8/:
 
-```powershell
+~~~powershell
 .\.venv\Scripts\python.exe reproduction/recover_s8.py
-```
+~~~
 
-四个文件采用空白分隔的两列格式：
+Each file contains two whitespace-separated columns:
 
-| 文件 | 第一列 | 第二列 |
+| File | First column | Second column |
 | --- | --- | --- |
-| `tentacle_length_vs_time_exp_Kier.txt` | 时间 ms | 实验触腕总长 mm |
-| `tentacle_length_vs_time_sim_Kier.txt` | 时间 ms | 历史模型触腕总长 mm |
-| `tentacle_velocity_vs_time_exp_Kier.txt` | 时间 ms | 实验相对基部伸展速度 m/s |
-| `tentacle_velocity_vs_time_sim_Kier.txt` | 时间 ms | 历史模型相对基部伸展速度 m/s |
+| tentacle_length_vs_time_exp_Kier.txt | Time, ms | Experimental total tentacle length, mm |
+| tentacle_length_vs_time_sim_Kier.txt | Time, ms | Historical model total tentacle length, mm |
+| tentacle_velocity_vs_time_exp_Kier.txt | Time, ms | Experimental extension velocity relative to the base, m/s |
+| tentacle_velocity_vs_time_sim_Kier.txt | Time, ms | Historical model extension velocity relative to the base, m/s |
 
-恢复数据采用图上原有时间坐标，稀疏人工锚点用于近似对照。坐标标定和全部锚点保存在脚本中，`recovery_check.png` 用于检查提取结果。
+The recovered curves use the figure's time coordinates and sparse manual anchors for approximate comparison. The script stores axis calibration and all anchors. recovery_check.png shows the extracted curves.
 
-## 执行记录
+## Execution record
 
-语法编译、命令行帮助和三帧合成轨迹绘图检查已完成。合成测试位于 `.cache/plot-smoke-synthetic/`。真实基线重算待执行。
+Syntax, command-line help, and plotting with a three-frame synthetic trajectory have been checked. Synthetic outputs are in .cache/plot-smoke-synthetic/. A baseline rerun is pending.
 
-详细参数、报错和文献来源见[实验记录](BASELINE_REPORT.md)。
+See the [experiment log](BASELINE_REPORT.md) for parameters, errors, and literature sources.
