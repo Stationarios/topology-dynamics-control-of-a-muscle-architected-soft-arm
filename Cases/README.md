@@ -1,19 +1,20 @@
 # PyElastica Examples
 
+See the [root README](../README.md) for environment setup and the separate computation and plotting scripts. The list below gives case entry points and reference timings on a MacBook Pro M1.
+
 This directory contains scripts for the cases presented in the paper.
-Each case are stored in separate subdirectories, containing case descriptions, run file, and all other data/script necessary to run.
+Each case has a subdirectory containing its entry point and environment setup.
 
 ## Installing Requirements
-In order to run examples, you will need to install additional dependencies.
+Install the optional code-formatting tool from the repository root:
 
 ```bash
-pip install optional-requirements
+python -m pip install -r optional-requirements.txt
 ```
 
 ## Case Examples
 
-Some examples provide additional files or links to published paper for a complete description.
-Examples can serve as a starting template for customized usages.
+Each case sets its geometry, activation sequence, and output configuration in `set_environment.py` and `run_script.py`.
 
 * [Figure2c](./Figure2c)
     * __Purpose__: Run scripts for Figure 2c in the main text. 

@@ -212,7 +212,7 @@ sample_prog.py
 *.DS_Store
 
 # txt files
-*.txt
+# *.txt
 *.rtf
 
 # movie or video file formats

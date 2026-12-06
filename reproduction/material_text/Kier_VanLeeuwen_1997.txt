@@ -1,0 +1,1031 @@
+PAGE 1
+This study describes the kinematics of the tentacular strike
+in the squid Loligo pealei based on high-speed ciné recordings
+of prey capture. Previous studies of decapod cephalopods
+including the cuttleﬁsh Sepia officinalis (Holmes, 1940;
+Messenger, 1968, 1977; Sanders and Young, 1940; Wells,
+1958; Wilson, 1946), young sepioids (Boletzky, 1987) and
+loliginid squid (Chen et al. 1996; Fields, 1965; Hurley, 1976;
+Kier, 1982; LaRoe, 1971; Lee et al. 1994; Neill and Cullen,
+1974; Nicol and O’Dor, 1985) have provided descriptions of
+the sequence of prey-capture behaviour and the tentacle strike.
+A detailed kinematic analysis of the remarkable tentacular
+strike of decapods has not, however, been performed. In
+addition to providing the ﬁrst precise, quantitative description
+of the tentacular strike in decapod cephalopods, the kinematic
+results from the present study have been used in a separate
+study to test portions of a forward-dynamics model. In the
+forward-dynamics method, movements of body parts are
+calculated from a prescribed mechanical stress distribution, or
+a prescribed distribution of muscle activation. The model was
+used to predict the changing geometry, the pressure and stress
+distribution, and the velocity and kinetic energy distribution of
+the tentacle (van Leeuwen and Kier, 1997). The tentacular
+strike is of particular interest because support and movement
+in these appendages is provided by a complex three-
+dimensional array of musculature, termed a “muscular
+hydrostat” (Kier and Smith, 1985; Smith and Kier, 1989),
+rather than by the more commonly studied musculoskeletal
+systems. In addition, the muscular morphology (Kier, 1982),
+muscle ﬁbre ultrastructure (Kier, 1985), muscle ﬁbre
+biochemistry (Kier and Schachat, 1992; Kier, 1991) and
+muscle ﬁbre development (Kier, 1996) of the tentacles have
+been documented previously, and we are thus in a unique
+position to integrate these multiple levels of analysis in
+understanding the production of this specialized behaviour.
+Overview of prey-capture behaviour in loliginid squids
+Although the primary focus of the present study is the
+tentacular strike, it is useful to place the strike in the context
+of the typical sequence of prey-capture behaviour observed.
+Three sequential phases of prey capture by decapod
+cephalopods in the laboratory have been deﬁned: attention,
+positioning and strike (Messenger, 1968, 1977). The attention
+phase occurs when prey is introduced into the aquarium. The
+squid responds by rapidly turning the head so that the arms and
+tentacles project towards the prey and the eyes are directed
+forward. While maintaining the orientation of the arms and
+41The Journal of Experimental Biology 200, 41–53 (1997)
+Printed in Great Britain © The Company of Biologists Limited 1997
+JEB0620
+High-speed ciné recordings of prey capture by the squid
+Loligo pealei were used to analyze the kinematics of the
+rapid tentacular strike. The proximal portion of the
+tentacle, the stalk, elongates during the strike. The non-
+extensible distal portion of the tentacle, the club, contacts
+the prey and attaches using suckers. Seven sequences of
+prey capture ﬁlmed at 750 frames s-1 were analyzed frame
+by frame. The positions of the head, the tentacles and the
+prey were digitized, and the data were smoothed using
+quintic natural B-splines and the generalized cross-
+validation (GCV) criterion. During the strike, the animal
+swims forward at velocities ranging from 0.7–1.2 m s-1, and
+as the eight arms are ﬂared, the tentacular stalks elongate.
+Tentacular extension occurred in approximately 20–40 ms
+with peak strains in the tentacular stalk ranging from
+0.43–0.8. Peak longitudinal strain rates varied from
+23–45 s-1. Maximum extension velocities of the stalk were
+calculated to be over 2 m s -1 with peak accelerations of
+approximately 250 m s-2. Once the tentacular clubs have
+contacted the prey, the tentacular stalks are frequently
+observed to buckle.
+Key words: cephalopod, kinematics, prey capture, squid, tentacle,
+Loligo pealei.
+Summary
+Introduction
+A KINEMATIC ANALYSIS OF TENTACLE EXTENSION IN THE SQUID LOLIGO
+PEALEI
+WILLIAM M. KIER1,* AND JOHAN L. V AN LEEUWEN2,3
+1Department of Biology, CB 3280 Coker Hall, University of North Carolina, Chapel Hill, NC 27599-3280, USA,
+2Neuroregulation Group, Department of Physiology, Leiden University, Wassenaarseweg 62, PO Box 9604,
+NL-2300 RC Leiden, The Netherlands and 3Institute for Sport Science, Friedrich Schiller University,
+Seidelstraße20, D-07749 Jena, Germany
+Accepted 1 October 1996
+*e-mail: BILLKIER.WILSON@MHS.UNC.EDU.
+PAGE 2
+42
+tentacles towards the prey, the animal then turns so that its long
+axis is also pointed towards the prey. Changes in colouration
+frequently accompany this phase, which lasts for 0.5–2 s (Kier,
+1982).
+During the positioning phase, the squid swims directly
+towards the prey with the arms and tentacles held forward. The
+arms are held together in a tight cone-shaped arrangement
+enclosing the two tentacles, with the distal tip of the tentacular
+clubs protruding just beyond the arms. If the prey is moving,
+the animal keeps the tips of the arms and tentacles pointed at
+the prey by bending the arms and tentacles in the direction of
+prey movement, moving the head, and altering course. The
+duration of the positioning phase is variable (approximately
+1–4 s) and depends on the distance that the squid must swim
+to the prey (Kier, 1982).
+The ﬁnal phase of the attack, the strike, occurs as the animal
+continues to approach the prey. When the distal ends of the
+tentacles are approximately 4–6 cm from the prey (squid dorsal
+mantle length is 13–20 cm), the animal lunges forward, ﬂares
+the arms outwards, and rapidly elongates the tentacles. The
+tentacles are extended in a straight trajectory and reach the prey
+in as little as 20–30 ms (Kier, 1982). When the tentacles strike
+the prey, the prey is frequently pushed away from the squid,
+and the compressive force on the tentacular stalk causes it to
+buckle or become folded. The buckling disappears as the
+tentacles shorten, bringing the prey within reach of the arms.
+In addition to elongation, the tentacular stalks are frequently
+observed to twist around their long axes during the strike. This
+twisting or torsion is observed to occur in either a clockwise
+or anticlockwise direction. Torsion of the tentacular stalk may
+be important in orienting the club so that the suckered surface
+strikes the prey (Kier, 1982). The arms subdue and manipulate
+the prey into an appropriate position to be eaten. The tentacular
+clubs are released from the prey once it is enclosed in the arms,
+and the tentacles are not involved further in prey manipulation.
+In the present study, the position of the animal and the
+dimensional changes of the tentacles are analyzed in order to
+measure the body and tentacular velocities and accelerations,
+and the tentacular strain and strain rates.
+Materials and methods
+Experimental animals
+Specimens of the squid Loligo pealei Lesueur, 1821 were
+collected and maintained in the laboratory by the staff of the
+Marine Biomedical Institute, University of Texas Medical
+Branch at Galveston, TX, USA. The squid were captured
+offshore from a research vessel by attracting them to the
+surface using bright lights at night and lifting them onboard
+using dip nets. Special attention was given to minimizing
+handling during capture, transport to shore and transfer to
+closed seawater systems in the laboratory (temperature 19 °C,
+salinity 35 ‰). Detailed descriptions of the capture and
+transport methods, and the closed seawater systems can be
+found in Hanlon et al. (1978, 1983).
+High-speed photography
+A Redlake Industries HYCAM 16 mm high-speed ciné
+camera equipped with 1000 Hz dual LED timing lights was
+mounted above a large raceway tank (9.1 m long, 1.8 m wide,
+0.24 m deep) containing the squid. Lighting was provided by
+eight 300 W dichroic mirror bulbs mounted in two fan-cooled
+pallets. Penaeid shrimp were used as prey and were sutured to
+the end of a ﬁne wire so that they could be tethered on the
+bottom of the raceway in the centre of the camera ﬁeld. A grid
+(0.02 m spacing) large enough to ﬁll the entire camera ﬁeld was
+placed on the ﬂoor of the tank. For several days prior to
+ﬁlming, the lights were turned on, and the prey offered only in
+the centre of the camera ﬁeld. After 2 days of this conditioning
+routine, most squid in the tank would immediately gather
+around the camera ﬁeld when the lights were turned on. After
+watching the feeding for several days, it was possible to
+anticipate strikes on the prey by the squid so that the camera
+could be turned on and allowed to accelerate up to speed prior
+to the strike, yet not waste ﬁlm. Approximately 40 sequences
+of prey capture were ﬁlmed at 750 frames s-1 on Kodak Tri-X
+reversal ﬁlm. Although ﬁlming in a tank containing several
+animals was helpful in obtaining a large sample of prey-capture
+sequences, it precluded weighing and measuring the individual
+animals ﬁlmed.
+Frame-by-frame analysis and digitizing
+Seven prey-capture sequences were analyzed in detail for the
+present study. These sequences were chosen because they
+included, in the camera ﬁeld, a view of the head of the squid
+at the initiation of the strike. A view of the head was necessary
+in order to determine the location of the base of the tentacular
+stalks. An NAC DF16C 16 mm analysis projector was used to
+project images of single ciné frames onto a vertically oriented
+Numonics 2210 digitizing tablet interfaced with a
+microcomputer. The distance to the prey and the length of the
+tentacles were digitized using Sigma-Scan software (Jandel
+Scientiﬁc, Corte Madera, CA, USA). Since the tentacle base is
+enclosed in the arm array, it was necessary to use an external
+landmark for the position of the tentacle base. Based on
+dissection of preserved specimens, the anterior margin of the
+lens of the eye was determined to be at the same location along
+the longitudinal axis as the tentacle base and was easily
+observed (the bulge of the lens is obvious from above) in the
+prey-capture sequences. For each sequence, the club length
+was measured on those frames that showed the border between
+the club and stalk clearly, and this value was subtracted from
+the total length of the tentacle to calculate tentacular stalk
+length. We assume that the club length does not change during
+the strike. Since we were unable to weigh or measure
+individual animals at the time of the ﬁlming, animal size was
+measured as the width of the head at the position of the eyes
+for each ﬁlm sequence. The grid background was used for
+calibration. The timing-light marks on the ﬁlm edge were used
+to determine the actual frame rate and to compensate for any
+changes in frame rate as the ﬁlm was accelerated up to speed
+W. M. KIER AND J. L. VA NLEEUWEN
+PAGE 3
+43Squid tentacle kinematics
+at the beginning of a sequence. The elapsed time in 10 ms
+intervals from the ﬁrst frame of the sequence was noted on the
+appropriate frames of the sequence.
+The data were smoothed using quintic natural B-splines and
+the generalized cross-validation (GCV) criterion (Woltring,
+1986). Uncorrelated, additive noise in the data and essentially
+smooth underlying functions are assumed in this procedure.
+The noise may be non-stationary. For four out of seven
+sequences analyzed, this method was applied successfully. In
+three cases, the GCV criterion resulted in too low a smoothing
+parameter, probably caused by correlated errors in
+subsequently digitized frames. For these cases, we applied a
+value of 250 for the smoothing parameter (see Table 1). This
+value was in the range of values found with the GCV method
+for the other sequences. Velocities and accelerations were
+obtained by single and double differentiation of the smoothed
+curves.
+Results
+Kinematics of the tentacular strike
+The sequence with the highest measured tentacular strain
+rate (sequence 3) will be described in detail (head width at the
+eyes of this animal was 27 mm). Fig. 1 shows individual
+frames from the high-speed ciné sequence, and Fig. 2 is a plot
+of the data obtained by digitizing individual frames from this
+sequence. Fig. 2A is a plot of the distance from the base of the
+tentacles to the prey and includes both the raw data and a plot
+of the data after smoothing with the GCV criterion. The prey
+was essentially stationary during this period so this plot
+provides a reasonable measure of body displacement. Fig. 2C
+is a plot of the velocity derived from the smoothed distance-
+to-prey data and Fig. 2E is a plot of the acceleration. The
+beginning of the sequence is approximately 65 ms before the
+initiation of the tentacular strike. During this period, the animal
+accelerated as it approached the prey from a velocity of
+approximately 0.5 m s -1 to a maximum of 0.9 m s -1. The
+highest acceleration during the approach (approximately
+3 0ms-2) occurred immediately before the initiation of rapid
+tentacular extension. The velocity decreases rapidly (Fig. 2C
+and negative acceleration peak in Fig. 2E) when the tentacles
+strike the prey.
+Both the raw and the smoothed tentacle-length data are
+plotted in Fig. 2B, and the tentacle strain [strain, e=(l-l0)/l0,
+where l=instantaneous tentacle length and l0=initial tentacle
+length] and strain rate are plotted in Fig. 2D and Fig. 2F,
+respectively. During the approach to the prey prior to the strike,
+the tentacles ﬁrst elongate slowly (strain of 0.08 in 40 ms) and
+then shorten slightly. The tentacular strike is then initiated and
+involves an explosive and extremely rapid elongation of the
+tentacles in approximately 30 ms. The peak average
+longitudinal strain in the tentacular stalk during the strike was
+estimated to be 0.69. The peak strain rate of the stalk was
+estimated to be 45 s -1 with a peak velocity of 2.3 m s -1
+(Fig. 2C) and a peak acceleration of 250 m s -2 (Fig. 2E).
+The other prey-capture sequences analyzed were, in general,
+similar to sequence 3 described above. For comparison, a
+sequence of individual frames for sequence 4 (Fig. 3) and
+sequence 20 (Fig. 4) are provided together with plots of the
+digitized data and analyses for these sequences (Figs 5 and 6,
+respectively). Table 1 summarizes the results for the sequences
+analyzed. The maximum velocity of the animals as they
+approached the prey ranged from 0.77 to 1.19 m s -1. The
+amount of time elapsed between the initiation of tentacular
+extension and prey contact ranged from approximately 20 to
+40 ms. The range of maximum strains measured in the
+tentacular stalk was 0.43–0.80 with strain rates from 22.8 to
+45.4 s-1. Maximum extension velocities of the tentacles were
+calculated to range from approximately 1.75 to 2.5 m s -1 with
+accelerations of the club with respect to the tentacular base of
+150–250 m s-2.
+Additional observations concerning tentacular strike
+behaviour
+We observed several additional aspects of the tentacular strike
+that have not been described previously. As described above, the
+Table 1. Morphological and kinematic data from prey-capture sequences by Loligo pealei
+Head width* ± ltent lclub e.max vbpmax
+Sequence S.D. (mm) (mm) (mm) Smoothing ps emax (s-1) (ms -1)
+3 27.1±0.6 93.0 40.8 GCV 173 0.69 45.4 0.93
+4 31.0±0.5 130.0 48.5 Hand 250 0.58 27.4 0.97
+5 31.4±0.4 121.0 51.6 Hand 250 0.49 30.3 0.77
+6 31.3±0.5 121.0 50.1 GCV 370 0.62 22.8 0.80
+15 32.6±0.4 122.0 50.0 GCV 240 0.77 32.2 1.19
+20 31.6±0.3 123.0 48.0 GCV 327 0.43 23.9 0.90
+25 31.7±0.5 130.5 46.9 Hand 250 0.80 29.0 1.19
+Smoothing was carried out either by application of the generalized cross-validation criterion (GCV) or by prescribing the smoothing parameter
+(‘hand’, see Materials and methods).
+*Head width values are the mean of measurements made on 20 frames from each high-speed ciné sequence.
+Abbreviations: lclub = club length used in ﬁlm analysis; ltent = retracted tentacle length used in ﬁlm analysis; ps = smoothing parameter;
+vbpmax = maximum velocity of squid relative to prey; emax = maximum strain of tentacular stalk; e.max = maximum strain rate in longitudinal
+direction of tentacular stalk.
+PAGE 4
+44 W. M. K IER AND J. L. VA NLEEUWEN
+Fig. 1
+PAGE 5
+45Squid tentacle kinematics
+arms are ﬂared just prior to the initiation of the strike. The arm
+ﬂare involves a bending of the arms away from the tight cone-
+shaped arrangement in which they are held during the attention
+and positioning phases of prey capture. The bend is initiated at
+the terminal portions of the arms and proceeds proximally so
+that the arms ‘peel away’ from the cone. The ciné ﬁlms show
+that arm-pairs I, II and III are ﬂared prior to the strike, but arm-
+pair IV remains straight, aligned with the tentacular stalks during
+the entire elongation phase of the strike (Figs 1, 3, 4). In several
+sequences, the tentacles were deﬂected upon striking the prey.
+In these sequences, the tentacular stalks remained straight and
+were aligned along the length of arm-pair IV, and bending of the
+stalks was localized at the point that they extended beyond the
+arm pair (Fig. 7), suggesting that the arms provide stability and
+alignment to the tentacular stalks during the extension. Flaring
+of arm-pair IV occurs after elongation of the tentacles in a
+similar manner to that described above for the other arms.
+  
+100
+  
+110
+  
+120
+  
+130
+  
+140
+  
+150
+  
+160
+  
+170
+A
+ –1.0
+ –0.5
+  0
+  0.5
+  1.0
+  1.5
+  2.0
+  2.5
+C
+  90
+  95
+  100
+  105
+  110
+  115
+  120
+  125
+  130
+B
+ –0.1
+ 0
+  0.1
+  0.2
+  0.3
+  0.4
+  0.5
+  0.6
+  0.7
+D
+ –20
+ –10
+  0
+  10
+  20
+  30
+  40
+  50
+F
+ –400
+ –300
+ –200
+ –100
+  0
+  100
+  200
+  300
+E
+‘Raw’ data
+Smoothed data
+‘Raw’ data
+Smoothed data
+Tentacle extension
+Approach to prey
+Tentacle extension
+Complete
+tentacle
+Tentacular stalk
+Complete tentacle
+Tentacular stalk
+Distance to prey (mm) Tentacle length (mm)
+Velocity (m s
+–1
+)
+Strain
+Tentacle strain rate (s
+–1
+)
+Acceleration (m s
+–2
+)
+0 20 40 60 80 100 1200 20 40 60 80 100 120
+Time (ms)
+Approach to prey
+Fig. 1. Photographs of selected frames from a high-speed ciné
+sequence (sequence 3) of the capture of prey (a penaeid shrimp) with
+the tentacles by Loligo pealei. The elapsed time (ms) from the start
+of the sequence is indicated in the upper left-hand corner of each
+frame and corresponds to the time indicated by the abscissa of the
+plots in Fig. 2. The grid spacing in the background is 0.02 m.
+Fig. 2. Plots of data obtained by
+digitizing each frame of the prey-
+capture sequence (sequence 3)
+shown in Fig. 1. (A) The distance
+from an arbitrary point on the
+prey to a point on the head of the
+squid, data are presented both in
+‘raw’ form (blue) and after
+smoothing (red). (B) The length
+of the entire tentacle. ‘Raw’ data
+are in blue, smoothed data are in
+red. (C) The smoothed data from
+A and B were used to plot the
+velocity of the animal (blue) and
+the velocity of the tentacle tip
+relative to the tentacle base (red).
+Note that the velocity of the
+squid relative to the prey is
+obtained by differentiation of
+the squid-to-prey distance.
+Therefore, the velocity is
+negative on the plot if the animal
+is approaching the prey. (D) The
+strain of the entire tentacle
+(blue), and the strain of the
+tentacular stalk (red) obtained by
+subtracting the length of the club
+(assumed to be constant in
+length) from the measurements
+of tentacle length. (E) The
+accelerations of the animal (blue)
+and the tentacle (red). (F) The
+strain rates of the tentacle (blue)
+and the tentacular stalk (red).
+PAGE 6
+46 W. M. K IER AND J. L. VA NLEEUWEN
+Fig. 3. For legend see p. 48.
+PAGE 7
+47Squid tentacle kinematics
+Fig. 4. For legend see p. 48.
+PAGE 8
+48
+Several additional movements of the tentacles are also worth
+noting here. During the entire elongation phase of the strike,
+the terminal tips of the two tentacular clubs were observed to
+remain closely opposed. As the tentacles extend, the clubs
+often separate from one another, yet the tips of the clubs appear
+to remain attached to each other forming an ‘arch’ between the
+two clubs (Fig. 3). This attachment also appears to be
+maintained during torsion or twisting around the long axis.
+Torsion appears to be used to orient the clubs in such a way
+that the suckered surface strikes the prey. Torsion in both
+clockwise and anticlockwise directions was observed. In the
+retracted tentacles, the suckered surfaces of the two clubs are
+opposed. As the tentacles elongate, they twist so that the
+suckers face outward and the tips of the clubs remain attached.
+Although the majority of the strikes involved extension of
+the tentacles in a straight trajectory, in several sequences the
+tentacles followed a curved path. In these sequences, the
+tentacles appeared to be aimed too high, and although the initial
+elongation occurred in a straight path, as the clubs passed over
+the prey they looped down around it. It did not appear to be the
+case that contact with the prey caused this curved trajectory. As
+noted previously, when the clubs actually strike the prey, the
+tentacular stalks often buckle so that the stalks are thrown into
+series of waves or folds and the prey is frequently pushed away
+from the squid. In the instances when the tentacles followed a
+curved path, the proximal portion of the stalk remained straight
+and only the distal portion of the stalk and the club bent to curve
+around the prey, which remained stationary.
+Finally, in several sequences, the animals followed the
+typical sequence of attention and positioning, but did not
+extend the tentacles. In these instances, all eight arms and the
+tentacles were ﬂared and the animals jetted forward to enclose
+the prey in the arms. This mode of prey capture was used with
+more slowly moving or moribund prey.
+Discussion
+Sources of error in the kinematic analysis
+There are several sources of error in the measurement of the
+length of the tentacles during the strike. As described above,
+the tentacular stalks frequently buckle upon striking the prey.
+Since the buckling of the tentacles may occur in and out of the
+plane of focus of the camera, measurements from a single
+camera view will tend to underestimate the true length of the
+stalks. Although this should not affect the measurements of
+tentacular extension during the initial portion of the strike, the
+maximum tentacular stalk strain is likely to be larger than the
+values reported here. A similar potential problem exists if the
+animal was not horizontal during the sequence so that the
+tentacles were oriented obliquely to the plane of focus. In order
+to minimize this potential source of error, the depth of the
+water was kept relatively shallow, but slight oblique
+orientation by the squid during feeding was still possible.
+Finally, although the base of the tentacles could be accurately
+identiﬁed using the eyes as landmarks, and the tips of the
+tentacles were generally clearly visible, estimating the
+tentacular club length was more difficult. The transition
+between the proximal stalk and terminal club was visible at
+some point in all of the sequences analyzed (it is hidden by the
+arms during the initial portion of the strike), but there is some
+uncertainty in localizing the precise border between the two
+portions of the tentacle. This is a potential source of error
+because the club length was subtracted from the total length to
+obtain an estimate of the stalk length. For example, if the club
+length was overestimated, then the maximum strain and strain
+rate of the tentacular stalk would also be overestimated.
+Stereotypy and variability in strike behaviour
+Although the general form of the strike and the prey-capture
+behaviour of Loligo pealei appears to be quite stereotyped, we
+observed variability in the kinematic parameters, in particular
+with respect to maximum strain and strain rate. At this point,
+however, it is difficult to assess the extent to which factors
+such as contact with the prey, buckling of the stalks and errors
+in estimating club length are responsible for the variation
+observed. We were interested to note, however, that by far the
+highest strain rate and acceleration was observed in the
+smallest animal ﬁlmed (sequence 3). Although a larger sample
+size with greater size variation is required to conﬁrm this
+trend, a forward-dynamic model of the tentacle strike (van
+Leeuwen and Kier, 1997) predicts that there should be a
+decrease in the acceleration capabilities of the tentacles with
+isometric growth if sarcomere properties remain constant.
+This is due to the fact that the extension force of the tentacles
+is proportional to l2 (where l is any length measure) but the
+mass to be pushed forward is proportional to l3. Thus, the high
+acceleration and strain rate in the smallest animal may be an
+effect of scale.
+In all sequences analyzed, high-amplitude oscillations are
+observed in the acceleration curves of the tentacles (e.g.
+Fig. 2E). The ﬁrst strong positive peak is most likely to be due
+to extensor muscle activity. The strong negative peak that
+follows is probably a complex combination of impact with the
+prey, elastic counter-forces of connective tissue, and varying
+tensile stresses in the extensor muscles, as well as the
+W. M. KIER AND J. L. VA NLEEUWEN
+Fig. 3. Photographs of selected frames from a high-speed ciné
+sequence (sequence 4) of the capture of prey (a penaeid shrimp) with
+the tentacles by Loligo pealei. The elapsed time (ms) from the start
+of the sequence is indicated in the upper left-hand corner of each
+frame and corresponds to the time indicated by the abscissa of the
+plots in Fig. 5. The grid spacing in the background is 0.02 m. Note
+that in the ﬁrst three frames shown, the tip of the tentacular clubs
+remain attached to one another. The circular objects are bubbles on
+the water surface.
+Fig. 4. Photographs of selected frames from a high-speed ciné
+sequence (sequence 20) of the capture of prey (a penaeid shrimp) with
+a single tentacle by Loligo pealei . The animal in this sequence is
+missing the right tentacular club. The elapsed time (ms) from the start
+of the sequence is indicated in the upper left-hand corner of each
+frame and corresponds to the time indicated by the abscissa of the
+plots in Fig. 6. The grid spacing in the background is 0.02 m.
+PAGE 9
+49Squid tentacle kinematics
+properties of longitudinal and helical muscle ﬁbres. These
+peaks are fairly accurately reproduced by our forward-
+dynamics model (van Leeuwen and Kier, 1997).
+Messenger (1977) suggests that in the cuttleﬁsh Sepia
+officinalis, which has a similar tentacular strike, the high speed
+of the strike does not allow control by visual feedback, and it
+is therefore likely to be under ‘open-loop’ control. The same
+is likely to be true for the tentacular strike of Loligo pealei.
+Our observations suggest that some modulation of the strike
+behaviour can occur. The torsional movements of the stalks are
+of particular interest in this regard since the direction and the
+extent of torsion during the strike were variable and, as
+described above, appear to depend on prey orientation.
+Torsional movements are created by the helically arranged
+muscle ﬁbres that wrap the tentacular stalk (Kier, 1982; Kier
+and Smith, 1985). Contractile activity in one of the helical
+muscle layers during the strike would create torsion (the
+direction depends on the handedness of the helical muscle layer
+contracting) and the decision could be made prior to the strike
+to contract a given helical muscle layer simultaneously with
+the musculature responsible for extension.
+Specializations of the tentacles for rapid elongation
+The high-speed ciné ﬁlms reveal the tentacular strike of
+  
+160
+  
+170
+  
+180
+  
+190
+  
+200
+  
+210
+  
+130
+  
+140
+  
+150
+  
+160
+  
+170
+  
+180
+ –1.5
+ –1.0
+ –0.5
+  0.0
+  0.5
+  1.0
+  1.5
+  2.0
+  2.5
+ –0.1
+  0.0
+  0.1
+  0.2
+  0.3
+  0.4
+  0.5
+  0.6
+  0   10   20   30   40   50   60   70   80   90
+ –20
+ –10
+  0
+  10
+  20
+  30
+ –300
+ –200
+ –100
+  0
+  100
+  200
+  300
+Time (ms)
+  0   10   20   30   40   50   60   70   80   90
+‘Raw’ data
+Smoothed data
+‘Raw’ data
+Smoothed data
+Approach to prey
+Tentacle extension
+Approach to prey
+Tentacle extension
+Complete tentacle
+Tentacular stalk
+Complete tentacle
+Tentacular stalk
+Distance to prey (mm) Tentacle length (mm)
+Velocity (m s
+–1
+)
+Strain
+Acceleration (m s
+–2
+)
+Tentacle strain rate (s
+–1
+)
+A B
+C D
+E F
+Fig. 5. Plots of data obtained by
+digitizing each frame of the prey-
+capture sequence (sequence 4)
+shown in Fig. 3. See Fig. 2 for
+further details.
+PAGE 10
+50
+Loligo pealei to be remarkable in terms of acceleration (as high
+as 250 m s -2) and brevity (as little as 20 ms) implying
+specializations of the tentacle for rapid elongation. What
+aspects of the structure of the tentacles have been specialized
+for the rapid strike? To address this question it is useful ﬁrst
+to describe the likely evolutionary history of the tentacles.
+Based on comparative and developmental evidence, the
+ancestral coleoid [coleoids include the vampyromorphs
+(vampire squids), octopods (octopuses), sepioids (cuttleﬁsh
+and sepiolids) and teuthoids (squids)] is thought to have
+possessed 10 arm-like appendages (Naef, 1921/1923;
+Boletzky, 1993, 1996). In the octopods, one arm pair was lost
+(probably arm-pair II), and in the decapods (sepioids and
+teuthoids) arm-pair IV was modiﬁed and elaborated to form
+the tentacles (Boletzky, 1993). Thus, by comparing the
+structure of the tentacles with the arms, we gain insight into
+the specializations that may have occurred during the evolution
+of the tentacles.
+The general muscle arrangement and architecture of the
+arms and tentacles are similar (Kier, 1982). Both appendage
+types are characterized by a large central mass of transverse
+muscle, i.e. muscle ﬁbres arranged in planes perpendicular to
+the long axis of the appendage, with bundles of longitudinal
+muscle situated around the periphery. The relative cross-
+W. M. KIER AND J. L. VA NLEEUWEN
+Distance to prey (mm)
+  130
+  140
+  150
+  160
+  
+170
+  180
+  190 A
+Acceleration (m s
+–2
+)
+ –250
+ –200
+ –150
+ –100
+ –50
+  0
+  50
+  100
+  150
+  200
+Time (ms)
+  0   10   20   30   40   50   60   70   80   90
+E
+Velocity (m s
+–1
+)
+ –1.0
+ –0.5
+  0
+  0.5
+  
+1.0
+  1.5
+  2.0
+C
+‘Raw’ data
+Smoothed data
+Approach to prey
+Tentacle
+extension
+Approach to prey
+Tentacle extension
+Tentacle length (mm)
+  
+120
+  
+125
+  
+130
+  
+135
+  
+140
+  
+145
+  
+150
+  
+155
+  
+160
+B
+Strain rate (s
+–1
+)
+  0   10   20   30   40   50   60   70   80   90 –5
+  0
+  5
+  10
+  15
+  20
+  25
+F
+Strain
+ –0.1
+ 0
+  0.1
+  0.2
+  0.3
+  0.4
+  0.5
+D
+‘Raw’ data
+Smoothed data
+Complete tentacle
+Tentacular stalk
+Complete
+tentacle
+Tentacular
+stalk
+Fig. 6. Plots of data obtained by
+digitizing each frame of the prey-
+capture sequence (sequence 20)
+shown in Fig. 4. See Fig. 2 for
+further details.
+PAGE 11
+51Squid tentacle kinematics
+sectional area of the transverse muscle mass is larger in the
+tentacular stalk compared with the arm (approximately 60 %
+versus 45 %, respectively), while the cross-sectional area of
+longitudinal muscle is smaller in the tentacular stalk (Kier,
+1996). Associated with the transverse muscle mass of the
+tentacles is a very thin layer of circumferential muscle that is
+not present in the arms. Previous biomechanical analyses
+suggest that the transverse muscle mass and associated circular
+muscle layer of the tentacles are responsible for rapid
+elongation during the strike. The similarly arranged transverse
+muscle mass in the arms provides the support that is required
+for the slower arm-bending movements (Kier, 1982). The
+longitudinal muscle shortens the tentacles after the strike,
+while in the arms the longitudinal muscle generates bending
+moments.
+Examination of the ultrastructure of the transverse and
+associated circular muscle of the tentacles reveals the most
+signiﬁcant specializations for rapid elongation. Although
+virtually all other muscle ﬁbres in cephalopods are obliquely
+striated cells, the muscle cells of the transverse muscle mass
+(and thin circumferential muscle layer) are cross-striated cells
+that show ultrastructural characteristics of high shortening
+velocity and rapid excitation–contraction coupling (Kier, 1985,
+1991, 1996). In particular, the thick-ﬁlament lengths of these
+ﬁbres are unusually short, ranging from approximately 0.5 to
+1.2 mm compared with a thick-ﬁlament length of approximately
+6.4 mm in the obliquely striated cells (Kier, 1985, 1996). An
+approximate inverse correlation has been observed between the
+thick-ﬁlament length and the unloaded shortening velocity of
+muscle cells (Millman, 1967; Josephson, 1975). Shortening
+velocity is increased as thick-ﬁlament length decreases because
+muscles with short thick ﬁlaments and short sarcomeres have
+a greater number of elements in series, per unit length of
+muscle. Because the shortening velocity of elements in series
+is additive, muscles with shorter sarcomeres contract at a
+higher maximum velocity, assuming that other factors are held
+constant (Huxley and Simmons, 1972; Josephson, 1975; van
+Leeuwen, 1991, 1992). In addition to the specializations of the
+myoﬁlament lattice, the tentacle cells also show reduced cell
+diameter and elaboration of the sarcoplasmic reticulum relative
+to the obliquely striated cells of the arm. The smaller cell
+diameter may be important in reducing the diffusion distance
+for Ca2+ and this, in combination with extensive sarcoplasmic
+reticulum, suggests specialization for rapid excitation–
+contraction coupling (Kier, 1985, 1991).
+Although the ultrastructure of the ﬁbres of the transverse
+muscle of the tentacles shows signiﬁcant specialization, the
+protein composition of the myoﬁlaments is remarkably similar
+to that of the ﬁbres from the transverse muscle of the arms.
+Comparison of the two ﬁbre types was made using sodium
+dodecyl sulphate polyacrylamide gel electrophoresis
+(SDS–PAGE) and peptide mapping of the myosin heavy
+chains (Kier and Schachat, 1992). These techniques have been
+used in studies of vertebrate skeletal muscle and nematode
+muscle to resolve differences in myosin light and heavy chains,
+troponins and tropomyosins, and these differences have been
+correlated with differences in physiological performance (see,
+for example, Bárány, 1967; Schiaffino et al. 1988; Sweeney et
+al. 1988). These techniques reveal no signiﬁcant differences in
+protein composition between the cross-striated tentacle cells
+and obliquely striated arm cells (Kier and Schachat, 1992).
+In summary, dramatic specialization of the ultrastructure of
+the muscle ﬁbres of the transverse and associated circular
+muscle of the tentacles has been observed. The ultrastructural
+characteristics suggest specialization for increased shortening
+velocity and rapid excitation–contraction coupling. In addition,
+the relative cross-sectional area of the transverse muscle mass
+of the tentacles increased and that of the longitudinal muscle
+decreased, compared with the arms, reﬂecting specialization
+for elongation rather than bending. In contrast, little
+specialization has been observed in the protein composition of
+the myoﬁlaments of the muscle ﬁbres of the transverse and
+circular muscle of the tentacles, or in the gross arrangement of
+the musculature.
+Implications of the mechanics of the tentacular stalk for
+rapid elongation
+In addition to the specialization of the muscle ﬁbres of the
+tentacles for high shortening velocity and rapid excitation–
+contraction coupling, the mechanics of elongation of the tentacles
+by these cells also contribute to rapid elongation of the tentacles.
+Upon contraction, the transverse muscle cells of the tentacles
+decrease the cross-sectional area of the stalk and since the stalk
+is constant in volume, its length increases. Because a decrease in
+area generates an increase in length, the longitudinal strain and
+strain rate are an ampliﬁcation of the strain and strain rate of the
+transverse muscle ﬁbres. For example, the maximum strain in the
+tentacular stalk was measured to be 0.80 (sequence 25). Based
+on the assumption of constant volume in the tentacular stalk, the
+Fig. 7. Photograph of an individual frame from a high-speed ciné
+sequence (sequence 15) of the capture of prey (a penaeid shrimp) with
+the tentacles by Loligo pealei. The tentacles were deﬂected upon
+striking the prey. The tentacular stalks appear to be stabilized by arm-
+pair IV. The proximal portions of the stalks remain aligned with the
+two arms which, unlike the other arms, are not ﬂared during the strike.
+The distal portions of the stalks bend (arrow) as they extend beyond
+the tips of the arms. The grid spacing in the background is 0.02 m.
+PAGE 12
+52
+strain in the radial direction required to produce this elongation
+is only -0.25 (Kier, 1982; Kier and Smith, 1985; van Leeuwen
+and Kier, 1997). Thus, the displacement and the velocity (in
+terms of elongation of the tentacles) created by the transverse
+muscle ﬁbres of the stalk are ampliﬁed in a manner analogous to
+a lever system (Kier and Smith, 1985).
+Conclusions and future directions
+The tentacular strike of Loligo pealei during prey capture
+is remarkable for its brevity (as little as 20 ms), the total strain
+developed in the tentacular stalk (as much as 0.8) and the
+acceleration of the tentacular club relative to the tentacle base
+(maximum observed acceleration 250 m s -2). The results
+from the present study were used to develop and test a
+forward-dynamics model of tentacle extension (van Leeuwen
+and Kier, 1997) which includes morphological and
+physiological properties of the tentacle tissue, and an
+assumed activation of the sarcomeres of the transverse and
+circular musculature. The model suggests that the remarkable
+performance observed in the present study can be achieved
+using typical muscle physiological properties. The
+physiological properties of the tentacular musculature and its
+neuromuscular control have not, however, been examined.
+Future studies are planned to address these important issues.
+We thank the staff of the Marine Biomedical Institute of the
+University of Texas Medical Branch at Galveston for providing
+the specimens used in this study and for assistance with the
+high-speed ﬁlming. We are grateful for the support for the
+ﬁlming provided by S. A. Wainwright and thank R. B. Niklas
+for the use of a 16 mm analysis projector. We thank W. Salmon
+and C. R. Reed for assistance with the digitizing, B. Flynn for
+computer assistance and S. Whitﬁeld for assistance with
+photography. We thank S. Johnsen, K. K. Smith and J. T.
+Thompson for a critical reading of earlier versions of the
+manuscript. This work was supported by grant IBN 9219495
+from the National Science Foundation and grant DFG INK
+22/A1-1, TP A3 from the Deutsche Forschungsgemeinschaft.
+References
+BÁRÁNY, M. (1967). ATPase activity of myosin correlated with speed
+of muscle shortening. J. gen. Physiol. 50, 197–218.
+BOLETZKY, S. V. (1987). Juvenile behaviour. In Cephalopod Life
+Cycles. Volume II. Comparative Reviews (ed. P. R. Boyle), pp.
+45–60. London: Academic Press.
+BOLETZKY, S. V. (1993). Development and reproduction in the
+evolutionary biology of Cephalopoda. GEOBIOS, 15, 33–38.
+BOLETZKY, S. V. (1996). The arm crown in cephalopod development
+and evolution: a discussion of morphological and behavioral
+homologies. Am. Malac. Bull. (in press).
+CHEN, D. S., VAN DYKHUIZEN, G., HODGE, J. AND GILLY, W. F. (1996).
+Ontogeny of copepod predation in juvenile squid ( Loligo
+opalescens). Biol. Bull. mar. biol. Lab., Woods Hole 190, 69–81.
+FIELDS, W. G. (1965). The structure, development, food relations and
+life history of the squid Loligo opalescens Berry. Fishery Bull. Fish
+Wildl. Serv. U.S. 131, 1–108.
+HANLON, R. T., H IXON, R. F. AND HULET, W. H. (1978). Laboratory
+maintenance of wild-caught loliginid squids. Proceedings of the
+Workshop on the Squid Illex illecebrosus , Dalhousie University,
+Halifax, Nova Scotia, May 1978. Fisheries and Marine Service
+Technical Report 833, 20.1–20.13.
+HANLON, R. T., H IXON, R. F. AND HULET, W. H. (1983). Survival,
+growth and behavior of the loliginid squids Loligo plei , Loligo
+pealei and Lolliguncula brevis (Mollusca: Cephalopoda) in closed
+sea water systems . Biol. Bull. mar. biol. Lab., Woods Hole 165,
+637–685.
+HOLMES, W. (1940). The colour changes and colour patterns of Sepia
+officinalis. Proc. zool. Soc. Lond . 110, 17–36.
+HURLEY, A. C. (1976). Feeding behavior, food consumption, growth
+and respiration of the squid Loligo opalescens raised in the
+laboratory. Fishery Bull. Fish Wildl. Serv. U.S. 74, 176–182.
+HUXLEY, A. F. AND SIMMONS, R. M. (1972). Mechanical transients and
+the origin of muscular force. Cold Spring Harb. Symp. quant. Biol.
+37, 669–680.
+JOSEPHSON, R. K. (1975). Extensive and intensive factors determining
+the performance of striated muscle . J. exp. Zool. 194, 135–154.
+KIER, W. M. (1982). The functional morphology of the musculature of
+squid (Loliginidae) arms and tentacles. J. Morphol. 172, 179–192.
+KIER, W. M. (1985). The musculature of squid arms and tentacles:
+ultrastructural evidence for functional differences. J. Morphol. 185,
+223–239.
+KIER, W. M. (1991). Squid cross-striated muscle: the evolution of a
+specialized muscle ﬁber type. Bull. mar. Sci. Gulf Caribb. 49,
+389–403.
+KIER, W. M. (1996). Muscle development in squid: the ultrastructural
+differentiation of a specialized muscle ﬁber type. J. Morphol. 229,
+271–288.
+KIER, W. M. AND SCHACHAT, F. H. (1992). Biochemical comparison
+of fast- and slow-contracting squid muscle. J. exp. Biol. 168, 41–56.
+KIER, W. M. AND SMITH, K. K. (1985). Tongues, tentacles and trunks:
+the biomechanics of movement in muscular-hydrostats. J. Linn.
+Soc. (Zool) 83, 307–324.
+LAROE, E. T. (1971). The culture and maintenance of the loliginid
+squids Sepioteuthis sepioidea and Doryteuthis plei. Mar. Biol. 9,
+9–25.
+LEE, P. G., T URK, P. E., Y ANG, W. T. AND HANLON, R. T. (1994).
+Biological characteristics and biomedical applications of the squid
+Sepioteuthis lessoniana cultured through multiple generations.
+Biol. Bull. mar. biol. Lab., Woods Hole 186, 328–341.
+MESSENGER, J. B. (1968). The visual attack of the cuttleﬁsh, Sepia
+officinalis. Anim. Behav. 16, 342–357.
+MESSENGER, J. B. (1977). Prey-capture and learning in the cuttleﬁsh,
+Sepia. In The Biology of Cephalopods (ed. M. Nixon and J. B.
+Messenger), pp. 347–376. London: Academic Press.
+MILLMAN, B. M. (1967). Mechanism of contraction in molluscan
+muscle. Am. Zool. 7, 583–591.
+NAEF, A. (1921/1923). Cephalopoda. In Fauna and Flora of the Bay
+of Naples , vol. 35. Translated from German; Israel Program for
+Scientiﬁc Translations, Jerusalem, 1972.
+NEILL, S. R. ST.J. AND CULLEN, J. M. (1974). Experiments on whether
+schooling by their prey affects the hunting behaviour of
+cephalopods and ﬁsh predators. J. Zool., Lond. 172, 549–569.
+NICOL, S. AND O’DOR, R. K. (1985). Predatory behaviour of squid
+(Illex illecebrosus) feeding on surface swarms of euphausiids. Can.
+J. Zool. 63, 15–17.
+SANDERS, F. K. AND YOUNG, J. Z. (1940). Learning and the functions
+of the higher nervous centres of Sepia. J. Neurophysiol. 3, 501–526.
+W. M. KIER AND J. L. VA NLEEUWEN
+PAGE 13
+53Squid tentacle kinematics
+SCHIAFFINO, S., A USONI, S., G ORZA, L., S AGGIN, L., G UNDERSEN, K.
+AND LOMO, T. (1988). Myosin heavy chain isoforms and velocity
+of shortening of type 2 skeletal muscle ﬁbres. Acta. physiol. scand.
+134, 575–576.
+SMITH, K. K. AND KIER, W. M. (1989). Trunks, tongues and tentacles:
+moving with skeletons of muscle. Am. Scient. 77, 28–35.
+SWEENEY, H. L., K USHMERICK, M. J., M ABUCCHI, K., S RÉTER, F. A.
+and GERGELY, J. (1988). Myosin alkali light chain and heavy chain
+variations correlate with altered shortening velocity of isolated
+skeletal muscle ﬁbers. J. biol. Chem. 263, 9034–9039.
+VAN LEEUWEN, J. L. (1991). Optimum power output and structural
+design of sarcomeres. J. theor. Biol. 149, 229–256.
+VAN LEEUWEN, J. L. (1992). Muscle function in locomotion. Adv.
+comp. environ. Physiol. 11, 191–250.
+VAN LEEUWEN, J. L. AND KIER, W. M. (1977). Functional design of
+tentacles in squid: linking sarcomere ultrastructure to gross
+morphological dynamics. Phil. Trans. R. Soc. B. 352 (in press).
+WELLS, M. J. (1958). Factors affecting reactions to Mysis by newly-
+hatched Sepia. Behaviour 13, 96–111.
+WILSON, D. P. (1946). A note on the capture of prey by Sepia
+officinalis L. J. mar. biol. Assoc. U.K . 26, 421–425.
+WOLTRING, H. J. (1986). A Fortran package for generalized, cross-
+validatory spline smoothing and differentiation. Adv. eng. Software
+8, 104–113.
