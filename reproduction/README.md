@@ -2,6 +2,8 @@
 
 [Baseline run plan](RUN_PLAN.md)
 
+[Source cases and published figures](FIGURE_MAP.md)
+
 Each case keeps its simulation, plotting, and reference tools together. Each run has its own data, metadata, log, and plots.
 
 ```text
