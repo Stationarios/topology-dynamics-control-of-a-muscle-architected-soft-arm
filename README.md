@@ -69,6 +69,5 @@ The repository's .gitignore includes NPZ, image, and log patterns. Include these
 ## Current status & progress
 
 Currently doing baseline tests to make sure the scripts work and to add and fix stuff to make things go smoothly.  
-The SquidTentacle baseline in reproduction/runs/squid_tentacle/baseline-01 completed 63,999 steps over 0.08 s, saved trajectories, and generated comparison plots. Recorded compute time was 429.10 s. See the experiment log for measured peaks and output details.
+Finished Squid_tentacle baseline test and figure 4a reproduction. Currently running scripts for 2c and 2e.
 Docs are also updated for more clarity.
-

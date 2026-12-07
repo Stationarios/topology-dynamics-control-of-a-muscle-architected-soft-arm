@@ -1,5 +1,7 @@
 # Reproduction workflows
 
+[Baseline run plan](RUN_PLAN.md)
+
 Each case keeps its simulation, plotting, and reference tools together. Each run has its own data, metadata, log, and plots.
 
 ```text
@@ -24,6 +26,12 @@ reproduction/
 
 - [SquidTentacle workflow](cases/squid_tentacle/README.md)
 - [SquidTentacle experiment log](reports/squid_tentacle.md)
+- [Figure2c workflow](cases/figure2c/README.md)
+- [Figure2c experiment log](reports/figure2c.md)
+- [Figure4a workflow](cases/figure4a/README.md)
+- [Figure4a experiment log](reports/figure4a.md)
+- [Figure2e workflow](cases/figure2e/README.md)
+- [Figure2e experiment log](reports/figure2e.md)
 
 Run commands from the repository root. Add new cases under `cases/CASE_NAME/` and store their outputs under `runs/CASE_NAME/RUN_NAME/`. Shared utilities can be added when multiple cases need them.
 
