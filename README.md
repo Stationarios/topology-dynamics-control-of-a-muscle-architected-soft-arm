@@ -69,5 +69,5 @@ The repository's .gitignore includes NPZ, image, and log patterns. Include these
 ## Current status & progress
 
 Currently doing baseline tests to make sure the scripts work and to add and fix stuff to make things go smoothly.  
-Finished Squid_tentacle baseline test and figure 4a reproduction. Currently running scripts for 2c and 2e.
+Completed baselines: SquidTentacle, Figure2c, Figure4a, and both Figure3a stages. Figure2e stopped at 79.66% and is deferred. Figure4i and SIFigure9 are running as overnight jobs. See the [run plan](reproduction/RUN_PLAN.md) for current assignments and the [figure map](reproduction/FIGURE_MAP.md) for published comparison targets.
 Docs are also updated for more clarity.

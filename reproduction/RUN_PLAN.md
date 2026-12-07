@@ -9,15 +9,15 @@ The repository lists 14 case groups with 18 entry scripts: Figure3a/b/c each hav
 | SquidTentacle | 3 min | Measured 7.2 min | Complete |
 | Figure2c | 2 h | Measured 5.94 h | Complete; plots exported |
 | Figure4a | 1.5 h | Measured 4.35 h | Complete; grasp plots exported |
-| Figure2e | 2 h | 4–6 h | Running |
-| Figure3a | 1 h Inject + 1 h Transport | 4–6 h total | Inject running; Transport chained |
+| Figure2e | 2 h | 4–6 h | Interrupted at 79.66%; rerun deferred |
+| Figure3a | 1 h Inject + 1 h Transport | Measured 3.63 h | Complete; plots exported |
 | Figure3b | 1 h Inject + 1 h Transport | 4–6 h total | After Figure3a |
 | Figure3c | 1 h Inject + 1 h Transport | 4–6 h total | After chain support is checked |
 | Figure4e | 1.5 h listed for the group | Budget 3–4.5 h per orientation | Daytime; run both orientations |
 | Figure4f | 2.5 h | 5–7.5 h | Overnight |
 | Figure4g | 2.5 h | 5–7.5 h | Overnight |
-| Figure4i | 3 h | 6–9 h | Overnight |
-| SIFigure9 | 3 h | 6–9 h | Overnight; mechanism validation |
+| Figure4i | 3 h | 6–9 h | Overnight run started |
+| SIFigure9 | 3 h | 6–9 h | Overnight run started; SI S10 |
 | SIFigure10b | 2.5 h | 5–7.5 h | Overnight or later batch |
 | SIFigure11a | 1.5 h | 3–4.5 h | Daytime or later batch |
 
@@ -25,11 +25,16 @@ Local ranges provisionally use 2–3 times the upstream timings. Update them fro
 
 ## Dispatch order
 
-1. Finish and inspect Figure2c and Figure4a.
-2. Fill daytime slots with Figure2e and Figure3a Inject → Transport; use Figure4e as an independent alternative.
-3. At night, prioritize Figure4i and SIFigure9. If less than 6–9 hours is available, use Figure4f and Figure4g instead.
-4. Continue with remaining Figure3 chains, Figure4e orientations, and supplementary cases.
+1. Overnight slots: Figure4i and SIFigure9, using independent processes and separate stdout/stderr logs.
+2. After these finish, check saved trajectories and process their figures.
+3. Continue with Figure3b/c chains and Figure4e orientations during daytime.
+4. Assign Figure4f/g to the next long window; return to Figure2e after the prioritized baselines.
 5. Select additional parameter experiments after inspecting the baseline results.
 
-Each slot receives a new task after its previous run is saved and checked. Figure3a Transport is automatically chained after a successful Inject stage. Other cases are dispatched separately. Source case identifiers are used until their published-figure mapping is verified.
+Each slot receives a new task after its previous run is saved and checked. Figure3a Transport is automatically chained after a successful Inject stage. Other cases are dispatched separately. Published comparison targets are listed in FIGURE_MAP.md.
+
+## Interrupted run
+
+Figure2e baseline-01 stopped at step 557647/700001 with no traceback. Its metadata retains the last recorded integrating status; the process is absent and no observations were saved. The exit cause is undetermined. The rerun is deferred. Overnight runs use new output directories named overnight-01; the initial short-lived launch metadata remains in baseline-01 for diagnosis.
+
 

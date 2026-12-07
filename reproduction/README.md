@@ -36,6 +36,8 @@ reproduction/
 - [Figure2e experiment log](reports/figure2e.md)
 - [Figure3a workflow](cases/figure3a/README.md)
 - [Figure3a experiment log](reports/figure3a.md)
+- [Figure4i overnight log](reports/figure4i.md)
+- [SIFigure9 overnight log](reports/sifigure9.md)
 
 Run commands from the repository root. Add new cases under `cases/CASE_NAME/` and store their outputs under `runs/CASE_NAME/RUN_NAME/`. Shared utilities can be added when multiple cases need them.
 
