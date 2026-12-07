@@ -34,7 +34,19 @@ reproduction/
 - [Figure4a experiment log](reports/figure4a.md)
 - [Figure2e workflow](cases/figure2e/README.md)
 - [Figure2e experiment log](reports/figure2e.md)
+- [Figure3a workflow](cases/figure3a/README.md)
+- [Figure3a experiment log](reports/figure3a.md)
 
 Run commands from the repository root. Add new cases under `cases/CASE_NAME/` and store their outputs under `runs/CASE_NAME/RUN_NAME/`. Shared utilities can be added when multiple cases need them.
 
 Paper PDFs are in `original_material/`. Extracted text and page images are in `.cache/materials/`.
+
+## Interactive centerlines
+
+Export a standalone HTML viewer and XY/XZ/YZ views from a saved run:
+
+```powershell
+.\.venv\Scripts\python.exe reproduction/common/export_centerline.py --run reproduction/runs/figure2c/baseline-01
+```
+
+Open `plots/centerline_3d.html` in a browser. Drag to rotate, scroll to zoom, and use the time slider to select a saved frame. The overlay option shows seven snapshots. The viewer contains its data and works offline. `plots/centerline_three_views.png` provides static orthographic views. Both outputs display the arm centerline.

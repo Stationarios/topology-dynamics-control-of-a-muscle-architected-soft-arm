@@ -36,6 +36,24 @@ def main():
     ax.set(xlabel='Time (s)',ylabel='Tip position (mm)'); ax.legend()
     fig.savefig(out/'tip_position.png',dpi=180); plt.close(fig)
     np.savetxt(out/'tip_position.txt',np.column_stack((t,p[:,:,-1])),header='time_s x_mm y_mm z_mm')
+    counts = data['rod_counts']
+    rings = data['histories'][counts['straight']:counts['straight']+counts['ring']]
+    indices = [int(np.argmin(abs(t-v))) for v in [0,1,2,3,4,5,6,7]]
+    surfaces = [np.stack([np.asarray(h['position'][i]) for h in rings]) for i in indices]
+    all_points = np.concatenate([s.transpose(1,0,2).reshape(3,-1) for s in surfaces],axis=1)
+    low, high = all_points.min(axis=1)-10, all_points.max(axis=1)+10
+    fig = plt.figure(figsize=(16,9),constrained_layout=True)
+    for panel,(i,s) in enumerate(zip(indices,surfaces)):
+        ax = fig.add_subplot(2,4,panel+1,projection='3d')
+        s = np.concatenate((s,s[:,:,:1]),axis=2)
+        ax.plot_surface(s[:,0,:],s[:,2,:],s[:,1,:],color='#9564b0',rcount=90,ccount=41,linewidth=0)
+        # Track a perimeter longitudinal muscle to expose material rotation.
+        marker = np.asarray(data['histories'][1]['position'][i])
+        ax.plot(marker[0],marker[2],marker[1],color='#efb36c',linewidth=1.5)
+        ax.set(xlim=(low[0],high[0]),ylim=(low[2],high[2]),zlim=(low[1],high[1]),title=f'{t[i]:.2f} s')
+        ax.set_box_aspect((high-low)[[0,2,1]]); ax.view_init(18,-60); ax.set_axis_off()
+    fig.suptitle('Uniform muscle actuation: Figure2c | published Fig. 3C sequence family')
+    fig.savefig(out/'surface_sequence.png',dpi=180); plt.close(fig)
     print('Saved plots:',out)
 
 if __name__ == '__main__':

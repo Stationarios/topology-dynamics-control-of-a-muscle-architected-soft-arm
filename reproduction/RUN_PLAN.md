@@ -7,10 +7,10 @@ The repository lists 14 case groups with 18 entry scripts: Figure3a/b/c each hav
 | Case group | Upstream runtime | Local planning range | Assignment |
 | --- | --- | --- | --- |
 | SquidTentacle | 3 min | Measured 7.2 min | Complete |
-| Figure2c | 2 h | 4–6 h | Running |
-| Figure4a | 1.5 h | 3–4.5 h | Running |
-| Figure2e | 2 h | 4–6 h | Next daytime baseline |
-| Figure3a | 1 h Inject + 1 h Transport | 4–6 h total | High-priority chain |
+| Figure2c | 2 h | Measured 5.94 h | Complete; plots exported |
+| Figure4a | 1.5 h | Measured 4.35 h | Complete; grasp plots exported |
+| Figure2e | 2 h | 4–6 h | Running |
+| Figure3a | 1 h Inject + 1 h Transport | 4–6 h total | Inject running; Transport chained |
 | Figure3b | 1 h Inject + 1 h Transport | 4–6 h total | After Figure3a |
 | Figure3c | 1 h Inject + 1 h Transport | 4–6 h total | After chain support is checked |
 | Figure4e | 1.5 h listed for the group | Budget 3–4.5 h per orientation | Daytime; run both orientations |
@@ -31,4 +31,5 @@ Local ranges provisionally use 2–3 times the upstream timings. Update them fro
 4. Continue with remaining Figure3 chains, Figure4e orientations, and supplementary cases.
 5. Select additional parameter experiments after inspecting the baseline results.
 
-Each slot receives a new task after its previous run is saved and checked. Jobs are not yet automatically queued. Source case identifiers are used until their published-figure mapping is verified.
+Each slot receives a new task after its previous run is saved and checked. Figure3a Transport is automatically chained after a successful Inject stage. Other cases are dispatched separately. Source case identifiers are used until their published-figure mapping is verified.
+
