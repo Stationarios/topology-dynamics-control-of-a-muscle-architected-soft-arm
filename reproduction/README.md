@@ -56,3 +56,5 @@ Open `plots/centerline_3d.html` in a browser. Drag to rotate, scroll to zoom, an
 Current computing slots: Figure3b and Figure3c (Inject followed by Transport). Figure4i and SIFigure9 overnight baselines are complete; their plots are stored under each run's plots directory.
 
 Current slots: Figure4e GraspCross and GraspRotatedCross. Figure3b and Figure3c completed both stages; plots are available in each baseline-01/plots and baseline-01/transport/plots directory.
+
+Current slots: Figure4f and Figure4g. Their runners save checkpoint.pickle every 30 minutes for partial-output recovery. Figure4e cross is complete with plots; the rotated case stopped with numerical NaNs. Remaining unattempted baselines: SIFigure10b and SIFigure11a.
