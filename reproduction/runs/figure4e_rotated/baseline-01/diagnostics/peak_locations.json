@@ -1,0 +1,62 @@
+[
+  {
+    "rod": 195,
+    "time_s": 4.166259999926859,
+    "curvature_index": 312,
+    "curvature_norm": 1.8709163475261992,
+    "node_position_mm": [
+      -10.939115499119255,
+      38.8411439030195,
+      -20.610060987887195
+    ],
+    "stretch_peak_index": 127,
+    "stretch_peak": 1.5776400027422974,
+    "object_distances": [
+      {
+        "object_callback": 197,
+        "point_to_cylinder_surface_mm": -1.0168675331512347,
+        "axial_fraction": 0.6897091462546789
+      },
+      {
+        "object_callback": 198,
+        "point_to_cylinder_surface_mm": 7.14734552107825,
+        "axial_fraction": 0.6134075201683437
+      },
+      {
+        "object_callback": 199,
+        "point_to_cylinder_surface_mm": 9.52245475494117,
+        "axial_fraction": 0.4528662264995395
+      }
+    ]
+  },
+  {
+    "rod": 196,
+    "time_s": 4.166259999926859,
+    "curvature_index": 318,
+    "curvature_norm": 1.3303658517397465,
+    "node_position_mm": [
+      -13.8860351943559,
+      38.07494183721024,
+      -16.819520391838264
+    ],
+    "stretch_peak_index": 5,
+    "stretch_peak": 1.1330140739710166,
+    "object_distances": [
+      {
+        "object_callback": 197,
+        "point_to_cylinder_surface_mm": 0.19454764216697207,
+        "axial_fraction": 0.6629965174916632
+      },
+      {
+        "object_callback": 198,
+        "point_to_cylinder_surface_mm": 7.6753083199580665,
+        "axial_fraction": 0.5578152999556923
+      },
+      {
+        "object_callback": 199,
+        "point_to_cylinder_surface_mm": 8.435918793385586,
+        "axial_fraction": 0.49868879503902963
+      }
+    ]
+  }
+]
