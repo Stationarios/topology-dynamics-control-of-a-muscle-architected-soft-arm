@@ -15,7 +15,7 @@
     "k_ring_helical_spring_connection_scale": 1.0,
     "k_ring_helical_contact_connection_scale": 96
   },
-  "status": "integrating",
+  "status": "completed",
   "versions": {
     "numpy": "1.23.5",
     "scipy": "1.10.1",
@@ -171,5 +171,10 @@
   },
   "time_step": 9.8e-06,
   "total_steps": 918368,
-  "initialization_seconds": 6.988514299999224
+  "initialization_seconds": 6.988514299999224,
+  "reached_time": 9.000006400407475,
+  "completed_steps": 918368,
+  "position_velocity_finite": true,
+  "integration_seconds": 31056.15030130002,
+  "total_seconds": 31063.143014199974
 }

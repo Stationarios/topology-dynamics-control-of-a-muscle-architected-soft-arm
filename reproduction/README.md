@@ -52,3 +52,5 @@ Export a standalone HTML viewer and XY/XZ/YZ views from a saved run:
 ```
 
 Open `plots/centerline_3d.html` in a browser. Drag to rotate, scroll to zoom, and use the time slider to select a saved frame. The overlay option shows seven snapshots. The viewer contains its data and works offline. `plots/centerline_three_views.png` provides static orthographic views. Both outputs display the arm centerline.
+
+Current computing slots: Figure3b and Figure3c (Inject followed by Transport). Figure4i and SIFigure9 overnight baselines are complete; their plots are stored under each run's plots directory.

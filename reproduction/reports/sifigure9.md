@@ -1,4 +1,12 @@
-# sifigure9 overnight run
+# sifigure9 experiment log
 
-Run: reproduction/runs/sifigure9/overnight-01/. Started as an independent hidden process outside the tool sandbox. Numerical-library threads limited to one. Standard output and error logs are reproduction/sifigure9-overnight-01.stdout.log and .stderr.log. Initial sandbox launch ended during initialization; its baseline-01 metadata is retained. Status: integrating; progress confirmed in the stderr log.
+Status: completed. Run: reproduction/runs/sifigure9/overnight-01/.
 
+{
+  "reached_time": 9.999999999706008,
+  "completed_steps": 1000000,
+  "position_velocity_finite": true,
+  "total_seconds": 28641.549966799997
+}
+
+Post-processing: offline centerline viewer, orthographic views, and fixed-view surface snapshots.
