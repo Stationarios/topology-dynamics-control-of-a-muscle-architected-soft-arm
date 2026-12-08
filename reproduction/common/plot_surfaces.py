@@ -14,6 +14,8 @@ from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 from matplotlib.colors import to_rgb
 with (args.run/'observations.pickle').open('rb') as f: data=pickle.load(f)
 h=data['histories'];counts=data['rod_counts'];ns,nr,nh=[counts[k] for k in ['straight','ring','helical']]
+if len(h[0]['time'])>1 and h[0]['time'][0]==0 and h[0]['time'][1]>1:
+    h=[{key:value[1:] for key,value in history.items()} for history in h]
 t=np.asarray(h[0]['time']);indices=np.unique(np.linspace(0,len(t)-1,8).astype(int))
 def triangles(g):
     a,b,c,d=g[:-1,:-1],g[1:,:-1],g[1:,1:],g[:-1,1:]

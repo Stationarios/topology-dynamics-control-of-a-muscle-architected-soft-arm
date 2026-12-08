@@ -19,6 +19,8 @@ def main():
     with (args.run/'observations.pickle').open('rb') as stream:
         data = pickle.load(stream)
     h = data['histories'][0]
+    if len(h['time'])>1 and h['time'][0]==0 and h['time'][1]>1:
+        h = {key:value[1:] for key,value in h.items()}
     t = np.asarray(h['time']); p = np.asarray(h['position'])
     indices = np.unique(np.linspace(0,len(t)-1,7).astype(int))
     out = args.run/'plots'; out.mkdir(exist_ok=True)

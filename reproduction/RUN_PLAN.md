@@ -11,9 +11,9 @@ The repository lists 14 case groups with 18 entry scripts: Figure3a/b/c each hav
 | Figure4a | 1.5 h | Measured 4.35 h | Complete; grasp plots exported |
 | Figure2e | 2 h | 4–6 h | Interrupted at 79.66%; rerun deferred |
 | Figure3a | 1 h Inject + 1 h Transport | Measured 3.63 h | Complete; plots exported |
-| Figure3b | 1 h Inject + 1 h Transport | 4–6 h total | Inject running; Transport chained |
-| Figure3c | 1 h Inject + 1 h Transport | 4–6 h total | Inject running; Transport chained |
-| Figure4e | 1.5 h listed for the group | Budget 3–4.5 h per orientation | Daytime; run both orientations |
+| Figure3b | 1 h Inject + 1 h Transport | 4–6 h total | Complete; both stages |
+| Figure3c | 1 h Inject + 1 h Transport | 4–6 h total | Complete; both stages |
+| Figure4e | 1.5 h listed for the group | Budget 3–4.5 h per orientation | Both orientations running |
 | Figure4f | 2.5 h | 5–7.5 h | Overnight |
 | Figure4g | 2.5 h | 5–7.5 h | Overnight |
 | Figure4i | 3 h | 6–9 h | Complete; 8.63 h |
