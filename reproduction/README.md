@@ -53,8 +53,11 @@ Export a standalone HTML viewer and XY/XZ/YZ views from a saved run:
 
 Open `plots/centerline_3d.html` in a browser. Drag to rotate, scroll to zoom, and use the time slider to select a saved frame. The overlay option shows seven snapshots. The viewer contains its data and works offline. `plots/centerline_three_views.png` provides static orthographic views. Both outputs display the arm centerline.
 
-Current computing slots: Figure3b and Figure3c (Inject followed by Transport). Figure4i and SIFigure9 overnight baselines are complete; their plots are stored under each run's plots directory.
+## Run status
 
-Current slots: Figure4e GraspCross and GraspRotatedCross. Figure3b and Figure3c completed both stages; plots are available in each baseline-01/plots and baseline-01/transport/plots directory.
+Figure4f, Figure4g, SIFigure10b, and SIFigure11a have completed. Their run directories contain surface sequences, interactive centerlines, three views, object-motion curves, and curvature maps. Figure2e retry-03 and Figure4e rotated half-step-01 are integrating.
 
-Current slots: Figure4f and Figure4g. Their runners save checkpoint.pickle every 30 minutes for partial-output recovery. Figure4e cross is complete with plots; the rotated case stopped with numerical NaNs. Remaining unattempted baselines: SIFigure10b and SIFigure11a.
+- [figure4f: Main Fig. 5F](reports/figure4f.md)
+- [figure4g: Main Fig. 5G-H](reports/figure4g.md)
+- [sifigure10b: SI Fig. S11b](reports/sifigure10b.md)
+- [sifigure11a: SI Fig. S12](reports/sifigure11a.md)

@@ -1,0 +1,21 @@
+{
+  "objects": [
+    {
+      "initial_center_mm": [
+        -17.620250741144137,
+        40.0,
+        -27.82025074114432
+      ],
+      "final_center_mm": [
+        -31.48822565327666,
+        100.98864907583088,
+        -25.535576195476455
+      ],
+      "net_displacement_mm": 62.58718544588825,
+      "final_axis_angle_deg": 108.35130233463656,
+      "maximum_axis_angle_deg": 113.31042902326583
+    }
+  ],
+  "sample_count": 961,
+  "last_sample_time_s": 7.996809999781843
+}

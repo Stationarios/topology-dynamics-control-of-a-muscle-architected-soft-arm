@@ -64,7 +64,7 @@ def main():
         for step in tqdm(range(total_steps)):
             t, _, done = env.step([], t)
             if time.perf_counter()-last_checkpoint >= 1800 or done:
-                checkpoint = dict(time=float(t), step=step+1, histories=env.post_processing_dict_list, pressure_histories=env.post_processing_list_for_pressure_force_dicts, rod_counts=dict(straight=len(env.straight_rod_list),ring=len(env.ring_rod_list_outer),helical=len(env.helical_rod_list)), rendering_fps=env.rendering_fps, system_states=[{k:v for k,v in system.__dict__.items() if isinstance(v,(np.ndarray,int,float,bool,str))} for system in env.rod_list+env.cylinder_list])
+                checkpoint = dict(time=float(t), step=step+1, histories=env.post_processing_dict_list, pressure_histories=env.post_processing_list_for_pressure_force_dicts, rod_counts=dict(straight=len(env.straight_rod_list),ring=len(env.ring_rod_list_outer),helical=len(env.helical_rod_list)), rendering_fps=env.rendering_fps, system_states=[{k:v for k,v in system.__dict__.items() if isinstance(v,(np.ndarray,int,float,bool,str))} for system in env.rod_list+getattr(env, 'cylinder_list', [])])
                 with (output/'checkpoint.pickle.tmp').open('wb') as checkpoint_file:
                     pickle.dump(checkpoint, checkpoint_file, protocol=pickle.HIGHEST_PROTOCOL)
                 (output/'checkpoint.pickle.tmp').replace(output/'checkpoint.pickle')
@@ -101,6 +101,7 @@ def main():
 
 if __name__ == '__main__':
     main()
+
 
 
 

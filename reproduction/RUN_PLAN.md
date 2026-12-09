@@ -38,3 +38,7 @@ Each slot receives a new task after its previous run is saved and checked. Figur
 Figure2e baseline-01 stopped at step 557647/700001 with no traceback. Its metadata retains the last recorded integrating status; the process is absent and no observations were saved. The exit cause is undetermined. The rerun is deferred. Overnight runs use new output directories named overnight-01; the initial short-lived launch metadata remains in baseline-01 for diagnosis.
 
 
+
+## Active retries
+
+Figure2e retry-03 is integrating with the original 7 s model and corrected checkpoint enumeration. Figure4e rotated half-step-01 is integrating for 5 s with a 5e-6 s integration step (1,000,000 steps). The rotated comparison retains the physical parameters and 30 Hz observation sampling. Both runners save periodic snapshots every 30 wall-clock minutes. Initial throughput is approximately 31 steps/s per process; initial remaining estimates are 6 h and 9 h respectively.
