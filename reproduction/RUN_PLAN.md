@@ -42,3 +42,9 @@ Figure2e baseline-01 stopped at step 557647/700001 with no traceback. Its metada
 ## Active retries
 
 Figure2e retry-03 is integrating with the original 7 s model and corrected checkpoint enumeration. Figure4e rotated half-step-01 is integrating for 5 s with a 5e-6 s integration step (1,000,000 steps). The rotated comparison retains the physical parameters and 30 Hz observation sampling. Both runners save periodic snapshots every 30 wall-clock minutes. Initial throughput is approximately 31 steps/s per process; initial remaining estimates are 6 h and 9 h respectively.
+
+## Revised-contact comparison
+
+Figure4e rotated revised-contact-01 is running at the original 1e-5 s time step for 5 s. The isolated revised contact module is the only model change. It saves 30-minute snapshots and local midstep diagnostics every 0.002 s from 3.8 s.
+
+Revised-contact-01 stopped invalid at 4.181540 s. Saved final observations/checkpoint and 191 local diagnostic records; no new run queued.

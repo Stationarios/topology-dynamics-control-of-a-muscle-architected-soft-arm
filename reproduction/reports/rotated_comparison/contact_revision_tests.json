@@ -1,0 +1,185 @@
+{
+  "provenance": {
+    "original": "Connections/contact_with_rigid_body.py",
+    "original_sha256": "ef64f0e806957c7fc3e355d03f8c593f5d110b12fe3ec061c2601d7d9adeb194",
+    "revised_sha256": "4757d0d26c4f5ebff369e24b9524e6b7a35e60638a16dec5f9ad1ca7dec3c234"
+  },
+  "results": {
+    "stationary": {
+      "original": {
+        "force": [
+          0.0,
+          0.0,
+          9.999999999999998
+        ],
+        "finite": true,
+        "balance": 0.0
+      },
+      "revised": {
+        "force": [
+          0.0,
+          0.0,
+          9.999999999999998
+        ],
+        "finite": true,
+        "balance": 0.0
+      }
+    },
+    "approaching": {
+      "original": {
+        "force": [
+          0.0,
+          0.0,
+          30.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      },
+      "revised": {
+        "force": [
+          0.0,
+          0.0,
+          30.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      }
+    },
+    "separating": {
+      "original": {
+        "force": [
+          0.0,
+          0.0,
+          -10.000000000000002
+        ],
+        "finite": true,
+        "balance": 0.0
+      },
+      "revised": {
+        "force": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      }
+    },
+    "no_contact": {
+      "original": {
+        "force": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      },
+      "revised": {
+        "force": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      }
+    },
+    "axis_intersection": {
+      "original": {
+        "force": [
+          null,
+          null,
+          null
+        ],
+        "finite": false,
+        "balance": null
+      },
+      "revised": {
+        "force": [
+          0.0,
+          0.0,
+          -99.99999999999999
+        ],
+        "finite": true,
+        "balance": 1.4210854715202004e-14
+      }
+    },
+    "parallel": {
+      "original": {
+        "force": [
+          9.999999999999998,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      },
+      "revised": {
+        "force": [
+          9.999999999999998,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      }
+    },
+    "near_parallel": {
+      "original": {
+        "force": [
+          9.999999999999998,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      },
+      "revised": {
+        "force": [
+          9.999999999999998,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      }
+    },
+    "wrapper_interval": {
+      "original": {
+        "force": [
+          0.0,
+          0.0,
+          0.0
+        ],
+        "finite": true,
+        "balance": 0.0
+      },
+      "revised": {
+        "force": [
+          0.0,
+          0.0,
+          -24.999999999999996
+        ],
+        "finite": true,
+        "balance": 3.552713678800501e-15
+      }
+    },
+    "degenerate_segment": {
+      "revised": "explicit ValueError"
+    },
+    "distal_endpoint": {
+      "original_node_z_forces": [
+        0.0,
+        4.999999999999999,
+        4.999999999999999
+      ],
+      "revised_node_z_forces": [
+        0.0,
+        6.666666666666665,
+        3.3333333333333326
+      ]
+    }
+  },
+  "assertions": "passed"
+}

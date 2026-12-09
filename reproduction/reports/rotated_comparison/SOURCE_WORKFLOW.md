@@ -161,3 +161,7 @@ Outputs: `contact_geometry_audit.json`, `late_stage_measurements.json`, and `lat
 The available evidence does not show which exact code revision, package stack, settings, or execution path produced the published sequence. Local file hashes establish consistency across our runs; they do not establish equivalence to an unpublished author environment. Different code revisions, geometry/settings, and floating-point/compiler behavior are possibilities, not findings. A faster CPU alone does not explain improved numerical stability.
 
 The strongest next evidence would be the author's exact runnable revision, environment, parameters, and numerical trajectory. Locally, an isolated contact-kernel test can establish the consequences of the interval offset and boundary handling without a full simulation. Any modified-kernel simulation should be recorded separately from the original-source baseline.
+
+## Isolated kernel probes
+
+See [CONTACT_MICROTESTS.md](CONTACT_MICROTESTS.md) for executed counterexamples and [contact_microtests.json](contact_microtests.json) for their inputs and forces.

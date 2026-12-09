@@ -1,0 +1,244 @@
+{
+  "source_sha256": "ef64f0e806957c7fc3e355d03f8c593f5d110b12fe3ec061c2601d7d9adeb194",
+  "k": 100,
+  "nu": 1,
+  "initial_internal_and_external_forces": "zero",
+  "execution": "unchanged Numba-compiled kernel",
+  "results": [
+    {
+      "name": "physical_node_interval",
+      "start": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "edge": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "cylinder_start": [
+        0.0,
+        -2.0,
+        0.5
+      ],
+      "cylinder_edge": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "radius_sum": 0.75,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "distance": 0.5,
+      "overlap": 0.25,
+      "rod_total_force": [
+        0.0,
+        0.0,
+        -24.999999999999996
+      ],
+      "cylinder_force": [
+        0.0,
+        0.0,
+        25.0
+      ],
+      "finite": true,
+      "force_balance": [
+        0.0,
+        0.0,
+        3.552713678800501e-15
+      ]
+    },
+    {
+      "name": "source_midpoint_interval",
+      "start": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "edge": [
+        2.0,
+        0.0,
+        0.0
+      ],
+      "cylinder_start": [
+        0.0,
+        -2.0,
+        0.5
+      ],
+      "cylinder_edge": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "radius_sum": 0.75,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "distance": 1.118033988749895,
+      "overlap": -0.3680339887498949,
+      "rod_total_force": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "cylinder_force": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "finite": true,
+      "force_balance": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "stationary_overlap",
+      "start": [
+        -0.5,
+        0.0,
+        0.9
+      ],
+      "edge": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cylinder_start": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "cylinder_edge": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "radius_sum": 1.0,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "distance": 0.9,
+      "overlap": 0.09999999999999998,
+      "rod_total_force": [
+        0.0,
+        0.0,
+        9.999999999999998
+      ],
+      "cylinder_force": [
+        0.0,
+        0.0,
+        -9.999999999999998
+      ],
+      "finite": true,
+      "force_balance": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "separating_overlap",
+      "start": [
+        -0.5,
+        0.0,
+        0.9
+      ],
+      "edge": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cylinder_start": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "cylinder_edge": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "radius_sum": 1.0,
+      "velocity": [
+        0,
+        0,
+        20
+      ],
+      "distance": 0.9,
+      "overlap": 0.09999999999999998,
+      "rod_total_force": [
+        0.0,
+        0.0,
+        -10.000000000000002
+      ],
+      "cylinder_force": [
+        0.0,
+        0.0,
+        10.000000000000002
+      ],
+      "finite": true,
+      "force_balance": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "name": "zero_axis_distance",
+      "start": [
+        -0.5,
+        0.0,
+        0.0
+      ],
+      "edge": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "cylinder_start": [
+        0.0,
+        -2.0,
+        0.0
+      ],
+      "cylinder_edge": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "radius_sum": 1.0,
+      "velocity": [
+        0,
+        0,
+        0
+      ],
+      "distance": 0.0,
+      "overlap": 1.0,
+      "rod_total_force": [
+        null,
+        null,
+        null
+      ],
+      "cylinder_force": [
+        null,
+        null,
+        null
+      ],
+      "finite": false,
+      "force_balance": [
+        null,
+        null,
+        null
+      ]
+    }
+  ]
+}

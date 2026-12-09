@@ -61,3 +61,6 @@ Figure4f, Figure4g, SIFigure10b, and SIFigure11a have completed. Their run direc
 - [figure4g: Main Fig. 5G-H](reports/figure4g.md)
 - [sifigure10b: SI Fig. S11b](reports/sifigure10b.md)
 - [sifigure11a: SI Fig. S12](reports/sifigure11a.md)
+
+Figure4e rotated revised-contact-01 stopped with NaNs at 4.181540 s using the isolated revised contact module at the original time step. Saved observations and local diagnostics are available. See [experiment log](reports/figure4e_rotated.md) and [revised contact workflow](cases/figure4e_rotated/contact_experiment/README.md).
+
