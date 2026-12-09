@@ -7,7 +7,10 @@ import numpy as np
 import matplotlib
 matplotlib.use('Agg')
 import matplotlib.pyplot as plt
-RUN=ROOT/'reproduction/runs/figure4e_rotated/baseline-01'
+import argparse
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--run',type=Path,default=ROOT/'reproduction/runs/figure4e_rotated/baseline-01')
+RUN=parser.parse_args().run
 with (RUN/'observations.pickle').open('rb') as f: data=pickle.load(f)
 h=data['histories'];out=RUN/'diagnostics';out.mkdir(exist_ok=True)
 time=np.asarray(h[195]['time']);tail=time>=3.5
@@ -48,3 +51,4 @@ axes[-1].legend();fig.suptitle(f'Last sampled state: {time[-1]:.5f} s | markers:
 fig.savefig(out/'peak_locations.png',dpi=170);plt.close(fig)
 (out/'peak_locations.json').write_text(json.dumps(records,indent=2),encoding='utf-8')
 print(json.dumps(records,indent=2))
+

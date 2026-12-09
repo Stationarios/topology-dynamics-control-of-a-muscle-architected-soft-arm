@@ -1,0 +1,51 @@
+{
+  "objects": [
+    {
+      "initial_center_mm": [
+        -22.51516684767256,
+        28.0,
+        -22.51516684767278
+      ],
+      "final_center_mm": [
+        -22.51516684767256,
+        28.0,
+        -22.51516684767278
+      ],
+      "net_displacement_mm": 0.0,
+      "final_axis_angle_deg": 0.0,
+      "maximum_axis_angle_deg": 0.0
+    },
+    {
+      "initial_center_mm": [
+        -22.51516684767257,
+        28.0,
+        -22.515166847672777
+      ],
+      "final_center_mm": [
+        -22.51516684767257,
+        28.0,
+        -22.515166847672777
+      ],
+      "net_displacement_mm": 0.0,
+      "final_axis_angle_deg": 0.0,
+      "maximum_axis_angle_deg": 0.0
+    },
+    {
+      "initial_center_mm": [
+        -22.515166847672557,
+        28.0,
+        -22.515166847672777
+      ],
+      "final_center_mm": [
+        -22.515166847672557,
+        28.0,
+        -22.515166847672777
+      ],
+      "net_displacement_mm": 0.0,
+      "final_axis_angle_deg": 0.0,
+      "maximum_axis_angle_deg": 0.0
+    }
+  ],
+  "sample_count": 126,
+  "last_sample_time_s": 4.1662549998845675
+}

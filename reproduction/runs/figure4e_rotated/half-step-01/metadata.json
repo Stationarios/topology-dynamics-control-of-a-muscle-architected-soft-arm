@@ -15,7 +15,7 @@
     "k_ring_helical_spring_connection_scale": 1.0,
     "k_ring_helical_contact_connection_scale": 96
   },
-  "status": "integrating",
+  "status": "invalid",
   "versions": {
     "numpy": "1.23.5",
     "scipy": "1.10.1",
@@ -173,5 +173,11 @@
   "checkpoint_interval_wall_seconds": 1800,
   "time_step": 5e-06,
   "total_steps": 1000000,
-  "initialization_seconds": 6.30543839999882
+  "initialization_seconds": 6.30543839999882,
+  "reached_time": 4.166954999884541,
+  "completed_steps": 833391,
+  "position_velocity_finite": true,
+  "integration_seconds": 28245.910883899996,
+  "total_seconds": 28252.218613300007,
+  "error": "RuntimeError('Invalid simulation; observations retained for diagnosis')"
 }

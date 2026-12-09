@@ -55,7 +55,7 @@ Open `plots/centerline_3d.html` in a browser. Drag to rotate, scroll to zoom, an
 
 ## Run status
 
-Figure4f, Figure4g, SIFigure10b, and SIFigure11a have completed. Their run directories contain surface sequences, interactive centerlines, three views, object-motion curves, and curvature maps. Figure2e retry-03 and Figure4e rotated half-step-01 are integrating.
+Figure4f, Figure4g, SIFigure10b, and SIFigure11a have completed. Their run directories contain surface sequences, interactive centerlines, three views, object-motion curves, and curvature maps. Figure2e retry-03 completed; Figure4e rotated half-step-01 stopped with numerical instability near 4.167 s. Both have saved-trajectory plots and updated experiment logs.
 
 - [figure4f: Main Fig. 5F](reports/figure4f.md)
 - [figure4g: Main Fig. 5G-H](reports/figure4g.md)

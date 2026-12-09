@@ -1,0 +1,1042 @@
+[
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 3.866289999938215,
+    "curvature_peak": 1.0176060218647576,
+    "curvature_index": 308,
+    "stretch_peak": 1.501758407082702,
+    "external_force_peak": 46595.37623553132,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.11991153586244696,
+        "node_distance_minus_local_radius_mm": -0.36107265552347867
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 14.713265394828678,
+        "node_distance_minus_local_radius_mm": 14.472104275167647
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 17.9141339734125,
+        "node_distance_minus_local_radius_mm": 17.672972853751467
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 3.899619999936953,
+    "curvature_peak": 0.9513563774290305,
+    "curvature_index": 306,
+    "stretch_peak": 1.4713214601273463,
+    "external_force_peak": 46526.10233507321,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.5831551582554395,
+        "node_distance_minus_local_radius_mm": 0.3347230768870166
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 13.09240080615007,
+        "node_distance_minus_local_radius_mm": 12.843968724781648
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 16.810434513425374,
+        "node_distance_minus_local_radius_mm": 16.56200243205695
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 3.9329499999356914,
+    "curvature_peak": 0.9609583709211545,
+    "curvature_index": 306,
+    "stretch_peak": 1.4713594499484848,
+    "external_force_peak": 46639.111371690095,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.25783367184224115,
+        "node_distance_minus_local_radius_mm": 0.009406171054013895
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 11.598205477565813,
+        "node_distance_minus_local_radius_mm": 11.349777976777586
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 15.133939539357371,
+        "node_distance_minus_local_radius_mm": 14.885512038569145
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 3.9662799999344296,
+    "curvature_peak": 0.9690135882122918,
+    "curvature_index": 308,
+    "stretch_peak": 1.5647971823565499,
+    "external_force_peak": 46485.49240676157,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.9208695714555786,
+        "node_distance_minus_local_radius_mm": -1.1631929285032343
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 9.617979147031448,
+        "node_distance_minus_local_radius_mm": 9.375655789983792
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 12.379738350142947,
+        "node_distance_minus_local_radius_mm": 12.137414993095291
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 3.999609999933168,
+    "curvature_peak": 1.0995964836097052,
+    "curvature_index": 308,
+    "stretch_peak": 1.5203161755450245,
+    "external_force_peak": 46685.714089712084,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -1.0576321879187311,
+        "node_distance_minus_local_radius_mm": -1.3003468825619606
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 8.350339514126553,
+        "node_distance_minus_local_radius_mm": 8.107624819483323
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 10.935312412377531,
+        "node_distance_minus_local_radius_mm": 10.692597717734301
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 4.032939999931906,
+    "curvature_peak": 1.156139814611851,
+    "curvature_index": 308,
+    "stretch_peak": 1.565634889203168,
+    "external_force_peak": 46528.27580315168,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -1.0711283807949892,
+        "node_distance_minus_local_radius_mm": -1.3142465961716976
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 7.289141770375865,
+        "node_distance_minus_local_radius_mm": 7.046023554999157
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 9.750324654934142,
+        "node_distance_minus_local_radius_mm": 9.507206439557432
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 4.066269999930644,
+    "curvature_peak": 1.1201119291675203,
+    "curvature_index": 308,
+    "stretch_peak": 1.5494572954150703,
+    "external_force_peak": 46650.56176179717,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.8253133480790709,
+        "node_distance_minus_local_radius_mm": -1.0682891015644977
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.389746681530289,
+        "node_distance_minus_local_radius_mm": 6.1467709280448615
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 8.852424102050138,
+        "node_distance_minus_local_radius_mm": 8.609448348564712
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 4.099599999929382,
+    "curvature_peak": 1.542144286300678,
+    "curvature_index": 310,
+    "stretch_peak": 1.5448668801088046,
+    "external_force_peak": 46558.06473080361,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.8507733689809553,
+        "node_distance_minus_local_radius_mm": -1.0841894759272688
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.14512723399703,
+        "node_distance_minus_local_radius_mm": 5.911711127050717
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 8.312563430784168,
+        "node_distance_minus_local_radius_mm": 8.079147323837855
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 4.132929999928121,
+    "curvature_peak": 1.7330379651659593,
+    "curvature_index": 312,
+    "stretch_peak": 1.564991074997974,
+    "external_force_peak": 46641.602470755395,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -1.062779191304407,
+        "node_distance_minus_local_radius_mm": -1.2926171721094342
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.252243509307627,
+        "node_distance_minus_local_radius_mm": 6.0224055285026
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 8.741452698758748,
+        "node_distance_minus_local_radius_mm": 8.51161471795372
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 195,
+    "time": 4.166259999926859,
+    "curvature_peak": 1.8709163475261992,
+    "curvature_index": 312,
+    "stretch_peak": 1.5776400027422974,
+    "external_force_peak": 46515.58829411792,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -1.0168675331512347,
+        "node_distance_minus_local_radius_mm": -1.2446170106365042
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 7.14734552107825,
+        "node_distance_minus_local_radius_mm": 6.919596043592981
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 9.52245475494117,
+        "node_distance_minus_local_radius_mm": 9.2947052774559
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 3.866289999938215,
+    "curvature_peak": 1.237030617317321,
+    "curvature_index": 282,
+    "stretch_peak": 1.1337326096861369,
+    "external_force_peak": 50890.6786110537,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 10.415606817280278,
+        "node_distance_minus_local_radius_mm": 10.095529575089925
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 7.3379828133667075,
+        "node_distance_minus_local_radius_mm": 7.017905571176355
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 11.829719839535255,
+        "node_distance_minus_local_radius_mm": 11.509642597344902
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 3.899619999936953,
+    "curvature_peak": 1.1013279587513694,
+    "curvature_index": 282,
+    "stretch_peak": 1.1333071983741383,
+    "external_force_peak": 51033.382291694725,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 9.912944769710881,
+        "node_distance_minus_local_radius_mm": 9.594290380915075
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.982779832352199,
+        "node_distance_minus_local_radius_mm": 6.664125443556393
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 11.698778332640064,
+        "node_distance_minus_local_radius_mm": 11.380123943844257
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 3.9329499999356914,
+    "curvature_peak": 0.9828113306199734,
+    "curvature_index": 282,
+    "stretch_peak": 1.133161091132882,
+    "external_force_peak": 50829.39387795046,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 9.35559647167932,
+        "node_distance_minus_local_radius_mm": 9.034127421581246
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.842894251621454,
+        "node_distance_minus_local_radius_mm": 6.521425201523379
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 11.772208499504647,
+        "node_distance_minus_local_radius_mm": 11.450739449406573
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 3.9662799999344296,
+    "curvature_peak": 0.9772695949498185,
+    "curvature_index": 290,
+    "stretch_peak": 1.1332371125712177,
+    "external_force_peak": 51035.21267358137,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 6.988222963879593,
+        "node_distance_minus_local_radius_mm": 6.692474339467358
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 2.067726870198314,
+        "node_distance_minus_local_radius_mm": 1.7719782457860784
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 10.483753192057002,
+        "node_distance_minus_local_radius_mm": 10.188004567644766
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 3.999609999933168,
+    "curvature_peak": 0.9003320330645328,
+    "curvature_index": 290,
+    "stretch_peak": 1.1333358158050084,
+    "external_force_peak": 50860.82920311902,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 6.380950274450463,
+        "node_distance_minus_local_radius_mm": 6.086762221431038
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 1.840531793344499,
+        "node_distance_minus_local_radius_mm": 1.5463437403250746
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 10.17177972837074,
+        "node_distance_minus_local_radius_mm": 9.877591675351317
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 4.032939999931906,
+    "curvature_peak": 0.8082732055760832,
+    "curvature_index": 290,
+    "stretch_peak": 1.13287735653354,
+    "external_force_peak": 50983.94909621532,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 5.896613138192492,
+        "node_distance_minus_local_radius_mm": 5.60189659564555
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 1.619091165649305,
+        "node_distance_minus_local_radius_mm": 1.3243746231023625
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 9.945222883827263,
+        "node_distance_minus_local_radius_mm": 9.650506341280321
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 4.066269999930644,
+    "curvature_peak": 1.0457900051076983,
+    "curvature_index": 256,
+    "stretch_peak": 1.133607533760487,
+    "external_force_peak": 50858.272958039284,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 14.945844684672483,
+        "node_distance_minus_local_radius_mm": 14.56251592726327
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 0.39816492602745956,
+        "node_distance_minus_local_radius_mm": 0.014836168618245715
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 11.332879977878221,
+        "node_distance_minus_local_radius_mm": 10.949551220469008
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 4.099599999929382,
+    "curvature_peak": 1.0822825987900688,
+    "curvature_index": 318,
+    "stretch_peak": 1.133462495197962,
+    "external_force_peak": 50966.167749445005,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.016253311166287254,
+        "node_distance_minus_local_radius_mm": -0.196145215569597
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 5.788619576537878,
+        "node_distance_minus_local_radius_mm": 5.576221049801993
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 6.44414613038129,
+        "node_distance_minus_local_radius_mm": 6.231747603645405
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 4.132929999928121,
+    "curvature_peak": 1.2517297691782423,
+    "curvature_index": 318,
+    "stretch_peak": 1.1321848485036652,
+    "external_force_peak": 50755.47473553514,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.026883985511247488,
+        "node_distance_minus_local_radius_mm": -0.18547926130619283
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.823955087851594,
+        "node_distance_minus_local_radius_mm": 6.611591841034154
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 7.60619938390764,
+        "node_distance_minus_local_radius_mm": 7.3938361370902
+      }
+    ]
+  },
+  {
+    "run": "baseline-01",
+    "rod": 196,
+    "time": 4.166259999926859,
+    "curvature_peak": 1.3303658517397465,
+    "curvature_index": 318,
+    "stretch_peak": 1.1330140739710166,
+    "external_force_peak": 50961.37143972079,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.19454764216697207,
+        "node_distance_minus_local_radius_mm": -0.017583850900343506
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 7.6753083199580665,
+        "node_distance_minus_local_radius_mm": 7.463176826890751
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 8.435918793385586,
+        "node_distance_minus_local_radius_mm": 8.22378730031827
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 3.8662849998959232,
+    "curvature_peak": 0.9319679896354761,
+    "curvature_index": 308,
+    "stretch_peak": 1.5020030175693877,
+    "external_force_peak": 47699.98765560088,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.13531748004296418,
+        "node_distance_minus_local_radius_mm": -0.3764764552887913
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 14.467948843641132,
+        "node_distance_minus_local_radius_mm": 14.226789868395304
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 17.67697712984491,
+        "node_distance_minus_local_radius_mm": 17.435818154599083
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 3.8996149998946614,
+    "curvature_peak": 0.911249488678899,
+    "curvature_index": 306,
+    "stretch_peak": 1.5473023985822878,
+    "external_force_peak": 47710.96538867181,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.6661292112691877,
+        "node_distance_minus_local_radius_mm": 0.41660921533793194
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 12.956501246070932,
+        "node_distance_minus_local_radius_mm": 12.706981250139677
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 16.733840786061897,
+        "node_distance_minus_local_radius_mm": 16.484320790130642
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 3.9329449998933996,
+    "curvature_peak": 0.9712179698001393,
+    "curvature_index": 306,
+    "stretch_peak": 1.5320586899405353,
+    "external_force_peak": 47726.82138197672,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.24506831238279414,
+        "node_distance_minus_local_radius_mm": -0.0037776977873536233
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 11.655061429066862,
+        "node_distance_minus_local_radius_mm": 11.406215418896714
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 15.15851951033882,
+        "node_distance_minus_local_radius_mm": 14.909673500168672
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 3.966274999892138,
+    "curvature_peak": 0.9793708152676887,
+    "curvature_index": 306,
+    "stretch_peak": 1.5591594823809825,
+    "external_force_peak": 47724.801328981535,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.01315755854749412,
+        "node_distance_minus_local_radius_mm": -0.262282575950985
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 10.465303807670779,
+        "node_distance_minus_local_radius_mm": 10.216178790267287
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 13.716631187006517,
+        "node_distance_minus_local_radius_mm": 13.467506169603025
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 3.999604999890876,
+    "curvature_peak": 1.0594359654230234,
+    "curvature_index": 308,
+    "stretch_peak": 1.5146227627237918,
+    "external_force_peak": 47721.36400096874,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.999078646258349,
+        "node_distance_minus_local_radius_mm": -1.2417557251247755
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 8.28002008758281,
+        "node_distance_minus_local_radius_mm": 8.037343008716384
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 10.915363189656404,
+        "node_distance_minus_local_radius_mm": 10.672686110789977
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 4.032934999889615,
+    "curvature_peak": 1.104677704974832,
+    "curvature_index": 308,
+    "stretch_peak": 1.549739129178152,
+    "external_force_peak": 47748.35904908345,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.9102479354298572,
+        "node_distance_minus_local_radius_mm": -1.1532114985327593
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 7.124052399000476,
+        "node_distance_minus_local_radius_mm": 6.881088835897574
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 9.747140089123565,
+        "node_distance_minus_local_radius_mm": 9.504176526020663
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 4.066264999888353,
+    "curvature_peak": 1.1186091134232243,
+    "curvature_index": 310,
+    "stretch_peak": 1.4838351479545495,
+    "external_force_peak": 47725.23076152152,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -1.0281732608973853,
+        "node_distance_minus_local_radius_mm": -1.2650715369755305
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 5.183182643880539,
+        "node_distance_minus_local_radius_mm": 4.946284367802393
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 7.574419071638106,
+        "node_distance_minus_local_radius_mm": 7.337520795559961
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 4.099594999887091,
+    "curvature_peak": 1.5046334322083592,
+    "curvature_index": 310,
+    "stretch_peak": 1.5465961845366927,
+    "external_force_peak": 47739.0038322014,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.8566228612685052,
+        "node_distance_minus_local_radius_mm": -1.0907496194864699
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 5.943640888551766,
+        "node_distance_minus_local_radius_mm": 5.709514130333801
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 8.172528470175669,
+        "node_distance_minus_local_radius_mm": 7.938401711957704
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 4.132924999885829,
+    "curvature_peak": 1.7549620681944245,
+    "curvature_index": 312,
+    "stretch_peak": 1.5894738304643095,
+    "external_force_peak": 47761.187218240026,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -1.106806514635866,
+        "node_distance_minus_local_radius_mm": -1.3375599500606243
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 5.87779639383408,
+        "node_distance_minus_local_radius_mm": 5.647042958409322
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 8.340208802284788,
+        "node_distance_minus_local_radius_mm": 8.10945536686003
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 195,
+    "time": 4.1662549998845675,
+    "curvature_peak": 4.382082880302563,
+    "curvature_index": 357,
+    "stretch_peak": 2.29123776720128,
+    "external_force_peak": 47720.57305996023,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 8.900619091186117,
+        "node_distance_minus_local_radius_mm": 8.838282464283807
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 0.3025145385922672,
+        "node_distance_minus_local_radius_mm": 0.240177911689958
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 5.576717789823753,
+        "node_distance_minus_local_radius_mm": 5.5143811629214445
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 3.8662849998959232,
+    "curvature_peak": 1.218477773073407,
+    "curvature_index": 282,
+    "stretch_peak": 1.1326164641555487,
+    "external_force_peak": 51745.259210136224,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 10.419794274334944,
+        "node_distance_minus_local_radius_mm": 10.098128248416165
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 7.398580450354222,
+        "node_distance_minus_local_radius_mm": 7.076914424435443
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 11.814275417574006,
+        "node_distance_minus_local_radius_mm": 11.492609391655227
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 3.8996149998946614,
+    "curvature_peak": 1.1056950116945936,
+    "curvature_index": 282,
+    "stretch_peak": 1.1330249263516836,
+    "external_force_peak": 51744.70764317165,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 9.89874566314727,
+        "node_distance_minus_local_radius_mm": 9.579135833347168
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 7.100880091787953,
+        "node_distance_minus_local_radius_mm": 6.781270261987851
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 11.768246377863505,
+        "node_distance_minus_local_radius_mm": 11.448636548063403
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 3.9329449998933996,
+    "curvature_peak": 0.9758722627617084,
+    "curvature_index": 282,
+    "stretch_peak": 1.1331268331388338,
+    "external_force_peak": 51763.13517292676,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 9.243552317198924,
+        "node_distance_minus_local_radius_mm": 8.923496595378044
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.83450141160905,
+        "node_distance_minus_local_radius_mm": 6.514445689788171
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 11.73688689656979,
+        "node_distance_minus_local_radius_mm": 11.416831174748909
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 3.966274999892138,
+    "curvature_peak": 0.9391440367922084,
+    "curvature_index": 290,
+    "stretch_peak": 1.1324134947107973,
+    "external_force_peak": 51741.170479720524,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 6.914978053932204,
+        "node_distance_minus_local_radius_mm": 6.617734628287079
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 1.9755252119427809,
+        "node_distance_minus_local_radius_mm": 1.6782817862976553
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 10.402535115276983,
+        "node_distance_minus_local_radius_mm": 10.105291689631857
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 3.999604999890876,
+    "curvature_peak": 0.9201213453989875,
+    "curvature_index": 290,
+    "stretch_peak": 1.1340644293074145,
+    "external_force_peak": 51747.422414846624,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 6.50259322078651,
+        "node_distance_minus_local_radius_mm": 6.20908367709279
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 1.7307264435773018,
+        "node_distance_minus_local_radius_mm": 1.4372168998835824
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 10.181978999962809,
+        "node_distance_minus_local_radius_mm": 9.888469456269089
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 4.032934999889615,
+    "curvature_peak": 0.8545148798740246,
+    "curvature_index": 290,
+    "stretch_peak": 1.1345834576658405,
+    "external_force_peak": 51723.20459274526,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 6.1852406842490915,
+        "node_distance_minus_local_radius_mm": 5.887062808763238
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 1.4564361954899177,
+        "node_distance_minus_local_radius_mm": 1.1582583200040644
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 9.962515238473383,
+        "node_distance_minus_local_radius_mm": 9.66433736298753
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 4.066264999888353,
+    "curvature_peak": 0.897783023955946,
+    "curvature_index": 316,
+    "stretch_peak": 1.1336227770702796,
+    "external_force_peak": 51727.30416958823,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.31562846748066953,
+        "node_distance_minus_local_radius_mm": 0.09602240858017327
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.175297250031452,
+        "node_distance_minus_local_radius_mm": 5.955691191130955
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 7.278572081567313,
+        "node_distance_minus_local_radius_mm": 7.058966022666817
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 4.099594999887091,
+    "curvature_peak": 1.0673223038181914,
+    "curvature_index": 316,
+    "stretch_peak": 1.1333768633823738,
+    "external_force_peak": 51679.91615472626,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": 0.43712508846776377,
+        "node_distance_minus_local_radius_mm": 0.21861089038825424
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.598395827885476,
+        "node_distance_minus_local_radius_mm": 6.379881629805967
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 7.611941678934594,
+        "node_distance_minus_local_radius_mm": 7.393427480855085
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 4.132924999885829,
+    "curvature_peak": 1.112559646691593,
+    "curvature_index": 320,
+    "stretch_peak": 1.1341161771725818,
+    "external_force_peak": 51700.80742852632,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.7820913979316133,
+        "node_distance_minus_local_radius_mm": -0.9899555682023866
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 5.31651816147939,
+        "node_distance_minus_local_radius_mm": 5.108653991208617
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 5.936324488643811,
+        "node_distance_minus_local_radius_mm": 5.728460318373037
+      }
+    ]
+  },
+  {
+    "run": "half-step-01",
+    "rod": 196,
+    "time": 4.1662549998845675,
+    "curvature_peak": 1.5800755117624814,
+    "curvature_index": 320,
+    "stretch_peak": 1.1335164725178188,
+    "external_force_peak": 51685.01889459236,
+    "gaps": [
+      {
+        "object": 197,
+        "node_surface_distance_mm": -0.6178228174052824,
+        "node_distance_minus_local_radius_mm": -0.8243353262937653
+      },
+      {
+        "object": 198,
+        "node_surface_distance_mm": 6.249808758044317,
+        "node_distance_minus_local_radius_mm": 6.043296249155834
+      },
+      {
+        "object": 199,
+        "node_surface_distance_mm": 6.911630754688465,
+        "node_distance_minus_local_radius_mm": 6.705118245799983
+      }
+    ]
+  }
+]
