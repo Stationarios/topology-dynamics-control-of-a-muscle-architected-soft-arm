@@ -8,7 +8,7 @@ Setup validation builds original and half-load environments and compares positio
 
 Normal activation leaves all 96 transverse rings unchanged. Weak treatments scale the original activation factor to 0.5 on proximal indices 0-18 or distal indices 77-95. Rise time 38 ms,exponent 15,80 ms duration,and original integration step are retained. All-ring peak-activation checks restore initial activation before integration. The half-load normal three-step integration and force-ledger readback passed before launch.
 
-Runs: `runs/squid_tentacle/half-load-normal-01/`, `half-load-proximal-01/`, `half-load-distal-01/`. Original controls: baseline-01,weak-proximal-01,weak-distal-01. Independent versioned checkpoints are saved at 40 ms,60 ms,and completion. Batch progress: `reproduction/squid-half-load-batch.json`. Each compute process uses one numerical-library thread.
+Runs: `runs/squid_tentacle/half-load-normal-01/`, `half-load-proximal-01/`, `half-load-distal-01/`. Original controls: baseline-01,weak-proximal-01,weak-distal-01. Independent versioned checkpoints are saved at 40 ms,60 ms,and completion. Batch progress: `reproduction/logs/squid_tentacle/squid-half-load-batch.json`. Each compute process uses one numerical-library thread.
 
 ## Additional mechanical records
 

@@ -1,6 +1,6 @@
 # figure4e_rotated experiment log
 
-Status: invalid, numerical NaN detected at 4.17371 s (417,371 / 500,000 steps). Source case: Cases/Figure4e/GraspRotatedCross/. Comparison: published Figure 5E. Original 5 s duration and activation settings. Outputs: reproduction/runs/figure4e_rotated/baseline-01/. Standard output/error: reproduction/figure4e_rotated.stdout.log and .stderr.log. Numerical-library threads limited to one.
+Status: invalid, numerical NaN detected at 4.17371 s (417,371 / 500,000 steps). Source case: Cases/Figure4e/GraspRotatedCross/. Comparison: published Figure 5E. Original 5 s duration and activation settings. Outputs: reproduction/runs/figure4e_rotated/baseline-01/. Standard output/error: reproduction/logs/figure4e_rotated/figure4e_rotated.stdout.log and .stderr.log. Numerical-library threads limited to one.
 
 The environment reported NaN positions for rod indices 195 and 196. The compute wrapper then saved observations and raised RuntimeError to mark the run invalid. Recorded runtime was 17,630.81 s. observations.pickle contains 403,076,769 bytes, covering sampled times through 4.16626 s. Sampled position/velocity checks passed because the terminal NaN state occurred between callbacks. The full terminal state was not saved. This failure is distinct from Figure2e's unexplained process disappearance. No rerun or model modification was performed during diagnosis.
 
@@ -33,7 +33,7 @@ An independent module and test suite are in `reproduction/cases/figure4e_rotated
 
 ## Revised-contact full-model comparison
 
-Run `revised-contact-01` launched with `compute_revised.py`: source duration 5 s, source time step 1e-5 s, 500,000 steps, unchanged physical parameters and activation. Only the contact implementation is replaced in process. Thread counts are limited to one. Logs: `reproduction/figure4e_rotated-revised-contact-01.stdout.log` and `.stderr.log`. The launcher records the process identifier in `.launch.json`.
+Run `revised-contact-01` launched with `compute_revised.py`: source duration 5 s, source time step 1e-5 s, 500,000 steps, unchanged physical parameters and activation. Only the contact implementation is replaced in process. Thread counts are limited to one. Logs: `reproduction/logs/figure4e_rotated/figure4e_rotated-revised-contact-01.stdout.log` and `.stderr.log`. The launcher records the process identifier in `.launch.json`.
 
 The two-step `revised-smoke-02` integration passed, and both local diagnostic records were read back with finite contact-force arrays of shape (3,360) for rods 195/196. The initial smoke attempt failed from inconsistent Numba module import names; the runner now uses the same import name as the kernel test. No model-parameter change was needed.
 
@@ -61,7 +61,7 @@ The complete field inventory, finite ranges, counts, and sample bad indices are 
 
 Started a new 5 s revised-contact run using the original step and physical parameters. Monitoring begins at 2.5 s with full numerical-array scans every 1 ms at computation-stage boundaries; after 4.1 s, seven previously affected systems are additionally scanned every step. A 50-step recent-state buffer is retained after 4.1 s. First observed NaN/Inf stops the run and saves the stage event, full numerical state, preceding buffer, and observations. Stage summaries and the existing 2 ms local contact-force stream are retained.
 
-Versioned checkpoint files are saved every 30 minutes and at simulated times 2.5,3.8,4.1 s; each valid checkpoint is checked for finite numerical arrays first. They are no longer overwritten by subsequent checkpoints or terminal failures. The normal three-step retention test and injected-NaN integration test both passed before launch. See the contact_experiment README for exact scope and output format. Logs: reproduction/figure4e_rotated-stage-diagnostic-01.stdout.log and .stderr.log. Output: runs/figure4e_rotated/stage-diagnostic-01/.
+Versioned checkpoint files are saved every 30 minutes and at simulated times 2.5,3.8,4.1 s; each valid checkpoint is checked for finite numerical arrays first. They are no longer overwritten by subsequent checkpoints or terminal failures. The normal three-step retention test and injected-NaN integration test both passed before launch. See the contact_experiment README for exact scope and output format. Logs: reproduction/logs/figure4e_rotated/figure4e_rotated-stage-diagnostic-01.stdout.log and .stderr.log. Output: runs/figure4e_rotated/stage-diagnostic-01/.
 
 ## Stage-diagnostic-01: first nonfinite event localized
 

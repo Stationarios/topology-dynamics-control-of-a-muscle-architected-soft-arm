@@ -18,7 +18,7 @@ An isolated scratch-array proxy identifies written entries; temporary sentinel v
 
 Each process saves separate checkpoint directories every 30 wall-clock minutes, at absolute simulated times 3.5,4.0,4.5 s,and on completion/invalid stop. Each checkpoint includes source-format rod restart files, accumulated observations, and a validity/time record. Existing checkpoints are not overwritten. These files retain numerical states; exact arbitrary mid-Transport restart equivalence has not been validated. Original Inject-to-Transport loading follows the already used baseline workflow.
 
-Batch progress: `reproduction/figure3a-local-weakness-batch.json`. Independent stdout/stderr logs use `figure3a-wave-weak50-01.*.log` and `figure3a-wave-dropout-01.*.log`. Numerical-library threads are limited to one per process.
+Batch progress: `reproduction/logs/figure3a/figure3a-local-weakness-batch.json`. Independent stdout/stderr logs use `figure3a-wave-weak50-01.*.log` and `figure3a-wave-dropout-01.*.log`. Numerical-library threads are limited to one per process.
 
 ## Automatic post-processing
 

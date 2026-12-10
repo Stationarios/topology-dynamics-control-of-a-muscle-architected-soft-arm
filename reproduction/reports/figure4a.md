@@ -8,7 +8,7 @@ The launch sets OMP_NUM_THREADS, OPENBLAS_NUM_THREADS, MKL_NUM_THREADS, and NUMB
 
 At the initial parallel check, Figure2c advanced at approximately 41 steps/s and Figure4a at 44 steps/s. Available memory was approximately 9.8 GiB. The Figure2c process ID remained 55732 after browser cleanup, and its log continued advancing.
 
-Status: completed. Compute log: reproduction/figure4a-baseline-01.log. Outputs: reproduction/runs/figure4a/baseline-01/.
+Status: completed. Compute log: reproduction/logs/figure4a/figure4a-baseline-01.log. Outputs: reproduction/runs/figure4a/baseline-01/.
 
 ## Results
 

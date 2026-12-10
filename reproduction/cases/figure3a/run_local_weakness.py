@@ -4,13 +4,14 @@ from pathlib import Path
 from datetime import datetime,timezone
 ROOT=Path(__file__).resolve().parents[3];os.chdir(ROOT);rep=ROOT/'reproduction'
 config=[(.5,'wave-weak50-01'),(0.,'wave-dropout-01')];jobs=[]
+LOGDIR=rep/'logs'/'figure3a';LOGDIR.mkdir(parents=True,exist_ok=True)
 state=dict(started_utc=datetime.now(timezone.utc).isoformat(),status='running',jobs=[])
 def save():
- p=rep/'figure3a-local-weakness-batch.json';tmp=p.with_suffix('.json.tmp');tmp.write_text(json.dumps(state,indent=2));tmp.replace(p)
+ p=LOGDIR/'figure3a-local-weakness-batch.json';tmp=p.with_suffix('.json.tmp');tmp.write_text(json.dumps(state,indent=2));tmp.replace(p)
 for scale,name in config:
  if (rep/'runs/figure3a'/name).exists():raise FileExistsError(name)
 for scale,name in config:
- out=open(rep/f'figure3a-{name}.stdout.log','w');err=open(rep/f'figure3a-{name}.stderr.log','w')
+ out=open(LOGDIR/f'figure3a-{name}.stdout.log','w');err=open(LOGDIR/f'figure3a-{name}.stderr.log','w')
  proc=subprocess.Popen([sys.executable,str(rep/'cases/figure3a/compute_local_weakness.py'),'--scale',str(scale),'--restart',str(rep/'runs/figure3a/baseline-01/inject/restart'),'--output',str(rep/'runs/figure3a'/name)],stdout=out,stderr=err)
  item=dict(scale=scale,run=name,pid=proc.pid,status='running');state['jobs'].append(item);jobs.append((proc,item,out,err));save();print('Started',item,flush=True)
 for proc,item,out,err in jobs:

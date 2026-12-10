@@ -1,8 +1,9 @@
 $ErrorActionPreference='Stop'
 Set-Location 'D:\octopus_sim\topology-dynamics-control-of-a-muscle-architected-soft-arm'
 $root=(Get-Location).Path
-$log=Join-Path $root 'reproduction/overnight-handoff.log'
+$log=Join-Path $root 'reproduction/logs/scheduling/overnight-handoff.log'
 function Log($message) { Add-Content -LiteralPath $log -Value (([DateTime]::UtcNow.ToString('o'))+' '+$message) }
+New-Item -ItemType Directory -Force -Path 'reproduction/logs/scheduling' | Out-Null
 $times=@('2026-12-08T20:00:00Z','2026-12-08T20:30:00Z','2026-12-08T21:00:00Z')
 $env:NUMBA_CACHE_DIR='D:\octopus_sim\.cache\numba-a'
 $env:MPLCONFIGDIR='D:\octopus_sim\.cache\matplotlib'
@@ -27,7 +28,8 @@ foreach($stamp in $times) {
   if(Test-Path -LiteralPath $output) { Log ($case+' skipped: output exists'); continue }
   $live=@($processes | Where-Object { $_.CommandLine -like ('*reproduction/cases/'+$case+'/compute.py*') })
   if($live.Count -gt 0) { Log ($case+' skipped: already running'); continue }
-  $p=Start-Process -FilePath (Join-Path $root '.venv/Scripts/python.exe') -ArgumentList @('-u',('reproduction/cases/'+$case+'/compute.py'),'--output',$output) -WorkingDirectory $root -RedirectStandardOutput ('reproduction/'+$case+'-overnight-02.stdout.log') -RedirectStandardError ('reproduction/'+$case+'-overnight-02.stderr.log') -WindowStyle Hidden -PassThru
+  New-Item -ItemType Directory -Force -Path ('reproduction/logs/'+$case) | Out-Null
+  $p=Start-Process -FilePath (Join-Path $root '.venv/Scripts/python.exe') -ArgumentList @('-u',('reproduction/cases/'+$case+'/compute.py'),'--output',$output) -WorkingDirectory $root -RedirectStandardOutput ('reproduction/logs/'+$case+'/'+$case+'-overnight-02.stdout.log') -RedirectStandardError ('reproduction/logs/'+$case+'/'+$case+'-overnight-02.stderr.log') -WindowStyle Hidden -PassThru
   Log ($case+' launched PID='+$p.Id)
   Start-Sleep -Seconds 5
   if($p.HasExited) { Log ($case+' exited during startup; inspect stderr') }

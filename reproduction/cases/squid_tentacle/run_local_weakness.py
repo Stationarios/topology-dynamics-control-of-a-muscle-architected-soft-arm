@@ -5,14 +5,15 @@ from datetime import datetime,timezone
 ROOT=Path(__file__).resolve().parents[3]
 os.chdir(ROOT)
 rep=ROOT/'reproduction';jobs=[]
+LOGDIR=rep/'logs'/'squid_tentacle';LOGDIR.mkdir(parents=True,exist_ok=True)
 state=dict(started_utc=datetime.now(timezone.utc).isoformat(),status='running',jobs=[])
 def save():
- p=rep/'squid-local-weakness-batch.json';tmp=p.with_suffix('.json.tmp');tmp.write_text(json.dumps(state,indent=2));tmp.replace(p)
+ p=LOGDIR/'squid-local-weakness-batch.json';tmp=p.with_suffix('.json.tmp');tmp.write_text(json.dumps(state,indent=2));tmp.replace(p)
 for region in ['proximal','distal']:
  output=rep/'runs/squid_tentacle'/f'weak-{region}-01'
  if output.exists():raise FileExistsError(output)
 for region in ['proximal','distal']:
- logbase=rep/f'squid-weak-{region}-01';stdout=open(str(logbase)+'.stdout.log','w');stderr=open(str(logbase)+'.stderr.log','w')
+ logbase=LOGDIR/f'squid-weak-{region}-01';stdout=open(str(logbase)+'.stdout.log','w');stderr=open(str(logbase)+'.stderr.log','w')
  process=subprocess.Popen([sys.executable,str(rep/'cases/squid_tentacle/compute_local_weakness.py'),'--region',region,'--output',str(rep/'runs/squid_tentacle'/f'weak-{region}-01')],stdout=stdout,stderr=stderr)
  job=dict(region=region,pid=process.pid,status='running');state['jobs'].append(job);jobs.append((process,job,stdout,stderr));save();print('Started',region,'PID',process.pid,flush=True)
 for process,job,stdout,stderr in jobs:
