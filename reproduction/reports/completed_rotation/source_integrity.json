@@ -1,0 +1,74 @@
+{
+  "cases": [
+    {
+      "case": "squid_tentacle",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure2c",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure2e",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure3a",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure3b",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure3c",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure4a",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure4e_cross",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure4f",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure4g",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "figure4i",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "sifigure9",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "sifigure10b",
+      "checked": 144,
+      "mismatches": []
+    },
+    {
+      "case": "sifigure11a",
+      "checked": 144,
+      "mismatches": []
+    }
+  ]
+}

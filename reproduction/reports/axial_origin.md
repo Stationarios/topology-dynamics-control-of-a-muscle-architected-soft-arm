@@ -39,3 +39,7 @@ The gyroscopic midpoint intervention suppresses late transverse amplification bu
 The sustained driver is localized, and the torque/damping balance explains its magnitude. It remains necessary to determine whether this connection reaction is physically appropriate and energy-consistent, and why original-step and half-step trajectories cross different local thresholds. Numerical completion alone is insufficient to answer those questions. No new simulation was integrated for this investigation.
 
 Reproduction: `reproduction/cases/figure3a/audit_axial_origin.py`. [Checkpoint budgets and hashes](figure3a_angular_updates/axial_origin.json). [Angular-update comparison](figure3a_angular_updates.md). [Completed-case rotation screening](completed_rotation.md).
+
+## Completed-control check
+
+The completed Figure3a baseline independently exhibits coherent ring1 axial spin: measured mean -1228.50 rad/s, versus -1223.74 rad/s from connection drive divided by summed damping. The inferred external torque is applied at the same eight ring-element indices. Figure3b also has coherent spin near -419.17 rad/s on ring3, while Figure3c remains slow. This supports examining the shared connection model beyond the originally failing case. The [cross-case screen](completed_rotation.md) separates direct angular-velocity evidence from magnitude-only energy bounds.

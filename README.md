@@ -66,8 +66,10 @@ Figure mappings are tracked in the [experiment log](reproduction/reports/squid_t
 
 The repository's .gitignore includes NPZ, image, and log patterns. Include these outputs when archiving an experiment. As some of the scripts need txt as data input, this repo has excluded *.txt files from .gitignore.
 
-## Current status & progress
+## Current status and investigations
 
-Currently doing baseline tests to make sure the scripts work and to add and fix stuff to make things go smoothly.  
-Completed baselines: SquidTentacle, Figure2c, Figure4a, and both Figure3a stages. Figure2e stopped at 79.66% and is deferred. Figure4i and SIFigure9 are running as overnight jobs. See the [run plan](reproduction/RUN_PLAN.md) for current assignments and the [figure map](reproduction/FIGURE_MAP.md) for published comparison targets.
-Docs are also updated for more clarity.
+Fourteen of the fifteen runnable baseline branches completed numerically; rotated-cross remains unstable in the tested original, half-step and revised-contact variants. Figure2e retry-03 completed. Numerical completion and physical task agreement are tracked separately in the [paper comparison](reproduction/reports/comparison/comparison_report.html).
+
+Figure3a zero-wave diagnostics identify late transverse angular amplification and a persistent connection-driven axial-spin state. An original-step gyroscopic-midpoint continuation completed to 5 s, but disagrees with the half-step rotational state. See the [rotation audit](reproduction/reports/rotation_audit.md), [axial torque investigation](reproduction/reports/axial_origin.md), and [completed-case rotation screening](reproduction/reports/completed_rotation.md). The screening covers thirteen original completed branches; the saved squid baseline lacks rotational-energy samples.
+
+[Reproduction workflows](reproduction/README.md) organize run data, reports and diagnostics. Loose launcher logs and batch records are grouped under [reproduction/logs/](reproduction/logs/README.md), with an old-to-new path and checksum index. Logs already inside individual runs remain there. The [run plan](reproduction/RUN_PLAN.md) and [figure map](reproduction/FIGURE_MAP.md) describe case coverage and published comparison targets.

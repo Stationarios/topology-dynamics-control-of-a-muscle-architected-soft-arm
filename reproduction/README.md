@@ -69,7 +69,7 @@ Figure4e rotated stage-diagnostic-01 stopped at the first observed nonfinite fie
 
 ## Illustrated paper comparison
 
-The cross-case illustrated audit is in [comparison_report.pdf](reports/comparison/comparison_report.pdf) and the self-contained [HTML report](reports/comparison/comparison_report.html). It pairs published main/SI panels with saved reproduction figures and separates numerical completion, qualitative agreement, missing quantitative measures, and task-level mismatches. The final page proposes three small extensions with controls, metrics, and measured-cost estimates. No proposed extension has been launched.
+The cross-case illustrated audit is in [comparison_report.pdf](reports/comparison/comparison_report.pdf) and the self-contained [HTML report](reports/comparison/comparison_report.html). It pairs published main/SI panels with saved reproduction figures and separates numerical completion, qualitative agreement, missing quantitative measures, and task-level mismatches. The final page proposes three small extensions with controls, metrics, and measured-cost estimates. The original proposals are followed by completed extension records below.
 
 
 Squid local activation-weakness experiment: proximal and distal treatments completed. The three-run comparison with the baseline is available. See [experiment log](reports/squid_local_weakness.md).
@@ -83,3 +83,12 @@ Half-load force-ledger analysis identifies a passive terminal compression/tensio
 Figure3a local stiffening-wave weakness: scale 0.5 completed; scale 0 stopped invalid near 3.797 s. Full/partial trajectory plots and the baseline comparison are available. [Experiment log](reports/figure3a_local_weakness.md).
 
 
+
+## Rotation diagnostics and completed-case screening
+
+- [Angular-update comparison](reports/figure3a_angular_updates.md): original, half-step and gyroscopic-midpoint continuations; figures and interactive centerlines.
+- [Axial-spin source](reports/axial_origin.md): matched-phase torque reconstruction, connection drive, damping balance and frozen-geometry restoring capacity.
+- [Completed-case rotation screen](reports/completed_rotation.md): thirteen branches inspected using direct final-state angular velocities or rigorous rotational-energy bounds; squid baseline is unavailable because its callbacks omit rotational energy.
+- [Minimal rotation laboratory](minimal_models/rotation/index.html): adjustable reduced equation with Chinese explanatory text, analytic solution and two numerical methods.
+
+Loose launcher stdout/stderr logs, batch-state JSON and launch records are stored under `logs/CASE/`. [Log index](logs/README.md) documents the layout and the relocation manifest. Figure3a's recent progress logs are `logs/figure3a/dropout-diagnostic-01.*.log`, `dropout-halfstep-01.*.log` and `dropout-gyro-midpoint-01.*.log`. Existing per-run compute and chain-stage logs remain within their run directories. Shared batch dispatchers write to the case log folder. The historical one-shot handoff script is `common/overnight_handoff.ps1`.

@@ -34,4 +34,9 @@ For figure3b ring 3, direct mean omega3 is -419.17 rad/s; external axial torque 
 
 For figure3c ring 179, direct mean omega3 is -1.40 rad/s; external axial torque divided by the summed rotational damping coefficient gives 253.78 rad/s. This is an approximate drive/damping check, not a complete torque balance; elastic terms remain relevant.
 
-Unavailable cases: [{"case": "squid_tentacle", "run": "baseline-01", "error": "ValueError('Saved callbacks contain no rotational-energy samples; angular-speed inference is unavailable')"}]
+
+Data availability: squid baseline callbacks store neither angular velocity nor rotational energy, so the saved run cannot be screened.
+
+Original-source provenance: all 144 source-file hashes match the recorded values for each of the 14 selected runs. [Integrity records](completed_rotation/source_integrity.json). The checks use the source matching each saved run; the original simulation source files are unchanged.
+
+The 3a baseline torque/damping prediction agrees with its direct mean spin within about 0.4%, independently supporting the connection-driven mechanism outside the failed zero-wave experiment. The 3c estimate disagrees with its small measured spin, illustrating that elastic and other restoring contributions cannot generally be neglected.

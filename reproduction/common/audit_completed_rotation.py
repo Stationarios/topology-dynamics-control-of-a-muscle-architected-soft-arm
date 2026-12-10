@@ -122,7 +122,8 @@ def main():
             top=row['largest_abs_mean_omega3'];balance=top['torque_balance']
             lines+=['',f"For {row['case']} ring {top['ring']}, direct mean omega3 is {top['mean_omega3']:.2f} rad/s; external axial torque divided by the summed rotational damping coefficient gives {balance['drive_over_damping_spin_estimate']:.2f} rad/s. This is an approximate drive/damping check, not a complete torque balance; elastic terms remain relevant."]
     errors=[r for r in results if 'error' in r]
-    if errors:lines+=['','Unavailable cases: '+json.dumps(errors)]
+    if errors:
+        lines+=['','Data availability: squid baseline callbacks store neither angular velocity nor rotational energy, so the saved run cannot be screened.']
     (ROOT/'reproduction/reports/completed_rotation.md').write_text('\n'.join(lines)+'\n',encoding='utf-8')
     print('Completed screening:',len(valid),'of',len(SPECS),flush=True)
 

@@ -53,3 +53,6 @@ The central-rod curvature centroid reaches approximately s/L=0.882 in the comple
 The callback energy sums contain individual rod energies only. They omit connection potential energies and activation work and must not be treated as a conserved energy of the whole active arm. Callback-based comparisons use nearest saved times, which are recorded in the metrics. Angular velocities are evaluated from full checkpoint states, since ring callbacks do not store omega.
 
 `reproduction/cases/figure3a/compare_angular_updates.py` generates the comparison figures, CSVs and main metrics from saved observations and checkpoints. Common plotting tools produce the surface sequence, central-line viewer, three views and curvature maps. The diagnostic observations use the legacy two-field schema; `--rod-counts 9 180 8` supplies their verified topology without rewriting the original data.
+
+
+Further investigation: [axial-spin source and torque budgets](axial_origin.md), [completed-case rotation screening](completed_rotation.md). Loose diagnostic logs are now under `reproduction/logs/figure3a/`; the [relocation index](../logs/relocation_index.json) records old paths.

@@ -436,7 +436,9 @@
       "old": "reproduction/overnight_handoff.ps1",
       "new": "reproduction/common/overnight_handoff.ps1",
       "bytes": 2703,
-      "sha256": "a81eb7625735d4660e0412da2b6ed8771972bb207796ec5c04ab6690ede99493"
+      "sha256": "a81eb7625735d4660e0412da2b6ed8771972bb207796ec5c04ab6690ede99493",
+      "current_sha256": "728cec64267764d2d215f9b5c402da29f031787f8bd6b9731d4c8617c6cb5e61",
+      "note": "Moved script updated to use the new log paths; sha256 records its original content."
     }
   ],
   "policy": "Loose launcher stdout/stderr, batch records and scheduling logs grouped by case. Existing logs already inside an individual run remain there. Raw log bytes preserved."

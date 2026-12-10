@@ -8,7 +8,7 @@ Runs: `runs/squid_tentacle/weak-proximal-01/` and `weak-distal-01/`. Each stores
 
 The batch starts both compute processes with numerical-library thread counts limited to one. On success it runs the standard squid plots and then overlays all three runs in `reports/squid_local_weakness/comparison.png` and `.svg`. Numerical outcomes are in `metrics.json`, with sampled curves in CSV files. There is no raw experimental-data fit in this comparison. Measures: peak total length, peak extension velocity, their times, final sampled length, and minimum extension velocity. This is an activation perturbation, not a tissue-damage model. The final total-length percentage includes the unchanged club contribution.
 
-A proximal three-step smoke integration and an all-ring peak-activation check passed before launch. Batch progress: `reproduction/logs/squid_tentacle/squid-local-weakness-batch.json`. Individual stdout/stderr logs: `reproduction/squid-weak-proximal-01.*.log` and `squid-weak-distal-01.*.log`.
+A proximal three-step smoke integration and an all-ring peak-activation check passed before launch. Batch progress: `reproduction/logs/squid_tentacle/squid-local-weakness-batch.json`. Individual stdout/stderr logs: `reproduction/logs/squid_tentacle/squid-weak-proximal-01.*.log` and `squid-weak-distal-01.*.log`.
 
 
 ## Completed comparison
