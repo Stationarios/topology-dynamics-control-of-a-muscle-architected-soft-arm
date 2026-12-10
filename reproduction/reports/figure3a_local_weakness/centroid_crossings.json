@@ -1,0 +1,29 @@
+[
+  {
+    "scale": 1.0,
+    "centroid_first_crossing_s": {
+      "0.35": 3.2318188860291754,
+      "0.55": 3.4954410766955926,
+      "0.8": 3.6477547814416593
+    },
+    "definition": "Interpolated squared-curvature centroid crossing; not bend-peak arrival or physical wavefront speed."
+  },
+  {
+    "scale": 0.5,
+    "centroid_first_crossing_s": {
+      "0.35": 3.2318188860291754,
+      "0.55": 3.488731171522591,
+      "0.8": 3.6525099720574667
+    },
+    "definition": "Interpolated squared-curvature centroid crossing; not bend-peak arrival or physical wavefront speed."
+  },
+  {
+    "scale": 0.0,
+    "centroid_first_crossing_s": {
+      "0.35": 3.2318188860291754,
+      "0.55": 3.4904748049950975,
+      "0.8": 3.662948048122663
+    },
+    "definition": "Interpolated squared-curvature centroid crossing; not bend-peak arrival or physical wavefront speed."
+  }
+]

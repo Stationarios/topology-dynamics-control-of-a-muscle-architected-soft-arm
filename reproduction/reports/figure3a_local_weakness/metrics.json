@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "run": "baseline-01/transport",
+      "scale": 1.0,
+      "status": "completed",
+      "stop_time_s": 5.000009999895295,
+      "last_time_s": 4.998009999895371,
+      "maximum_bending_curvature_per_mm": 0.5053852278024243,
+      "maximum_band_curvature_per_mm": 0.06510954733597776,
+      "last_sample_band_mean_curvature_per_mm": 0.0001872869047561512,
+      "final_band_mean_curvature_per_mm": 0.0001872869047561512,
+      "final_interior_mean_curvature_per_mm": 0.037030243833757366,
+      "last_sample_curvature_centroid": 0.8816529413924225,
+      "final_curvature_centroid": 0.8816529413924225,
+      "runtime_seconds": 5511.540254399995
+    },
+    {
+      "run": "wave-weak50-01",
+      "scale": 0.5,
+      "status": "completed",
+      "stop_time_s": 5.000009999895295,
+      "last_time_s": 4.998009999895371,
+      "maximum_bending_curvature_per_mm": 0.48551937478274737,
+      "maximum_band_curvature_per_mm": 0.06075299374823117,
+      "last_sample_band_mean_curvature_per_mm": 0.00016711880920475207,
+      "final_band_mean_curvature_per_mm": 0.00016711880920475207,
+      "final_interior_mean_curvature_per_mm": 0.0373330621780858,
+      "last_sample_curvature_centroid": 0.8812678233543474,
+      "final_curvature_centroid": 0.8812678233543474,
+      "runtime_seconds": 6462.342250500005
+    },
+    {
+      "run": "wave-dropout-01",
+      "scale": 0.0,
+      "status": "invalid",
+      "stop_time_s": 3.7965699999408544,
+      "last_time_s": 3.7818299999414124,
+      "maximum_bending_curvature_per_mm": 0.060707365627945716,
+      "maximum_band_curvature_per_mm": 0.060707365627945716,
+      "last_sample_band_mean_curvature_per_mm": 0.002438017863629685,
+      "final_band_mean_curvature_per_mm": null,
+      "final_interior_mean_curvature_per_mm": null,
+      "last_sample_curvature_centroid": 0.825743835469415,
+      "final_curvature_centroid": null,
+      "runtime_seconds": 2424.6878335000074
+    }
+  ],
+  "metric_scope": "Curvature magnitude and interior centroid; automatic output does not classify packet transmission or validate bend velocity."
+}

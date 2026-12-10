@@ -1,0 +1,26 @@
+[
+  {
+    "pair": [
+      "original",
+      "midpoint"
+    ],
+    "centerline_rms_distance_mm": 0.01031416537621061,
+    "tip_distance_mm": 0.02031616734370663
+  },
+  {
+    "pair": [
+      "half",
+      "midpoint"
+    ],
+    "centerline_rms_distance_mm": 0.9676516650404402,
+    "tip_distance_mm": 0.6835799328109121
+  },
+  {
+    "pair": [
+      "original",
+      "half"
+    ],
+    "centerline_rms_distance_mm": 0.9689820248694039,
+    "tip_distance_mm": 0.6885672704807674
+  }
+]

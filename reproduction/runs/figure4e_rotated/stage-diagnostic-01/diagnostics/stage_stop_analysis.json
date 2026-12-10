@@ -1,0 +1,752 @@
+{
+  "event": {
+    "step": 418153,
+    "time": 4.181529999926281,
+    "stage": "after_kinematic_and_value_constraints",
+    "scope": "suspect systems",
+    "fields": [
+      {
+        "system": 195,
+        "field": "director_collection",
+        "count": 90,
+        "indices": [
+          [
+            0,
+            0,
+            348
+          ],
+          [
+            0,
+            0,
+            349
+          ],
+          [
+            0,
+            0,
+            350
+          ],
+          [
+            0,
+            0,
+            351
+          ],
+          [
+            0,
+            0,
+            352
+          ],
+          [
+            0,
+            0,
+            353
+          ]
+        ]
+      }
+    ]
+  },
+  "all_system_nonfinite_fields": [
+    {
+      "system": 195,
+      "field": "director_collection"
+    }
+  ],
+  "rotation_replay_bad_elements": [
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357
+  ],
+  "director_bad_elements": [
+    348,
+    349,
+    350,
+    351,
+    352,
+    353,
+    354,
+    355,
+    356,
+    357
+  ],
+  "maximum_finite_omega": 1.0979747829597949e+189,
+  "passive_polynomial_coefficients": [
+    -13.1324361826405,
+    182.62767615193317,
+    -1089.1007813033896,
+    3631.242969652496,
+    -7388.974887928677,
+    9375.769188418119,
+    -7227.6804650509675,
+    3089.404581277373,
+    -560.1723677218586
+  ],
+  "large_stretch_zero_crossings": [
+    2.8251580220993064
+  ],
+  "recent_states": [
+    {
+      "step": 418103,
+      "time_s": 4.1810299999263,
+      "max_velocity": 8907.368389214229,
+      "max_omega": 78331.32138530663,
+      "max_alpha": 2482584591.490364,
+      "max_internal_stress": 93326.31659877823,
+      "max_dilatation": 1.6369317995270747,
+      "tip_material_stretch": 0.37408328612351505,
+      "tip_axial_internal_stress": -420.20471503333164
+    },
+    {
+      "step": 418104,
+      "time_s": 4.181039999926299,
+      "max_velocity": 7760.766097737886,
+      "max_omega": 87938.88019579664,
+      "max_alpha": 2210257646.1258016,
+      "max_internal_stress": 89468.884952566,
+      "max_dilatation": 1.6371747618814405,
+      "tip_material_stretch": 0.41724506560282637,
+      "tip_axial_internal_stress": -390.0228565034932
+    },
+    {
+      "step": 418105,
+      "time_s": 4.181049999926299,
+      "max_velocity": 6196.535349234813,
+      "max_omega": 86493.24844474191,
+      "max_alpha": 3696449699.407707,
+      "max_internal_stress": 93326.3422874779,
+      "max_dilatation": 1.636976703595533,
+      "tip_material_stretch": 0.23890670621164856,
+      "tip_axial_internal_stress": -514.7300210023075
+    },
+    {
+      "step": 418106,
+      "time_s": 4.1810599999262985,
+      "max_velocity": 7938.1992864509175,
+      "max_omega": 67364.74404505912,
+      "max_alpha": 4890138055.621896,
+      "max_internal_stress": 89468.88347096408,
+      "max_dilatation": 1.637226287463148,
+      "tip_material_stretch": 0.10859861428742879,
+      "tip_axial_internal_stress": -605.8509257285634
+    },
+    {
+      "step": 418107,
+      "time_s": 4.181069999926298,
+      "max_velocity": 8899.693803405253,
+      "max_omega": 59066.075410651894,
+      "max_alpha": 3872031439.7669168,
+      "max_internal_stress": 93326.36577892203,
+      "max_dilatation": 1.6370254935222903,
+      "tip_material_stretch": 0.15961299664515582,
+      "tip_axial_internal_stress": -570.1779555711112
+    },
+    {
+      "step": 418108,
+      "time_s": 4.181079999926298,
+      "max_velocity": 10640.226752662822,
+      "max_omega": 30404.908455883982,
+      "max_alpha": 3534244539.759879,
+      "max_internal_stress": 89468.8815504897,
+      "max_dilatation": 1.6372626882952208,
+      "tip_material_stretch": 0.1748220726330807,
+      "tip_axial_internal_stress": -559.5426623701637
+    },
+    {
+      "step": 418109,
+      "time_s": 4.181089999926297,
+      "max_velocity": 12132.342622545184,
+      "max_omega": 21391.29159034576,
+      "max_alpha": 1846120310.0803006,
+      "max_internal_stress": 93326.38681814249,
+      "max_dilatation": 1.637041616009002,
+      "tip_material_stretch": 0.0838317850442234,
+      "tip_axial_internal_stress": -623.1696958411209
+    },
+    {
+      "step": 418110,
+      "time_s": 4.181099999926297,
+      "max_velocity": 12531.458008762878,
+      "max_omega": 16744.167592039783,
+      "max_alpha": 2822555942.7581067,
+      "max_internal_stress": 89468.88024719161,
+      "max_dilatation": 1.6372629595504105,
+      "tip_material_stretch": -0.02773928087800126,
+      "tip_axial_internal_stress": -701.1883078703578
+    },
+    {
+      "step": 418111,
+      "time_s": 4.181109999926297,
+      "max_velocity": 12731.761206389427,
+      "max_omega": 65345.96616780589,
+      "max_alpha": 5851169833.057058,
+      "max_internal_stress": 93326.40517947897,
+      "max_dilatation": 1.6370313313331342,
+      "tip_material_stretch": -0.0423568024014187,
+      "tip_axial_internal_stress": -711.4099431226331
+    },
+    {
+      "step": 418112,
+      "time_s": 4.181119999926296,
+      "max_velocity": 13059.668459810659,
+      "max_omega": 123229.2969257971,
+      "max_alpha": 5788333075.799121,
+      "max_internal_stress": 89468.88061927214,
+      "max_dilatation": 1.6372493762886222,
+      "tip_material_stretch": 0.37762260372215417,
+      "tip_axial_internal_stress": -417.7297664945325
+    },
+    {
+      "step": 418113,
+      "time_s": 4.181129999926296,
+      "max_velocity": 13819.790805625351,
+      "max_omega": 126737.49218430948,
+      "max_alpha": 1210571127.7300315,
+      "max_internal_stress": 93326.42068047592,
+      "max_dilatation": 1.6370093403299015,
+      "tip_material_stretch": 0.8507438746843901,
+      "tip_axial_internal_stress": -86.88892907066639
+    },
+    {
+      "step": 418114,
+      "time_s": 4.1811399999262955,
+      "max_velocity": 13376.153080190836,
+      "max_omega": 37238.85586703716,
+      "max_alpha": 10856379737.868769,
+      "max_internal_stress": 89468.88366933094,
+      "max_dilatation": 1.637217857137696,
+      "tip_material_stretch": -0.027852278427904054,
+      "tip_axial_internal_stress": -701.267323983839
+    },
+    {
+      "step": 418115,
+      "time_s": 4.181149999926295,
+      "max_velocity": 12895.116556355782,
+      "max_omega": 130646.80510595732,
+      "max_alpha": 14882049991.157907,
+      "max_internal_stress": 93326.4331962614,
+      "max_dilatation": 1.6369735950717985,
+      "tip_material_stretch": -0.25471300264920127,
+      "tip_axial_internal_stress": -859.9048585578225
+    },
+    {
+      "step": 418116,
+      "time_s": 4.181159999926295,
+      "max_velocity": 11328.544538041253,
+      "max_omega": 96495.34068219393,
+      "max_alpha": 19952296343.215412,
+      "max_internal_stress": 89468.89027971402,
+      "max_dilatation": 1.6371796010125639,
+      "tip_material_stretch": 1.2824306932639187,
+      "tip_axial_internal_stress": 2329.272474968561
+    },
+    {
+      "step": 418117,
+      "time_s": 4.181169999926294,
+      "max_velocity": 11172.426147423246,
+      "max_omega": 73766.4129542305,
+      "max_alpha": 14264257128.04273,
+      "max_internal_stress": 93326.44267312334,
+      "max_dilatation": 1.6369351133878882,
+      "tip_material_stretch": 0.021256222221621712,
+      "tip_axial_internal_stress": -666.9270850711471
+    },
+    {
+      "step": 418118,
+      "time_s": 4.181179999926294,
+      "max_velocity": 10961.956117210313,
+      "max_omega": 74963.51541958124,
+      "max_alpha": 2671783097.789189,
+      "max_internal_stress": 89468.90114788245,
+      "max_dilatation": 1.736429480217502,
+      "tip_material_stretch": 1.063900797634232,
+      "tip_axial_internal_stress": 169.7957933197839
+    },
+    {
+      "step": 418119,
+      "time_s": 4.181189999926294,
+      "max_velocity": 7510.746398404181,
+      "max_omega": 535189.488037089,
+      "max_alpha": 55745569175.27399,
+      "max_internal_stress": 93326.44913848226,
+      "max_dilatation": 1.8981403567363697,
+      "tip_material_stretch": 1.7998152184843264,
+      "tip_axial_internal_stress": 6421.446275393215
+    },
+    {
+      "step": 418120,
+      "time_s": 4.181199999926293,
+      "max_velocity": 5269.019558463603,
+      "max_omega": 475498.5728974951,
+      "max_alpha": 101068806093.4584,
+      "max_internal_stress": 89468.91672832976,
+      "max_dilatation": 1.9974373413130069,
+      "tip_material_stretch": 1.6633928803284683,
+      "tip_axial_internal_stress": 5443.090731230071
+    },
+    {
+      "step": 418121,
+      "time_s": 4.181209999926293,
+      "max_velocity": 3577.4962059911522,
+      "max_omega": 507238.32348124566,
+      "max_alpha": 98273689637.87407,
+      "max_internal_stress": 93326.45270613041,
+      "max_dilatation": 2.057686389947537,
+      "tip_material_stretch": 1.4762808937796446,
+      "tip_axial_internal_stress": 4184.935028608008
+    },
+    {
+      "step": 418122,
+      "time_s": 4.1812199999262925,
+      "max_velocity": 2281.388436529851,
+      "max_omega": 244093.0599196623,
+      "max_alpha": 75133138340.09079,
+      "max_internal_stress": 89468.93718825278,
+      "max_dilatation": 2.097812066646684,
+      "tip_material_stretch": 2.041426740764526,
+      "tip_axial_internal_stress": 8496.076993273944
+    },
+    {
+      "step": 418123,
+      "time_s": 4.181229999926292,
+      "max_velocity": 2133.8178804927834,
+      "max_omega": 63877.40019120381,
+      "max_alpha": 18021565972.845848,
+      "max_internal_stress": 93326.45357496192,
+      "max_dilatation": 2.064234310888284,
+      "tip_material_stretch": -2.0350402409608668,
+      "tip_axial_internal_stress": -2104.8392771977406
+    },
+    {
+      "step": 418124,
+      "time_s": 4.181239999926292,
+      "max_velocity": 2243.626325744509,
+      "max_omega": 247138.7114701119,
+      "max_alpha": 18326131127.89081,
+      "max_internal_stress": 89468.96238430309,
+      "max_dilatation": 2.025366509619289,
+      "tip_material_stretch": -1.6684840477079246,
+      "tip_axial_internal_stress": -1848.5165003924092
+    },
+    {
+      "step": 418125,
+      "time_s": 4.181249999926291,
+      "max_velocity": 5148.920504539641,
+      "max_omega": 788294.6082388293,
+      "max_alpha": 54115589676.87173,
+      "max_internal_stress": 93326.45202090862,
+      "max_dilatation": 1.9838051431055506,
+      "tip_material_stretch": 1.7836648746640862,
+      "tip_axial_internal_stress": 6295.295405622371
+    },
+    {
+      "step": 418126,
+      "time_s": 4.181259999926291,
+      "max_velocity": 5971.750191508482,
+      "max_omega": 687390.9162042432,
+      "max_alpha": 10090369203.458612,
+      "max_internal_stress": 89468.99186226867,
+      "max_dilatation": 1.8924677080258068,
+      "tip_material_stretch": -1.4911044977053582,
+      "tip_axial_internal_stress": -1724.4798052225535
+    },
+    {
+      "step": 418127,
+      "time_s": 4.181269999926291,
+      "max_velocity": 8776.147776573041,
+      "max_omega": 33874.196133178135,
+      "max_alpha": 68684328406.13338,
+      "max_internal_stress": 93326.44838202953,
+      "max_dilatation": 1.7988994583957116,
+      "tip_material_stretch": 1.669794800062676,
+      "tip_axial_internal_stress": 5485.223950323115
+    },
+    {
+      "step": 418128,
+      "time_s": 4.18127999992629,
+      "max_velocity": 11734.761416471698,
+      "max_omega": 337770.27538970683,
+      "max_alpha": 33831790753.261616,
+      "max_internal_stress": 89469.02488331265,
+      "max_dilatation": 1.6543560685527556,
+      "tip_material_stretch": 1.5576571327559239,
+      "tip_axial_internal_stress": 4759.125364986249
+    },
+    {
+      "step": 418129,
+      "time_s": 4.18128999992629,
+      "max_velocity": 12501.847347070507,
+      "max_omega": 400407.172082522,
+      "max_alpha": 6263689669.281515,
+      "max_internal_stress": 93326.44303851634,
+      "max_dilatation": 1.636897033214628,
+      "tip_material_stretch": -0.7319291088031603,
+      "tip_axial_internal_stress": -1193.6091028650594
+    },
+    {
+      "step": 418130,
+      "time_s": 4.181299999926289,
+      "max_velocity": 13225.061466635349,
+      "max_omega": 161792.78257462487,
+      "max_alpha": 23861438950.78971,
+      "max_internal_stress": 89469.06047337328,
+      "max_dilatation": 1.6371168300169476,
+      "tip_material_stretch": -0.9974208881179312,
+      "tip_axial_internal_stress": -1379.260283626835
+    },
+    {
+      "step": 418131,
+      "time_s": 4.181309999926289,
+      "max_velocity": 14048.910879308447,
+      "max_omega": 238727.73054402103,
+      "max_alpha": 7693494796.939615,
+      "max_internal_stress": 93326.43638879951,
+      "max_dilatation": 1.6368848333451866,
+      "tip_material_stretch": -0.4383005673432969,
+      "tip_axial_internal_stress": -988.282649563653
+    },
+    {
+      "step": 418132,
+      "time_s": 4.181319999926289,
+      "max_velocity": 13864.452755213231,
+      "max_omega": 140091.02866147005,
+      "max_alpha": 9863670188.255098,
+      "max_internal_stress": 89469.09749221907,
+      "max_dilatation": 1.637095729798372,
+      "tip_material_stretch": 0.6822651532400984,
+      "tip_axial_internal_stress": -204.7015169033128
+    },
+    {
+      "step": 418133,
+      "time_s": 4.181329999926288,
+      "max_velocity": 14398.872814319559,
+      "max_omega": 32303.257775650636,
+      "max_alpha": 10781530523.551336,
+      "max_internal_stress": 93326.42882497577,
+      "max_dilatation": 1.6368586630714133,
+      "tip_material_stretch": -0.47254324602779585,
+      "tip_axial_internal_stress": -1012.2276234782166
+    },
+    {
+      "step": 418134,
+      "time_s": 4.181339999926288,
+      "max_velocity": 15631.021975335452,
+      "max_omega": 29242.5207546205,
+      "max_alpha": 3708182043.0171657,
+      "max_internal_stress": 89469.13471460133,
+      "max_dilatation": 1.6370710148602794,
+      "tip_material_stretch": -0.46927379976533823,
+      "tip_axial_internal_stress": -1009.9413886251865
+    },
+    {
+      "step": 418135,
+      "time_s": 4.1813499999262875,
+      "max_velocity": 17238.600184342482,
+      "max_omega": 23861.187597236527,
+      "max_alpha": 1590600724.359844,
+      "max_internal_stress": 93326.42071011665,
+      "max_dilatation": 1.6368327066188395,
+      "tip_material_stretch": -0.26540418408988176,
+      "tip_axial_internal_stress": -867.3809109739219
+    },
+    {
+      "step": 418136,
+      "time_s": 4.181359999926287,
+      "max_velocity": 18390.23641015727,
+      "max_omega": 55411.17996315302,
+      "max_alpha": 3649920633.6994414,
+      "max_internal_stress": 89469.17091483746,
+      "max_dilatation": 1.6370443727544641,
+      "tip_material_stretch": 0.03088231921430118,
+      "tip_axial_internal_stress": -660.1958172427014
+    },
+    {
+      "step": 418137,
+      "time_s": 4.181369999926287,
+      "max_velocity": 18507.806053494565,
+      "max_omega": 97009.09971686831,
+      "max_alpha": 4159791975.3715286,
+      "max_internal_stress": 93326.41236021185,
+      "max_dilatation": 1.6368112927078067,
+      "tip_material_stretch": 0.43274666751231883,
+      "tip_axial_internal_stress": -379.1830078813473
+    },
+    {
+      "step": 418138,
+      "time_s": 4.181379999926286,
+      "max_velocity": 18345.74147097801,
+      "max_omega": 87067.58816623517,
+      "max_alpha": 3334094766.162484,
+      "max_internal_stress": 89469.20494567847,
+      "max_dilatation": 1.637041590451306,
+      "tip_material_stretch": 0.4160067721302929,
+      "tip_axial_internal_stress": -390.8887614512801
+    },
+    {
+      "step": 418139,
+      "time_s": 4.181389999926286,
+      "max_velocity": 18224.21888754513,
+      "max_omega": 103196.82630122395,
+      "max_alpha": 9996588329.245989,
+      "max_internal_stress": 93326.40403301534,
+      "max_dilatation": 1.6368319277283876,
+      "tip_material_stretch": -0.1589563883306715,
+      "tip_axial_internal_stress": -792.9448624333928
+    },
+    {
+      "step": 418140,
+      "time_s": 4.181399999926286,
+      "max_velocity": 18296.898494193294,
+      "max_omega": 137528.91711085584,
+      "max_alpha": 7444020816.753832,
+      "max_internal_stress": 89469.23580272724,
+      "max_dilatation": 1.637076289716385,
+      "tip_material_stretch": 0.6428609238151132,
+      "tip_axial_internal_stress": -232.25582287330334
+    },
+    {
+      "step": 418141,
+      "time_s": 4.181409999926285,
+      "max_velocity": 16520.040080846302,
+      "max_omega": 479127.85694443225,
+      "max_alpha": 34159893983.35764,
+      "max_internal_stress": 93326.39592547485,
+      "max_dilatation": 1.705998969301279,
+      "tip_material_stretch": 1.2958407929087588,
+      "tip_axial_internal_stress": 2479.499544612846
+    },
+    {
+      "step": 418142,
+      "time_s": 4.181419999926285,
+      "max_velocity": 15193.711220742602,
+      "max_omega": 181089.58405572735,
+      "max_alpha": 66021744100.01595,
+      "max_internal_stress": 89469.26266749101,
+      "max_dilatation": 1.9346153912219086,
+      "tip_material_stretch": 1.338047155591715,
+      "tip_axial_internal_stress": 2936.055718338161
+    },
+    {
+      "step": 418143,
+      "time_s": 4.1814299999262845,
+      "max_velocity": 14684.538166463815,
+      "max_omega": 101075.32355308457,
+      "max_alpha": 28216490760.88119,
+      "max_internal_stress": 93326.3881800178,
+      "max_dilatation": 2.1243331561890257,
+      "tip_material_stretch": -1.9072102575191923,
+      "tip_axial_internal_stress": -2015.4512463368364
+    },
+    {
+      "step": 418144,
+      "time_s": 4.181439999926284,
+      "max_velocity": 14657.32302652927,
+      "max_omega": 218537.78213820898,
+      "max_alpha": 11746245858.51244,
+      "max_internal_stress": 89469.28492496727,
+      "max_dilatation": 2.296042368026226,
+      "tip_material_stretch": 0.3606559114524801,
+      "tip_axial_internal_stress": -429.59411295985984
+    },
+    {
+      "step": 418145,
+      "time_s": 4.181449999926284,
+      "max_velocity": 14418.900005319783,
+      "max_omega": 36574.31134194386,
+      "max_alpha": 18196347079.62651,
+      "max_internal_stress": 93326.3808988493,
+      "max_dilatation": 2.468075177914964,
+      "tip_material_stretch": 0.943662135025124,
+      "tip_axial_internal_stress": -21.913716688911204
+    },
+    {
+      "step": 418146,
+      "time_s": 4.181459999926283,
+      "max_velocity": 14039.117648748608,
+      "max_omega": 234168.52143859176,
+      "max_alpha": 27074283278.05356,
+      "max_internal_stress": 89469.30215523696,
+      "max_dilatation": 2.6415632656730015,
+      "tip_material_stretch": -0.05710351085003684,
+      "tip_axial_internal_stress": -721.7219152782368
+    },
+    {
+      "step": 418147,
+      "time_s": 4.181469999926283,
+      "max_velocity": 13190.024913485378,
+      "max_omega": 722258.0541614508,
+      "max_alpha": 48808953272.2859,
+      "max_internal_stress": 93326.37416535667,
+      "max_dilatation": 2.817828923029335,
+      "tip_material_stretch": 1.2784926527384453,
+      "tip_axial_internal_stress": 2284.8098945317697
+    },
+    {
+      "step": 418148,
+      "time_s": 4.181479999926283,
+      "max_velocity": 12362.887518847552,
+      "max_omega": 261442.04002054007,
+      "max_alpha": 46081601414.09107,
+      "max_internal_stress": 89469.31410093978,
+      "max_dilatation": 2.986840566083512,
+      "tip_material_stretch": -2.9651567933361727,
+      "tip_axial_internal_stress": -2755.2444861282165
+    },
+    {
+      "step": 418149,
+      "time_s": 4.181489999926282,
+      "max_velocity": 78745.41296013093,
+      "max_omega": 5398028.9412108455,
+      "max_alpha": 525414849988.32385,
+      "max_internal_stress": 255787.5215923212,
+      "max_dilatation": 3.1434905502689507,
+      "tip_material_stretch": 3.1405066710104528,
+      "tip_axial_internal_stress": -255787.5215923212
+    },
+    {
+      "step": 418150,
+      "time_s": 4.181499999926282,
+      "max_velocity": 78025.39534408614,
+      "max_omega": 4686561.35615232,
+      "max_alpha": 1008459029736.3165,
+      "max_internal_stress": 89469.3206173841,
+      "max_dilatation": 5.137447186702516,
+      "tip_material_stretch": -4.23175775894873,
+      "tip_axial_internal_stress": -3640.9440939536767
+    },
+    {
+      "step": 418151,
+      "time_s": 4.1815099999262815,
+      "max_velocity": 49984122.55781666,
+      "max_omega": 293761374028.4519,
+      "max_alpha": 2.9375668746709572e+16,
+      "max_internal_stress": 379488372.70181984,
+      "max_dilatation": 7.031210229291679,
+      "tip_material_stretch": 4.876736019345445,
+      "tip_axial_internal_stress": -379488372.70181984
+    },
+    {
+      "step": 418152,
+      "time_s": 4.181519999926281,
+      "max_velocity": 1.548460963586355e+26,
+      "max_omega": 5.481064867634907e+33,
+      "max_alpha": 5.481064867634907e+38,
+      "max_internal_stress": 2.137584333387805e+29,
+      "max_dilatation": 1219.0683566511761,
+      "tip_material_stretch": 1207.4686575979135,
+      "tip_axial_internal_stress": -2.137584333387805e+29
+    }
+  ],
+  "passive_tension_reconstruction": [
+    {
+      "step": 418116,
+      "time_s": 4.181159999926295,
+      "material_stretch": 1.2824306932639187,
+      "predicted_axial_internal_stress": 2329.2724749722893,
+      "recorded_axial_internal_stress": 2329.272474968561
+    },
+    {
+      "step": 418118,
+      "time_s": 4.181179999926294,
+      "material_stretch": 1.063900797634232,
+      "predicted_axial_internal_stress": 169.7957933139841,
+      "recorded_axial_internal_stress": 169.7957933197839
+    },
+    {
+      "step": 418119,
+      "time_s": 4.181189999926294,
+      "material_stretch": 1.7998152184843264,
+      "predicted_axial_internal_stress": 6421.446275358002,
+      "recorded_axial_internal_stress": 6421.446275393215
+    },
+    {
+      "step": 418120,
+      "time_s": 4.181199999926293,
+      "material_stretch": 1.6633928803284683,
+      "predicted_axial_internal_stress": 5443.090731228,
+      "recorded_axial_internal_stress": 5443.090731230071
+    },
+    {
+      "step": 418121,
+      "time_s": 4.181209999926293,
+      "material_stretch": 1.4762808937796446,
+      "predicted_axial_internal_stress": 4184.935028606765,
+      "recorded_axial_internal_stress": 4184.935028608008
+    },
+    {
+      "step": 418122,
+      "time_s": 4.1812199999262925,
+      "material_stretch": 2.041426740764526,
+      "predicted_axial_internal_stress": 8496.076993342713,
+      "recorded_axial_internal_stress": 8496.076993273944
+    },
+    {
+      "step": 418125,
+      "time_s": 4.181249999926291,
+      "material_stretch": 1.7836648746640862,
+      "predicted_axial_internal_stress": 6295.295405652612,
+      "recorded_axial_internal_stress": 6295.295405622371
+    },
+    {
+      "step": 418127,
+      "time_s": 4.181269999926291,
+      "material_stretch": 1.669794800062676,
+      "predicted_axial_internal_stress": 5485.223950339272,
+      "recorded_axial_internal_stress": 5485.223950323115
+    },
+    {
+      "step": 418128,
+      "time_s": 4.18127999992629,
+      "material_stretch": 1.5576571327559239,
+      "predicted_axial_internal_stress": 4759.12536498832,
+      "recorded_axial_internal_stress": 4759.125364986249
+    },
+    {
+      "step": 418141,
+      "time_s": 4.181409999926285,
+      "material_stretch": 1.2958407929087588,
+      "predicted_axial_internal_stress": 2479.49954462196,
+      "recorded_axial_internal_stress": 2479.499544612846
+    },
+    {
+      "step": 418142,
+      "time_s": 4.181419999926285,
+      "material_stretch": 1.338047155591715,
+      "predicted_axial_internal_stress": 2936.0557183406468,
+      "recorded_axial_internal_stress": 2936.055718338161
+    },
+    {
+      "step": 418147,
+      "time_s": 4.181469999926283,
+      "material_stretch": 1.2784926527384453,
+      "predicted_axial_internal_stress": 2284.8098945342554,
+      "recorded_axial_internal_stress": 2284.8098945317697
+    },
+    {
+      "step": 418149,
+      "time_s": 4.181489999926282,
+      "material_stretch": 3.1405066710104528,
+      "predicted_axial_internal_stress": -255787.5215924929,
+      "recorded_axial_internal_stress": -255787.5215923212
+    },
+    {
+      "step": 418151,
+      "time_s": 4.1815099999262815,
+      "material_stretch": 4.876736019345445,
+      "predicted_axial_internal_stress": -379488372.70181805,
+      "recorded_axial_internal_stress": -379488372.70181984
+    },
+    {
+      "step": 418152,
+      "time_s": 4.181519999926281,
+      "material_stretch": 1207.4686575979135,
+      "predicted_axial_internal_stress": -2.1375843333878046e+29,
+      "recorded_axial_internal_stress": -2.137584333387805e+29
+    }
+  ],
+  "note": "Negative passive tension and angular overflow are confirmed amplification/terminal mechanisms; the earlier trigger is not identified by this last-50-step buffer."
+}

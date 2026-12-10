@@ -1,0 +1,47 @@
+{
+  "neighboring_rings": [
+    {
+      "rod": 97,
+      "nonfinite_fields": {},
+      "activation_min": 0.0,
+      "activation_max": 0.0,
+      "radius_min": 0.5351328465679617,
+      "length_min": 0.7576267353928192
+    },
+    {
+      "rod": 98,
+      "nonfinite_fields": {
+        "position_collection": 105,
+        "velocity_collection": 105,
+        "omega_collection": 108,
+        "acceleration_collection": 75,
+        "alpha_collection": 78,
+        "director_collection": 360,
+        "internal_forces": 75,
+        "internal_torques": 78,
+        "sigma": 72,
+        "kappa": 75,
+        "internal_stress": 72,
+        "internal_couple": 75
+      },
+      "activation_min": 0.0,
+      "activation_max": 0.0,
+      "radius_min": 0.40093867382409404,
+      "length_min": 0.23714581183867015
+    },
+    {
+      "rod": 99,
+      "nonfinite_fields": {},
+      "activation_min": 0.09999999999999962,
+      "activation_max": 0.09999999999999962,
+      "radius_min": 0.5319799324135008,
+      "length_min": 0.7601683831110461
+    }
+  ],
+  "earlier_checkpoint": {
+    "time": 3.5000099999520815,
+    "step": 50000,
+    "valid_at_save": true,
+    "scale": 0.0
+  }
+}

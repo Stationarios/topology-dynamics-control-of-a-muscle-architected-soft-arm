@@ -1,0 +1,21 @@
+{
+  "started_utc": "2026-12-09T19:42:10.913436+00:00",
+  "status": "failed",
+  "jobs": [
+    {
+      "scale": 0.5,
+      "run": "wave-weak50-01",
+      "pid": 37108,
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "scale": 0.0,
+      "run": "wave-dropout-01",
+      "pid": 119156,
+      "status": "failed",
+      "exit_code": 1
+    }
+  ],
+  "postprocessing": "completed manually, including explicitly partial invalid run"
+}

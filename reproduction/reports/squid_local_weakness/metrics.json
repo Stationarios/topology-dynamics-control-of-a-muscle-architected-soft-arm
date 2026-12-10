@@ -1,0 +1,48 @@
+[
+  {
+    "run": "baseline-01",
+    "label": "Baseline",
+    "peak_length_mm": 130.8478733938241,
+    "peak_length_time_ms": 59.927186362230074,
+    "peak_velocity_m_s": 2.296554582902204,
+    "peak_velocity_time_ms": 41.94940545946016,
+    "final_length_mm": 117.41269195812586,
+    "minimum_velocity_m_s": -0.915812506524422,
+    "total_seconds": 429.09840899999836,
+    "initial_length_mm": 93.00231998544805,
+    "peak_extension_mm": 37.84555340837605,
+    "peak_extension_change_pct": 0.0
+  },
+  {
+    "run": "weak-proximal-01",
+    "label": "Proximal 19 rings x 0.5",
+    "peak_length_mm": 126.27077404354827,
+    "peak_length_time_ms": 59.927186362230074,
+    "peak_velocity_m_s": 1.9758507863082266,
+    "peak_velocity_time_ms": 41.94940545946016,
+    "final_length_mm": 115.59819718873152,
+    "minimum_velocity_m_s": -0.7562544547292015,
+    "total_seconds": 500.3577385999961,
+    "peak_length_change_pct": -3.4980311345983783,
+    "peak_velocity_change_pct": -13.964562348380905,
+    "initial_length_mm": 93.00231998544805,
+    "peak_extension_mm": 33.26845405810022,
+    "peak_extension_change_pct": -12.094153574361044
+  },
+  {
+    "run": "weak-distal-01",
+    "label": "Distal 19 rings x 0.5",
+    "peak_length_mm": 129.1944695059511,
+    "peak_length_time_ms": 59.927186362230074,
+    "peak_velocity_m_s": 2.165649324110113,
+    "peak_velocity_time_ms": 41.94940545946016,
+    "final_length_mm": 117.04464021746415,
+    "minimum_velocity_m_s": -0.8206614683503478,
+    "total_seconds": 499.31652450001275,
+    "peak_length_change_pct": -1.2636077644889276,
+    "peak_velocity_change_pct": -5.700071740801516,
+    "initial_length_mm": 93.00231998544805,
+    "peak_extension_mm": 36.19214952050305,
+    "peak_extension_change_pct": -4.368819422540304
+  }
+]

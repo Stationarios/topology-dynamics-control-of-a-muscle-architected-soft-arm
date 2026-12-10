@@ -1,0 +1,301 @@
+[
+  {
+    "original": "reproduction/runs/figure2c/baseline-01/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure2c_baseline-01_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      1.9998000000088674,
+      3.999609999933168,
+      6.999309999819606
+    ],
+    "common_crop": [
+      285,
+      153,
+      498,
+      690
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure2e/retry-03/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure2e_retry-03_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      1.9998000000088674,
+      3.999609999933168,
+      6.999309999819606
+    ],
+    "common_crop": [
+      204,
+      152,
+      403,
+      617
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure3b/baseline-01/transport/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure3b_baseline-01_transport_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      3.03303999996976,
+      3.566319999949571,
+      4.132929999928121,
+      4.999509999895314
+    ],
+    "common_crop": [
+      257,
+      71,
+      402,
+      664
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure3c/baseline-01/transport/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure3c_baseline-01_transport_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      3.03303999996976,
+      3.566319999949571,
+      4.132929999928121,
+      4.999509999895314
+    ],
+    "common_crop": [
+      173,
+      106,
+      464,
+      634
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure4a/baseline-01/plots/grasp_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure4a_baseline-01_plots_grasp_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      3,
+      5
+    ],
+    "times": [
+      0.0,
+      1.9998000000088674,
+      2.9997099999710217,
+      4.999509999895314
+    ],
+    "common_crop": [
+      402,
+      169,
+      631,
+      693
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure4e_cross/baseline-01/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure4e_cross_baseline-01_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      1.399860000004937,
+      2.8330599999773307,
+      4.999509999895314
+    ],
+    "common_crop": [
+      217,
+      143,
+      506,
+      585
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure4e_rotated/half-step-01/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure4e_rotated_half-step-01_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      1.1665549999981288,
+      2.366434999952704,
+      4.1662549998845675
+    ],
+    "common_crop": [
+      209,
+      137,
+      434,
+      577
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure4f/baseline-01/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure4f_baseline-01_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      2.2824299999981763,
+      4.564849999911769,
+      7.996809999781843
+    ],
+    "common_crop": [
+      196,
+      138,
+      406,
+      593
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure4g/baseline-01/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure4g_baseline-01_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      2.2824299999981763,
+      4.564849999911769,
+      7.996809999781843
+    ],
+    "common_crop": [
+      200,
+      130,
+      422,
+      590
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/figure4i/overnight-01/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_figure4i_overnight-01_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      2.566404399987975,
+      5.132789200077216,
+      8.999046000407393
+    ],
+    "common_crop": [
+      193,
+      141,
+      454,
+      594
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/sifigure10b/overnight-02/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_sifigure10b_overnight-02_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      1.9998000000088674,
+      3.999609999933168,
+      6.999309999819606
+    ],
+    "common_crop": [
+      232,
+      118,
+      431,
+      633
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/sifigure11a/overnight-02/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_sifigure11a_overnight-02_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      1.399860000004937,
+      2.8330599999773307,
+      4.999509999895314
+    ],
+    "common_crop": [
+      194,
+      134,
+      440,
+      600
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  },
+  {
+    "original": "reproduction/runs/sifigure9/overnight-01/plots/surface_sequence.png",
+    "derived": "reproduction/reports/comparison/assets/selected_sifigure9_overnight-01_plots_surface_sequence.png",
+    "selected_panels": [
+      0,
+      2,
+      4,
+      7
+    ],
+    "times": [
+      0.0,
+      2.8330599999773307,
+      5.699439999868816,
+      9.999009999706045
+    ],
+    "common_crop": [
+      175,
+      159,
+      490,
+      630
+    ],
+    "method": "Identical tile crop across frames; no per-frame rescaling. Four original frames selected."
+  }
+]

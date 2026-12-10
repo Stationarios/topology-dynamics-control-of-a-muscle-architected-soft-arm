@@ -1,0 +1,101 @@
+{
+  "cases": [
+    {
+      "run": "baseline-01",
+      "club_mass_g": 1.8,
+      "region": "normal",
+      "initial_length_mm": 93.00231998544805,
+      "peak_length_mm": 130.8478733938241,
+      "peak_extension_mm": 37.84555340837605,
+      "peak_velocity_m_s": 2.296554582902204,
+      "length_peak_time_ms": 59.927186362230074,
+      "velocity_peak_time_ms": 41.94940545946016,
+      "runtime_seconds": 429.09840899999836,
+      "extension_penalty_pct": 0.0,
+      "velocity_penalty_pct": 0.0
+    },
+    {
+      "run": "weak-proximal-01",
+      "club_mass_g": 1.8,
+      "region": "proximal",
+      "initial_length_mm": 93.00231998544805,
+      "peak_length_mm": 126.27077404354827,
+      "peak_extension_mm": 33.26845405810022,
+      "peak_velocity_m_s": 1.9758507863082266,
+      "length_peak_time_ms": 59.927186362230074,
+      "velocity_peak_time_ms": 41.94940545946016,
+      "runtime_seconds": 500.3577385999961,
+      "extension_penalty_pct": 12.094153574361044,
+      "velocity_penalty_pct": 13.964562348380905
+    },
+    {
+      "run": "weak-distal-01",
+      "club_mass_g": 1.8,
+      "region": "distal",
+      "initial_length_mm": 93.00231998544805,
+      "peak_length_mm": 129.1944695059511,
+      "peak_extension_mm": 36.19214952050305,
+      "peak_velocity_m_s": 2.165649324110113,
+      "length_peak_time_ms": 59.927186362230074,
+      "velocity_peak_time_ms": 41.94940545946016,
+      "runtime_seconds": 499.31652450001275,
+      "extension_penalty_pct": 4.368819422540304,
+      "velocity_penalty_pct": 5.700071740801516
+    },
+    {
+      "run": "half-load-normal-01",
+      "club_mass_g": 0.9,
+      "region": "normal",
+      "initial_length_mm": 93.00231998544805,
+      "peak_length_mm": 134.42856403945183,
+      "peak_extension_mm": 41.426244054003774,
+      "peak_velocity_m_s": 2.8944784411400786,
+      "length_peak_time_ms": 54.933358333682875,
+      "velocity_peak_time_ms": 40.94938983421917,
+      "runtime_seconds": 469.2515699999931,
+      "extension_penalty_pct": 0.0,
+      "velocity_penalty_pct": 0.0
+    },
+    {
+      "run": "half-load-proximal-01",
+      "club_mass_g": 0.9,
+      "region": "proximal",
+      "initial_length_mm": 93.00231998544805,
+      "peak_length_mm": 129.3078619043884,
+      "peak_extension_mm": 36.30554191894035,
+      "peak_velocity_m_s": 2.4676147142737377,
+      "length_peak_time_ms": 55.93212393939231,
+      "velocity_peak_time_ms": 40.94938983421917,
+      "runtime_seconds": 465.5342793000018,
+      "extension_penalty_pct": 12.361009915328102,
+      "velocity_penalty_pct": 14.747517922372488
+    },
+    {
+      "run": "half-load-distal-01",
+      "club_mass_g": 0.9,
+      "region": "distal",
+      "initial_length_mm": 93.00231998544805,
+      "peak_length_mm": 132.91903253594808,
+      "peak_extension_mm": 39.91671255050002,
+      "peak_velocity_m_s": 2.7685816648375736,
+      "length_peak_time_ms": 55.93212393939231,
+      "velocity_peak_time_ms": 40.94938983421917,
+      "runtime_seconds": 466.1632874000061,
+      "extension_penalty_pct": 3.643901439715136,
+      "velocity_penalty_pct": 4.349549629152416
+    }
+  ],
+  "sensitivity_gaps": [
+    {
+      "club_mass_g": 1.8,
+      "extension_sensitivity_gap_pp": 7.72533415182074,
+      "velocity_sensitivity_gap_pp": 8.26449060757939
+    },
+    {
+      "club_mass_g": 0.9,
+      "extension_sensitivity_gap_pp": 8.717108475612967,
+      "velocity_sensitivity_gap_pp": 10.397968293220071
+    }
+  ],
+  "definition": "Each deficit is normalized to the normal-activation control at its own load."
+}

@@ -1,0 +1,139 @@
+{
+  "status": "diagnostic_stop",
+  "restart": "D:\\octopus_sim\\topology-dynamics-control-of-a-muscle-architected-soft-arm\\reproduction\\runs\\figure3a\\wave-dropout-01\\checkpoints\\checkpoint-step-0050000\\restart",
+  "stop_time": 3.81,
+  "runner_sha256": "302c356764bcc858cf514ab62500933837e96e6919901c6405bc1f505ae0318e",
+  "restart_policy": "Restore arrays; synchronize periodic ghosts only; no extra rate filtering",
+  "trace_policy": "All rods every 100 steps; suspect rods every stage after 3.65 s; last 150 phase states of rings 97-99",
+  "restart_time": 3.5000099999520815,
+  "identical_numeric_fields": 9259,
+  "wave_mask": {
+    "longitudinal_wave_forcings": 8,
+    "transverse_wave_forcings": 36,
+    "longitudinal_elements": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ],
+    "transverse_rings": [
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77,
+      78,
+      79,
+      80,
+      81,
+      82,
+      83,
+      84,
+      85,
+      86,
+      87,
+      88,
+      89,
+      90,
+      91,
+      92,
+      93,
+      94,
+      95,
+      96,
+      97,
+      98
+    ]
+  },
+  "time_step": 1e-05,
+  "reached_time": 3.796549999940855,
+  "completed_steps": 29655,
+  "elapsed_seconds": 2489.3893884000136,
+  "first_nonfinite": {
+    "step": 29655,
+    "time": 3.796559999940855,
+    "stage": "after_kinematic_and_value_constraints",
+    "scope": "suspect systems",
+    "fields": [
+      {
+        "system": 98,
+        "field": "director_collection",
+        "count": 216,
+        "indices": [
+          [
+            0,
+            0,
+            6
+          ],
+          [
+            0,
+            0,
+            7
+          ],
+          [
+            0,
+            0,
+            8
+          ],
+          [
+            0,
+            0,
+            9
+          ],
+          [
+            0,
+            0,
+            10
+          ],
+          [
+            0,
+            0,
+            11
+          ]
+        ]
+      }
+    ]
+  }
+}

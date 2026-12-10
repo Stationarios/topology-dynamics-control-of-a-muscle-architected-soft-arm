@@ -1,0 +1,20 @@
+[
+  {
+    "case": "figure4i",
+    "target_displacement_mm": 2.7196730378095713,
+    "final_min_capsule_gap_mm": 58.28799046663029,
+    "last_sample_time": 8.999046000407393
+  },
+  {
+    "case": "figure4f",
+    "target_displacement_mm": 67.00203221187667,
+    "final_min_capsule_gap_mm": -0.436172306767304,
+    "last_sample_time": 7.996809999781843
+  },
+  {
+    "case": "figure4g",
+    "target_displacement_mm": 62.58718544588825,
+    "final_min_capsule_gap_mm": -0.41492022313029564,
+    "last_sample_time": 7.996809999781843
+  }
+]

@@ -64,3 +64,22 @@ Figure4f, Figure4g, SIFigure10b, and SIFigure11a have completed. Their run direc
 
 Figure4e rotated revised-contact-01 stopped with NaNs at 4.181540 s using the isolated revised contact module at the original time step. Saved observations and local diagnostics are available. See [experiment log](reports/figure4e_rotated.md) and [revised contact workflow](cases/figure4e_rotated/contact_experiment/README.md).
 
+
+Figure4e rotated stage-diagnostic-01 stopped at the first observed nonfinite field. Rotation overflow and passive-law extrapolation are documented; checkpoint versions are retained. Details: [experiment log](reports/figure4e_rotated.md).
+
+## Illustrated paper comparison
+
+The cross-case illustrated audit is in [comparison_report.pdf](reports/comparison/comparison_report.pdf) and the self-contained [HTML report](reports/comparison/comparison_report.html). It pairs published main/SI panels with saved reproduction figures and separates numerical completion, qualitative agreement, missing quantitative measures, and task-level mismatches. The final page proposes three small extensions with controls, metrics, and measured-cost estimates. No proposed extension has been launched.
+
+
+Squid local activation-weakness experiment: proximal and distal treatments completed. The three-run comparison with the baseline is available. See [experiment log](reports/squid_local_weakness.md).
+
+
+Completed squid extension: three half-load runs (normal/proximal/distal activation) at 0.9 g club mass, preserving geometry and stalk mass. Six-run comparison and interpretation are available. [Experiment log](reports/squid_half_load.md).
+
+
+Half-load force-ledger analysis identifies a passive terminal compression/tension response associated with activation location. Force balance checks and constitutive reconstruction are documented in the [half-load experiment log](reports/squid_half_load.md).
+
+Figure3a local stiffening-wave weakness: scale 0.5 completed; scale 0 stopped invalid near 3.797 s. Full/partial trajectory plots and the baseline comparison are available. [Experiment log](reports/figure3a_local_weakness.md).
+
+

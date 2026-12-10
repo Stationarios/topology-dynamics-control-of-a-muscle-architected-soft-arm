@@ -93,6 +93,7 @@ def main():
             contact_force='actual aggregate node-force increment across the contact group',
             phase='midstep contact evaluation; not per-object normal-force decomposition')
         metadata['checkpoint_interval_wall_seconds'] = 1800
+        metadata['monitor_sha256'] = hashlib.sha256((experiment/'state_monitor.py').read_bytes()).hexdigest()
         total_steps, _ = env.reset()
         monitor = StateMonitor(env,output,smoke=bool(args.smoke_steps))
         monitor.install()
@@ -119,6 +120,7 @@ def main():
             monitor.end_step(t)
             milestone_due = bool(milestones and t >= milestones[0])
             if time.perf_counter()-last_checkpoint >= 1800 or done or milestone_due or args.smoke_steps:
+                monitor.scan('before_checkpoint',t,force=True)
                 checkpoint = dict(time=float(t), step=step+1, histories=env.post_processing_dict_list, pressure_histories=env.post_processing_list_for_pressure_force_dicts, rod_counts=dict(straight=len(env.straight_rod_list),ring=len(env.ring_rod_list_outer),helical=len(env.helical_rod_list)), rendering_fps=env.rendering_fps, system_states=[{k:v for k,v in system.__dict__.items() if isinstance(v,(np.ndarray,int,float,bool,str))} for system in env.rod_list+getattr(env, 'cylinder_list', [])])
                 checkpoint_path = checkpoint_dir/f"{'terminal' if done else 'checkpoint'}-step-{step+1:07d}.pickle"
                 checkpoint['valid_at_save'] = not done

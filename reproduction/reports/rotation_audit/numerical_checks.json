@@ -1,0 +1,118 @@
+{
+  "checkpoints": [
+    {
+      "time": 3.6000099999482957,
+      "peak_element": 23,
+      "peak_omega": [
+        -1.9510009073115713,
+        -3.445001812984625,
+        -27.28413034226836
+      ],
+      "max_abs_omega": 27.28413034226836,
+      "inertia_diagonal": [
+        5.8273859738946474e-05,
+        5.8273859738946474e-05,
+        0.00011654771947789295
+      ],
+      "max_gyro_axis3": 2.168404344971009e-19,
+      "isolated_gyro_kick_energy_ratio": 1.0000000010799006,
+      "axisymmetric_transverse_amplification": 1.0000000372211877,
+      "frozen_spin_growth_rate_per_second": 0.0037221187041277634,
+      "transverse_damping_rate_range": [
+        61.757848558955494,
+        71.15041971051743
+      ]
+    },
+    {
+      "time": 3.70000999994451,
+      "peak_element": 20,
+      "peak_omega": [
+        -2.462978749210258,
+        -3.864471829089675,
+        3405.0920919469995
+      ],
+      "max_abs_omega": 3405.0920919469995,
+      "inertia_diagonal": [
+        5.827385973894645e-05,
+        5.827385973894645e-05,
+        0.0001165477194778929
+      ],
+      "max_gyro_axis3": 2.168404344971009e-19,
+      "isolated_gyro_kick_energy_ratio": 1.0000000011028716,
+      "axisymmetric_transverse_amplification": 1.0005795646601343,
+      "frozen_spin_growth_rate_per_second": 57.939677739952465,
+      "transverse_damping_rate_range": [
+        59.03010375172179,
+        71.09616055038728
+      ]
+    },
+    {
+      "time": 3.750009999942617,
+      "peak_element": 9,
+      "peak_omega": [
+        -2587.023232524029,
+        10108.652720097123,
+        3037.152544781639
+      ],
+      "max_abs_omega": 10108.652720097123,
+      "inertia_diagonal": [
+        5.827385973894646e-05,
+        5.827385973894646e-05,
+        0.00011654771947789292
+      ],
+      "max_gyro_axis3": 4.547473508864641e-13,
+      "isolated_gyro_kick_energy_ratio": 1.0007914856529825,
+      "axisymmetric_transverse_amplification": 1.0004611084685038,
+      "frozen_spin_growth_rate_per_second": 46.10021906631065,
+      "transverse_damping_rate_range": [
+        51.14503991982724,
+        72.81342965025576
+      ]
+    },
+    {
+      "time": 3.7800099999414813,
+      "peak_element": 15,
+      "peak_omega": [
+        15999.681828015924,
+        22064.441506420582,
+        9008.526580364369
+      ],
+      "max_abs_omega": 22064.441506420582,
+      "inertia_diagonal": [
+        5.8273859738946446e-05,
+        5.8273859738946446e-05,
+        0.00011654771947789289
+      ],
+      "max_gyro_axis3": 3.637978807091713e-12,
+      "isolated_gyro_kick_energy_ratio": 1.0040837140231331,
+      "axisymmetric_transverse_amplification": 1.0040494784197207,
+      "frozen_spin_growth_rate_per_second": 404.1301349796857,
+      "transverse_damping_rate_range": [
+        40.66041259780147,
+        76.92121203931666
+      ]
+    }
+  ],
+  "actual_source_ring_filter": {
+    "n_elements": 40,
+    "order": 5,
+    "max_singular_value": 1.0014823653638307,
+    "max_unweighted_squared_norm_ratio": 1.0029669281347333,
+    "eigenvalue_real_range": [
+      0.00715553425411164,
+      0.9999999999999989
+    ],
+    "column_sum_error": 0.046875,
+    "constant_field_error": 0.0,
+    "asymmetry": 0.046875,
+    "difference_from_fully_periodic": 0.1640625
+  },
+  "isolated_spin_example": {
+    "omega3": 3405.0,
+    "duration": 0.1,
+    "exact_transverse_amplitude_ratio": 1.0,
+    "forward_kick_amplitude_ratio_dt_1e5": 328.210299461566,
+    "forward_kick_amplitude_ratio_dt_5e6": 18.139398116480525,
+    "scope": "Fixed inertia and axial spin; no damping, loads, or rod coupling; mechanism test, not full-case prediction"
+  }
+}

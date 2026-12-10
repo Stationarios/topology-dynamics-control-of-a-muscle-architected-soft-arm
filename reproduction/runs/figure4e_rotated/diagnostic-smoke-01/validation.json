@@ -1,0 +1,7 @@
+{
+  "versioned_checkpoint_count": 3,
+  "fault_injection": "passed",
+  "fault_stage": "after_internal_block_0",
+  "previous_checkpoint_preserved": true,
+  "observations_saved": true
+}

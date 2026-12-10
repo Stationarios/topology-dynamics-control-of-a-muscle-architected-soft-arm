@@ -1,0 +1,124 @@
+{
+  "exact_vs_DOP853_max_abs_error": 2.2566948310043244e-12,
+  "original_acceleration_kernel_max_abs_error": 8.881784197001252e-16,
+  "convergence": {
+    "source_kick": {
+      "errors": [
+        0.020199055346282285,
+        0.010049885409892708
+      ],
+      "coarse_to_fine_error_ratio": 2.009879170005176
+    },
+    "midpoint": {
+      "errors": [
+        6.666266694026871e-05,
+        1.6666416670203253e-05
+      ],
+      "coarse_to_fine_error_ratio": 3.999820012867573
+    }
+  },
+  "midpoint_undamped_energy_max_relative_drift": 0.0,
+  "presets": {
+    "teaching": {
+      "parameters": {
+        "inertia_ratio": 2.0,
+        "omega3": 20.0,
+        "perturbation": 1.0,
+        "damping": 0.0,
+        "axial_torque": 0.0,
+        "dt": 0.005,
+        "duration": 2.0
+      },
+      "results": {
+        "source_kick": {
+          "status": "completed",
+          "final_transverse_amplitude": 7.316017851829944,
+          "exact_final_transverse_amplitude": 1.0,
+          "final_energy_over_initial": 1.0655731800353239
+        },
+        "midpoint": {
+          "status": "completed",
+          "final_transverse_amplitude": 1.0000000000000204,
+          "exact_final_transverse_amplitude": 1.0,
+          "final_energy_over_initial": 1.0
+        }
+      }
+    },
+    "ring98_spin": {
+      "parameters": {
+        "inertia_ratio": 2.0,
+        "omega3": 3405.0,
+        "perturbation": 1.0,
+        "damping": 0.0,
+        "axial_torque": 0.0,
+        "dt": 1e-05,
+        "duration": 0.1
+      },
+      "results": {
+        "source_kick": {
+          "status": "completed",
+          "final_transverse_amplitude": 328.21029946172064,
+          "exact_final_transverse_amplitude": 1.0,
+          "final_energy_over_initial": 1.0046455392336662
+        },
+        "midpoint": {
+          "status": "completed",
+          "final_transverse_amplitude": 1.0000000000002274,
+          "exact_final_transverse_amplitude": 1.0,
+          "final_energy_over_initial": 1.0
+        }
+      }
+    },
+    "spherical_control": {
+      "parameters": {
+        "inertia_ratio": 1.0,
+        "omega3": 3405.0,
+        "perturbation": 1.0,
+        "damping": 0.0,
+        "axial_torque": 0.0,
+        "dt": 1e-05,
+        "duration": 0.1
+      },
+      "results": {
+        "source_kick": {
+          "status": "completed",
+          "final_transverse_amplitude": 1.0,
+          "exact_final_transverse_amplitude": 1.0,
+          "final_energy_over_initial": 1.0
+        },
+        "midpoint": {
+          "status": "completed",
+          "final_transverse_amplitude": 1.0,
+          "exact_final_transverse_amplitude": 1.0,
+          "final_energy_over_initial": 1.0
+        }
+      }
+    },
+    "damped": {
+      "parameters": {
+        "inertia_ratio": 2.0,
+        "omega3": 20.0,
+        "perturbation": 1.0,
+        "damping": 1.0,
+        "axial_torque": 0.0,
+        "dt": 0.005,
+        "duration": 2.0
+      },
+      "results": {
+        "source_kick": {
+          "status": "completed",
+          "final_transverse_amplitude": 0.32216005046899465,
+          "exact_final_transverse_amplitude": 0.1353352832366127,
+          "final_energy_over_initial": 0.1349578406262946
+        },
+        "midpoint": {
+          "status": "completed",
+          "final_transverse_amplitude": 0.13562717198418178,
+          "exact_final_transverse_amplitude": 0.1353352832366127,
+          "final_energy_over_initial": 0.13518914923798492
+        }
+      }
+    }
+  },
+  "scope": "Fixed stretch, axisymmetric inertia, scalar Rayleigh torque, axial constant load. No elastic rod coupling or spatial filtering."
+}

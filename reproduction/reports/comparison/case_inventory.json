@@ -1,0 +1,137 @@
+[
+  {
+    "case": "SquidTentacle",
+    "panel": "SI S8",
+    "run": "squid_tentacle/baseline-01",
+    "status": "completed",
+    "time": 0.07999999999987986,
+    "hours": 0.11919400249999955,
+    "note": "Extension curves; sparse recovered references"
+  },
+  {
+    "case": "Figure2c",
+    "panel": "Fig. 3C",
+    "run": "figure2c/baseline-01",
+    "status": "completed",
+    "time": 7.0000099998195795,
+    "hours": 5.938385331972224,
+    "note": "Shape sequence; topology not checked"
+  },
+  {
+    "case": "Figure2e",
+    "panel": "Fig. 3C",
+    "run": "figure2e/retry-03",
+    "status": "completed",
+    "time": 7.0000099998195795,
+    "hours": 6.402070917555557,
+    "note": "Alternate LM-side shape sequence"
+  },
+  {
+    "case": "Figure3a",
+    "panel": "Fig. 4A",
+    "run": "figure3a/baseline-01/transport",
+    "status": "completed",
+    "time": 5.000009999895295,
+    "hours": 1.5309834039999988,
+    "note": "Bend transport; speed not validated"
+  },
+  {
+    "case": "Figure3b",
+    "panel": "Fig. 4B",
+    "run": "figure3b/baseline-01/transport",
+    "status": "completed",
+    "time": 5.000009999895295,
+    "hours": 1.3819877315000082,
+    "note": "Traveling planar bend"
+  },
+  {
+    "case": "Figure3c",
+    "panel": "Fig. 4C",
+    "run": "figure3c/baseline-01/transport",
+    "status": "completed",
+    "time": 5.000009999895295,
+    "hours": 1.4347448543611163,
+    "note": "Traveling 3D deformation"
+  },
+  {
+    "case": "Figure4a",
+    "panel": "Fig. 5A-B",
+    "run": "figure4a/baseline-01",
+    "status": "completed",
+    "time": 4.999999999895295,
+    "hours": 4.350710023833332,
+    "note": "Cylinder wrap; topology not checked"
+  },
+  {
+    "case": "Figure4e cross",
+    "panel": "Fig. 5E",
+    "run": "figure4e_cross/baseline-01",
+    "status": "completed",
+    "time": 4.999999999895295,
+    "hours": 5.695257127750002,
+    "note": "Cross-object wrapping"
+  },
+  {
+    "case": "Figure4e rotated",
+    "panel": "Fig. 5E",
+    "run": "figure4e_rotated/baseline-01",
+    "status": "invalid",
+    "time": 4.173709999926577,
+    "hours": 4.897445916333333,
+    "note": "Partial trajectory; numerical failure"
+  },
+  {
+    "case": "Figure4f",
+    "panel": "Fig. 5F",
+    "run": "figure4f/baseline-01",
+    "status": "completed",
+    "time": 7.999999999781722,
+    "hours": 8.568712221277778,
+    "note": "Rotation/translation; only first 8 s"
+  },
+  {
+    "case": "Figure4g",
+    "panel": "Fig. 5G-H",
+    "run": "figure4g/baseline-01",
+    "status": "completed",
+    "time": 7.999999999781722,
+    "hours": 8.490047224166666,
+    "note": "Transport; timing differs from SI"
+  },
+  {
+    "case": "Figure4i",
+    "panel": "Fig. 6A-B",
+    "run": "figure4i/overnight-01",
+    "status": "completed",
+    "time": 9.000006400407475,
+    "hours": 8.628650837277771,
+    "note": "Completed numerically; retrieval not achieved"
+  },
+  {
+    "case": "SIFigure9",
+    "panel": "SI S10",
+    "run": "sifigure9/overnight-01",
+    "status": "completed",
+    "time": 9.999999999706008,
+    "hours": 7.955986101888888,
+    "note": "3D coil; material orientation not checked"
+  },
+  {
+    "case": "SIFigure10b",
+    "panel": "SI S11b",
+    "run": "sifigure10b/overnight-02",
+    "status": "completed",
+    "time": 7.0000099998195795,
+    "hours": 5.722977610000001,
+    "note": "Global-ramp grasp failure control"
+  },
+  {
+    "case": "SIFigure11a",
+    "panel": "SI S12a",
+    "run": "sifigure11a/overnight-02",
+    "status": "completed",
+    "time": 4.999999999895295,
+    "hours": 4.102058995222222,
+    "note": "Smooth-contact slipping tendency"
+  }
+]

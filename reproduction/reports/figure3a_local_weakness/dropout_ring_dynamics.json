@@ -1,0 +1,162 @@
+{
+  "comparison_at_common_time": [
+    {
+      "run": "baseline-01/transport",
+      "time_s": 3.7818299999414124,
+      "ring98_rotational_energy_source_units": 4.682133630537356,
+      "ring98_total_bending_energy_source_units": 101.51549335671258,
+      "ring98_max_curvature_magnitude_per_mm": 0.3188958832502825,
+      "ring98_min_dilatation": 0.8983731379996309,
+      "ring98_max_dilatation": 0.9240551944411445,
+      "ring98_planarity_ratio": 0.0007941489400816687,
+      "maximum_ring_rotational_energy_index": 1
+    },
+    {
+      "run": "wave-weak50-01",
+      "time_s": 3.7818299999414124,
+      "ring98_rotational_energy_source_units": 0.28309473200825286,
+      "ring98_total_bending_energy_source_units": 182.9590598562575,
+      "ring98_max_curvature_magnitude_per_mm": 0.3704615832215714,
+      "ring98_min_dilatation": 0.9308896257895484,
+      "ring98_max_dilatation": 0.9483405305870519,
+      "ring98_planarity_ratio": 0.0010265617537650394,
+      "maximum_ring_rotational_energy_index": 1
+    },
+    {
+      "run": "wave-dropout-01",
+      "time_s": 3.7818299999414124,
+      "ring98_rotational_energy_source_units": 415332.6012821164,
+      "ring98_total_bending_energy_source_units": 56753.66378801589,
+      "ring98_max_curvature_magnitude_per_mm": 3.4471376135820946,
+      "ring98_min_dilatation": 0.8279317996588635,
+      "ring98_max_dilatation": 1.0463741402004454,
+      "ring98_planarity_ratio": 0.021140910182597037,
+      "maximum_ring_rotational_energy_index": 98
+    }
+  ],
+  "dropout_vs_baseline_rotational_energy_ratio": 88705.84098097384,
+  "terminal_neighbors": [
+    {
+      "ring": 97,
+      "nonfinite_fields": {},
+      "finite_ranges": {
+        "dilatation": [
+          0.8273933795815053,
+          1.0777840991346226
+        ],
+        "omega_collection": [
+          -827.9236964654483,
+          1102.9634922528876
+        ],
+        "internal_torques": [
+          -1346.615617828299,
+          1515.044769741788
+        ],
+        "internal_stress": [
+          -1864.9315471585608,
+          10943.691673880263
+        ]
+      },
+      "activation_range": [
+        0.0,
+        0.0
+      ],
+      "passive_polynomial_values": {
+        "1.5": 2.4594158166179625,
+        "2.0": 5.357826910424848,
+        "2.5": 8.287424271143777,
+        "3.0": 20.57776564149836,
+        "4.0": 3069.061176846399
+      },
+      "passive_real_roots_above_one": [
+        1.026703612677875
+      ]
+    },
+    {
+      "ring": 98,
+      "nonfinite_fields": {
+        "position_collection": 105,
+        "velocity_collection": 105,
+        "omega_collection": 108,
+        "acceleration_collection": 75,
+        "alpha_collection": 78,
+        "director_collection": 360,
+        "internal_forces": 75,
+        "internal_torques": 78,
+        "sigma": 72,
+        "kappa": 75,
+        "internal_stress": 72,
+        "internal_couple": 75
+      },
+      "finite_ranges": {
+        "dilatation": [
+          0.2613691886779061,
+          1.9199905480785404
+        ],
+        "omega_collection": [
+          -1.625289093722619e+278,
+          1.3098615135017365e+284
+        ],
+        "internal_torques": [
+          -9.9792015476736e+291,
+          8.633349131999636e+296
+        ],
+        "internal_stress": [
+          -21431.94503721158,
+          8234.416281461525
+        ]
+      },
+      "activation_range": [
+        0.0,
+        0.0
+      ],
+      "passive_polynomial_values": {
+        "1.5": 2.4594158166179625,
+        "2.0": 5.357826910424848,
+        "2.5": 8.287424271143777,
+        "3.0": 20.57776564149836,
+        "4.0": 3069.061176846399
+      },
+      "passive_real_roots_above_one": [
+        1.026703612677875
+      ]
+    },
+    {
+      "ring": 99,
+      "nonfinite_fields": {},
+      "finite_ranges": {
+        "dilatation": [
+          0.8456054357641004,
+          1.090597480110912
+        ],
+        "omega_collection": [
+          -6206.176542763743,
+          2908.427947983103
+        ],
+        "internal_torques": [
+          -3085.489414148543,
+          3754.851481847103
+        ],
+        "internal_stress": [
+          -3226.5063574580117,
+          17942.451208392933
+        ]
+      },
+      "activation_range": [
+        0.09999999999999962,
+        0.09999999999999962
+      ],
+      "passive_polynomial_values": {
+        "1.5": 2.4594158166179625,
+        "2.0": 5.357826910424848,
+        "2.5": 8.287424271143777,
+        "3.0": 20.57776564149836,
+        "4.0": 3069.061176846399
+      },
+      "passive_real_roots_above_one": [
+        1.026703612677875
+      ]
+    }
+  ],
+  "note": "Terminal state and 60 Hz callbacks do not identify the first failing calculation stage. Post-callback external force buffers are reset and cannot identify the force applied during the failed step."
+}

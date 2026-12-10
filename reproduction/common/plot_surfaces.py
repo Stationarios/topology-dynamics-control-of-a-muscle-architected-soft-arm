@@ -5,6 +5,7 @@ ROOT=Path(__file__).resolve().parents[2]
 os.environ.setdefault('MPLCONFIGDIR',str(ROOT/'.cache/matplotlib'))
 parser=argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--run',required=True,type=Path)
+parser.add_argument('--rod-counts',nargs=3,type=int,metavar=('STRAIGHT','RING','HELICAL'))
 args=parser.parse_args()
 import numpy as np
 import matplotlib
@@ -13,7 +14,12 @@ import matplotlib.pyplot as plt
 from mpl_toolkits.mplot3d.art3d import Poly3DCollection
 from matplotlib.colors import to_rgb
 with (args.run/'observations.pickle').open('rb') as f: data=pickle.load(f)
-h=data['histories'];counts=data['rod_counts'];ns,nr,nh=[counts[k] for k in ['straight','ring','helical']]
+h=data['histories'];counts=data.get('rod_counts')
+if counts is None:
+    if args.rod_counts is None:parser.error('Provide --rod-counts for legacy diagnostic observations')
+    counts=dict(zip(['straight','ring','helical'],args.rod_counts))
+ns,nr,nh=[counts[k] for k in ['straight','ring','helical']]
+assert ns+nr+nh<=len(h)
 if len(h[0]['time'])>1 and h[0]['time'][0]==0 and h[0]['time'][1]>1:
     h=[{key:value[1:] for key,value in history.items()} for history in h]
 t=np.asarray(h[0]['time']);indices=np.unique(np.linspace(0,len(t)-1,8).astype(int))

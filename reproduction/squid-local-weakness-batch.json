@@ -1,0 +1,19 @@
+{
+  "started_utc": "2026-12-09T18:03:44.579044+00:00",
+  "status": "completed",
+  "jobs": [
+    {
+      "region": "proximal",
+      "pid": 113012,
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "region": "distal",
+      "pid": 115572,
+      "status": "completed",
+      "exit_code": 0
+    }
+  ],
+  "finished_utc": "2026-12-09T18:12:20.575649+00:00"
+}

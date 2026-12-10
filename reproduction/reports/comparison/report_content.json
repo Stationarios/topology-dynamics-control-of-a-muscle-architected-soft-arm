@@ -1,0 +1,292 @@
+{
+  "inventory": [
+    {
+      "case": "SquidTentacle",
+      "panel": "SI S8",
+      "run": "squid_tentacle/baseline-01",
+      "status": "completed",
+      "time": 0.07999999999987986,
+      "hours": 0.11919400249999955,
+      "note": "Extension curves; sparse recovered references"
+    },
+    {
+      "case": "Figure2c",
+      "panel": "Fig. 3C",
+      "run": "figure2c/baseline-01",
+      "status": "completed",
+      "time": 7.0000099998195795,
+      "hours": 5.938385331972224,
+      "note": "Shape sequence; topology not checked"
+    },
+    {
+      "case": "Figure2e",
+      "panel": "Fig. 3C",
+      "run": "figure2e/retry-03",
+      "status": "completed",
+      "time": 7.0000099998195795,
+      "hours": 6.402070917555557,
+      "note": "Alternate LM-side shape sequence"
+    },
+    {
+      "case": "Figure3a",
+      "panel": "Fig. 4A",
+      "run": "figure3a/baseline-01/transport",
+      "status": "completed",
+      "time": 5.000009999895295,
+      "hours": 1.5309834039999988,
+      "note": "Bend transport; speed not validated"
+    },
+    {
+      "case": "Figure3b",
+      "panel": "Fig. 4B",
+      "run": "figure3b/baseline-01/transport",
+      "status": "completed",
+      "time": 5.000009999895295,
+      "hours": 1.3819877315000082,
+      "note": "Traveling planar bend"
+    },
+    {
+      "case": "Figure3c",
+      "panel": "Fig. 4C",
+      "run": "figure3c/baseline-01/transport",
+      "status": "completed",
+      "time": 5.000009999895295,
+      "hours": 1.4347448543611163,
+      "note": "Traveling 3D deformation"
+    },
+    {
+      "case": "Figure4a",
+      "panel": "Fig. 5A-B",
+      "run": "figure4a/baseline-01",
+      "status": "completed",
+      "time": 4.999999999895295,
+      "hours": 4.350710023833332,
+      "note": "Cylinder wrap; topology not checked"
+    },
+    {
+      "case": "Figure4e cross",
+      "panel": "Fig. 5E",
+      "run": "figure4e_cross/baseline-01",
+      "status": "completed",
+      "time": 4.999999999895295,
+      "hours": 5.695257127750002,
+      "note": "Cross-object wrapping"
+    },
+    {
+      "case": "Figure4e rotated",
+      "panel": "Fig. 5E",
+      "run": "figure4e_rotated/baseline-01",
+      "status": "invalid",
+      "time": 4.173709999926577,
+      "hours": 4.897445916333333,
+      "note": "Partial trajectory; numerical failure"
+    },
+    {
+      "case": "Figure4f",
+      "panel": "Fig. 5F",
+      "run": "figure4f/baseline-01",
+      "status": "completed",
+      "time": 7.999999999781722,
+      "hours": 8.568712221277778,
+      "note": "Rotation/translation; only first 8 s"
+    },
+    {
+      "case": "Figure4g",
+      "panel": "Fig. 5G-H",
+      "run": "figure4g/baseline-01",
+      "status": "completed",
+      "time": 7.999999999781722,
+      "hours": 8.490047224166666,
+      "note": "Transport; timing differs from SI"
+    },
+    {
+      "case": "Figure4i",
+      "panel": "Fig. 6A-B",
+      "run": "figure4i/overnight-01",
+      "status": "completed",
+      "time": 9.000006400407475,
+      "hours": 8.628650837277771,
+      "note": "Completed numerically; retrieval not achieved"
+    },
+    {
+      "case": "SIFigure9",
+      "panel": "SI S10",
+      "run": "sifigure9/overnight-01",
+      "status": "completed",
+      "time": 9.999999999706008,
+      "hours": 7.955986101888888,
+      "note": "3D coil; material orientation not checked"
+    },
+    {
+      "case": "SIFigure10b",
+      "panel": "SI S11b",
+      "run": "sifigure10b/overnight-02",
+      "status": "completed",
+      "time": 7.0000099998195795,
+      "hours": 5.722977610000001,
+      "note": "Global-ramp grasp failure control"
+    },
+    {
+      "case": "SIFigure11a",
+      "panel": "SI S12a",
+      "run": "sifigure11a/overnight-02",
+      "status": "completed",
+      "time": 4.999999999895295,
+      "hours": 4.102058995222222,
+      "note": "Smooth-contact slipping tendency"
+    }
+  ],
+  "cards": [
+    [
+      {
+        "title": "SquidTentacle | extension and recoil",
+        "ref": "paper_s8",
+        "sim": "squid_tentacle/baseline-01/plots/tentacle_length.png",
+        "assessment": "The length rise, peak and recoil follow the qualitative present-method trend. Peak length is 130.85 mm at 59.93 ms; peak extension velocity is 2.297 m/s at 41.95 ms.",
+        "limit": "Historical curves were sparsely recovered from the 2024 figure. They are not original raw experimental data; no curve-error statistic is claimed.",
+        "source": "SI p.20, Fig. S8"
+      },
+      {
+        "title": "Figure2c | uniform activation sequence",
+        "ref": "paper_fig3c",
+        "sim": "figure2c/baseline-01/plots/surface_sequence.png",
+        "assessment": "Twisted/curved states develop into a compact coil and subsequently unfold into a 3D configuration, consistent with the Fig. 3C sequence family.",
+        "limit": "The two LM-side branches have not been assigned unambiguously to paper top/bottom. No material stripe or link/twist/writhe validation is included.",
+        "source": "Main p.5, Fig. 3C"
+      },
+      {
+        "title": "Figure2e | alternate LM side",
+        "ref": "paper_fig3c",
+        "sim": "figure2e/retry-03/plots/surface_sequence.png",
+        "assessment": "The full 7 s trajectory now completes. It produces the alternate coiling/unfolding response under the other LM activation side.",
+        "limit": "Camera and material-side conventions differ. These surfaces support a shape-level comparison, not a numerical reproduction of Fig. 3D.",
+        "source": "Main p.5, Fig. 3C"
+      }
+    ],
+    [
+      {
+        "title": "Figure3a | stiffening-wave transport",
+        "ref": "paper_fig4a",
+        "sim": "figure3a/baseline-01/plots/bend_sequence.png",
+        "assessment": "The injected bend is displaced distally while the proximal arm straightens. This reproduces the qualitative reaching mechanism of Fig. 4A.",
+        "limit": "The paper also validates bend velocity. Our existing maps show bending magnitude, not signed kappa_1; distal ripples are visible and need separate analysis.",
+        "source": "Main p.7, Fig. 4A"
+      },
+      {
+        "title": "Figure3b | planar bend packet",
+        "ref": "paper_fig4b",
+        "sim": "figure3b/baseline-01/plots/bend_sequence.png",
+        "assessment": "A localized bend moves from the proximal region toward the tip, leaving a straighter arm behind it. The propagation direction agrees with Fig. 4B.",
+        "limit": "The curvature map has a traveling band, but signed component profiles and normalized packet-speed errors have not been compared.",
+        "source": "Main p.7, Fig. 4B"
+      },
+      {
+        "title": "Figure3c | 3D bend/twist packet",
+        "ref": "paper_fig4c",
+        "sim": "figure3c/baseline-01/transport/plots/surface_sequence.png",
+        "assessment": "A 3D loop/spiral travels distally and the arm subsequently straightens, resembling the Fig. 4C motion sequence.",
+        "limit": "Current comparison omits a signed kappa_3 profile and material marker. A 3D shape alone does not quantify stored twist.",
+        "source": "Main p.7, Fig. 4C"
+      }
+    ],
+    [
+      {
+        "title": "Figure4a | cylindrical grasp",
+        "ref": "paper_fig5a",
+        "sim": "figure4a/baseline-01/plots/grasp_sequence.png",
+        "assessment": "The arm bends around the cylinder and forms a distal wrap. The observed sequence is qualitatively consistent with Fig. 5A.",
+        "limit": "Fig. 5B topology curves and Fig. 5C-D size sweeps are not reproduced by this single run. Source LM indices and paper convention require reconciliation.",
+        "source": "Main p.8, Fig. 5A"
+      },
+      {
+        "title": "Figure4e cross | object-shape transfer",
+        "ref": "paper_fig5e",
+        "sim": "figure4e_cross/baseline-01/plots/surface_sequence.png",
+        "assessment": "The arm wraps around the cross-shaped assembly and completes 5 s without a numerical stop. This supports the object-shape transfer demonstration.",
+        "limit": "Object components are modeled separately; exact wrap topology, forces, and a grasp-strength criterion have not been validated.",
+        "source": "Main p.8, Fig. 5E"
+      },
+      {
+        "title": "Figure4e rotated | incomplete reproduction",
+        "ref": "paper_fig5e",
+        "sim": "figure4e_rotated/half-step-01/plots/surface_sequence.png",
+        "assessment": "Partial trajectories reach a wrap-like state but fail near 4.17 s. Original / half-step / revised-contact stop times are 4.173710 / 4.166955 / 4.181540 s.",
+        "limit": "The displayed half-step frames are pre-failure only. No completed rotated grasp is claimed. A stage-diagnostic run is in progress; kernel fixes are a separate numerical experiment.",
+        "source": "Main p.8, Fig. 5E"
+      }
+    ],
+    [
+      {
+        "title": "Figure4f | object rotation",
+        "ref": "paper_fig5f",
+        "sim": "figure4f/baseline-01/plots/surface_sequence.png",
+        "assessment": "Grasping is followed by cylinder reorientation and translation. Center displacement is 67.00 mm; final directed axis angle from its initial direction is 157.67 degrees.",
+        "limit": "The 8 s source run covers the early manipulation interval, not the later release sequence extending to 14 s in Table S6. Axis angle is not accumulated body rotation.",
+        "source": "Main p.8, Fig. 5F"
+      },
+      {
+        "title": "Figure4g | object transport",
+        "ref": "paper_fig5g",
+        "sim": "figure4g/baseline-01/plots/surface_sequence.png",
+        "assessment": "The proximal arm straightens while the distal wrap carries the cylinder outward. Center displacement is 62.59 mm; a final segment-radius contact check remains contact-positive.",
+        "limit": "Source LM relaxation starts at 6 s versus 6.5 s in SI Table S6. Signed spatial curvature and paper timing have not been quantitatively matched.",
+        "source": "Main p.8, Fig. 5G-H"
+      },
+      {
+        "title": "Figure4i | obstacle reaching, failed retrieval",
+        "ref": "paper_fig6a",
+        "sim": "figure4i/overnight-01/plots/surface_sequence.png",
+        "assessment": "Obstacle-directed reaching and subsequent arm motion occur, but the final target is separated from the arm. Target displacement is only 2.72 mm; final minimum helix-target capsule gap is +58.29 mm.",
+        "limit": "The 9 s run is numerically complete but does not demonstrate Fig. 6A retrieval. This is a task-level mismatch requiring later diagnosis, not a successful reproduction.",
+        "source": "Main p.9, Fig. 6A-B"
+      }
+    ],
+    [
+      {
+        "title": "SIFigure9 | staggered LM activation",
+        "ref": "paper_s10",
+        "sim": "sifigure9/overnight-01/plots/surface_sequence.png",
+        "assessment": "Staggered longitudinal activation generates a stable nonplanar coil. Orthographic views confirm that the apparently flattened rendering is three-dimensional.",
+        "limit": "This directory maps to S10, not the winding-angle sweep S9. Exact pitch, turn count, and inward/outward material orientation remain unmeasured.",
+        "source": "SI p.23, Fig. S10"
+      },
+      {
+        "title": "SIFigure10b | global-ramp failure control",
+        "ref": "paper_s11b",
+        "sim": "sifigure10b/overnight-02/plots/surface_sequence.png",
+        "assessment": "The arm coils beside the cylinder instead of enclosing it. This matches the qualitative failure mechanism of simultaneous activation in S11b.",
+        "limit": "Numerical completion here is expected for a failed-task control. Contrast it with the traveling-front grasp; do not label both as successful grasping.",
+        "source": "SI p.24, Fig. S11b"
+      },
+      {
+        "title": "SIFigure11a | smooth-contact control",
+        "ref": "paper_s12a",
+        "sim": "sifigure11a/overnight-02/plots/surface_sequence.png",
+        "assessment": "The arm initially wraps, then the distal configuration slips/rearranges down the cylinder, consistent with the smooth-contact slipping tendency in S12a.",
+        "limit": "The source changes both friction and contact velocity damping relative to Figure4a. Relative tangential slip and retained-wrap measures are not yet quantified.",
+        "source": "SI p.24, Fig. S12a"
+      }
+    ]
+  ],
+  "extensions": [
+    [
+      "1. Local activation weakness during reaching - recommended",
+      "Use Figure3a Transport. In the material band s/L = 0.35-0.55, multiply only the traveling LM/TM activation by 0.5 or 0; retain all passive mechanics and outside-band activations. Compare with the existing scale=1 baseline.",
+      "Question: can the stiffening front carry the bend through a weak activation region? Measure continuous bend-peak/centroid position, arrival at s/L=0.8, curvature accumulation around the weak band, and final residual bending. Distinguish delayed transmission from stalled or split packets.",
+      "Two added Transport runs; reuse the matching saved Inject state after a restart-equivalence check. Baseline Transport took about 1.53 h, so budget roughly 3-5 h for two runs, plus plotting. Do not reuse Figure3a initial states for a different case."
+    ],
+    [
+      "2. Pause and resume the activation-wave clock",
+      "Use Figure3a Transport. Pause the traveling-wave clock for 50 or 100 ms at absolute t=3.55 s, then resume. Hold that wave activation pattern during the pause; leave preactivation-release timing and passive mechanics unchanged.",
+      "Question: does the bend simply wait, or does passive relaxation alter its transport? Compare packet deformation during the hold and arrival delay minus the imposed pause. This separates controller timing from ongoing elastic motion.",
+      "Two additional Transport runs; approximately the same compute budget as proposal 1. Choose this OR proposal 1 first, not a large combined grid."
+    ],
+    [
+      "3. Where does transverse weakness matter during a squid strike?",
+      "Use SquidTentacle. Reduce transverse activation by 50% in either a proximal or distal 20% material interval, with the same number of affected rings. Keep the rest of the strike sequence unchanged.",
+      "Question: does the location of the same activation deficit affect extension differently? Compare peak length, peak extension velocity, recoil, and local stretch. This is an activation perturbation, not a model of structural tissue damage.",
+      "Two short full runs. The existing baseline took 7.15 min; budget around 15-30 min of compute. This is the low-cost option if the report deadline is close."
+    ]
+  ],
+  "generated_utc": "2026-12-09T17:51:47.645868+00:00"
+}

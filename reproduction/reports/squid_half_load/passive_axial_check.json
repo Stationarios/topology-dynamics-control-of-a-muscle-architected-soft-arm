@@ -1,0 +1,32 @@
+[
+  {
+    "region": "normal",
+    "method": "Passive axial reconstruction using geometric stretch and tangent-aligned director assumption; not exact material-frame replay",
+    "mean_abs_force_error_30_41ms_mN": 0.024094644855906542,
+    "maximum_abs_force_error_30_41ms_mN": 0.07244778376865924,
+    "near34ms_time_s": 0.03400115626809161,
+    "near34ms_median_terminal_strain": 0.019199662822439123,
+    "near34ms_predicted_mN": -3.903106996876566,
+    "near34ms_recorded_mN": -3.88096249619192
+  },
+  {
+    "region": "proximal",
+    "method": "Passive axial reconstruction using geometric stretch and tangent-aligned director assumption; not exact material-frame replay",
+    "mean_abs_force_error_30_41ms_mN": 0.0639966483500335,
+    "maximum_abs_force_error_30_41ms_mN": 0.17005459862487715,
+    "near34ms_time_s": 0.03400115626809161,
+    "near34ms_median_terminal_strain": 0.039427653786193506,
+    "near34ms_predicted_mN": -7.81244710541872,
+    "near34ms_recorded_mN": -7.6423925067938425
+  },
+  {
+    "region": "distal",
+    "method": "Passive axial reconstruction using geometric stretch and tangent-aligned director assumption; not exact material-frame replay",
+    "mean_abs_force_error_30_41ms_mN": 0.034513375750386766,
+    "maximum_abs_force_error_30_41ms_mN": 0.09545277549607434,
+    "near34ms_time_s": 0.03400115626809161,
+    "near34ms_median_terminal_strain": -0.048410696696009836,
+    "near34ms_predicted_mN": 40.25215137917615,
+    "near34ms_recorded_mN": 40.27154955153467
+  }
+]

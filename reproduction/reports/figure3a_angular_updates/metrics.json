@@ -1,0 +1,524 @@
+{
+  "callback_metrics": [
+    {
+      "run": "wave-dropout-01",
+      "first_callback_s": 3.6152299999477195,
+      "last_callback_s": 3.7818299999414124,
+      "ring98_peak_callback_rotational_energy": 415332.6012821164,
+      "ring98_last_callback_rotational_energy": 415332.6012821164,
+      "ring98_peak_curvature_per_mm": 3.4471376135820946,
+      "ring98_max_planarity_ratio": 0.021140910182597037,
+      "maximum_central_bending_curvature_per_mm": 0.03962249049088743,
+      "last_central_curvature_centroid": 0.825743835469415,
+      "last_tip_mm": [
+        53.9449951874421,
+        161.9756943559732,
+        0.3255790014728865
+      ],
+      "ring_energy_comparison_time_s": 3.7818299999414124
+    },
+    {
+      "run": "dropout-halfstep-01",
+      "first_callback_s": 3.6163099999476787,
+      "last_callback_s": 3.7996249999407388,
+      "ring98_peak_callback_rotational_energy": 12.537284686392766,
+      "ring98_last_callback_rotational_energy": 0.2840608574620047,
+      "ring98_peak_curvature_per_mm": 0.22897083458351583,
+      "ring98_max_planarity_ratio": 0.012503024207659875,
+      "maximum_central_bending_curvature_per_mm": 0.04008784041753258,
+      "last_central_curvature_centroid": 0.8171326248578851,
+      "last_tip_mm": [
+        49.34676828313957,
+        164.27104604619342,
+        1.0221029628544989
+      ],
+      "ring_energy_comparison_time_s": 3.7829599999413697
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "first_callback_s": 3.6152299999477195,
+      "last_callback_s": 4.998009999895371,
+      "ring98_peak_callback_rotational_energy": 99366.18843672989,
+      "ring98_last_callback_rotational_energy": 98341.97972217546,
+      "ring98_peak_curvature_per_mm": 0.2604295883845391,
+      "ring98_max_planarity_ratio": 0.014000710206635092,
+      "maximum_central_bending_curvature_per_mm": 0.4846374040108534,
+      "last_central_curvature_centroid": 0.8822391327339693,
+      "last_tip_mm": [
+        1.8720287970743479,
+        175.04729676204164,
+        0.3557629722105392
+      ],
+      "ring_energy_comparison_time_s": 3.7818299999414124
+    },
+    {
+      "run": "baseline-01/transport",
+      "first_callback_s": 3.6152299999477195,
+      "last_callback_s": 4.998009999895371,
+      "ring98_peak_callback_rotational_energy": 5.881846399055997,
+      "ring98_last_callback_rotational_energy": 2.40314123547666,
+      "ring98_peak_curvature_per_mm": 0.33115202430796326,
+      "ring98_max_planarity_ratio": 0.012183570570876861,
+      "maximum_central_bending_curvature_per_mm": 0.5053852278024243,
+      "last_central_curvature_centroid": 0.8816529413924225,
+      "last_tip_mm": [
+        -0.25562457422726287,
+        167.55135850454613,
+        0.4946608088861468
+      ],
+      "ring_energy_comparison_time_s": 3.7818299999414124
+    },
+    {
+      "run": "wave-weak50-01",
+      "first_callback_s": 3.6152299999477195,
+      "last_callback_s": 4.998009999895371,
+      "ring98_peak_callback_rotational_energy": 2.9784929029526483,
+      "ring98_last_callback_rotational_energy": 0.2240591875733312,
+      "ring98_peak_curvature_per_mm": 0.37774226848940556,
+      "ring98_max_planarity_ratio": 0.009641159185871813,
+      "maximum_central_bending_curvature_per_mm": 0.48551937478274737,
+      "last_central_curvature_centroid": 0.8812678233543474,
+      "last_tip_mm": [
+        1.0775209044105805,
+        169.86234826917365,
+        -0.7047397475042123
+      ],
+      "ring_energy_comparison_time_s": 3.7818299999414124
+    }
+  ],
+  "checkpoint_metrics": [
+    {
+      "run": "wave-dropout-01",
+      "time": 3.5000099999520815,
+      "max_omega_component_rad_s": 22.49098269989373,
+      "ring98_rotational_energy": 0.5164036411419447,
+      "max_curvature_per_mm": 0.2907858156622801,
+      "omega_axis_max_rad_s": [
+        15.010679277941922,
+        22.49098269989373,
+        20.89242064670529
+      ],
+      "max_transverse_angular_speed_rad_s": 26.097076183770888,
+      "rotational_energy_by_axis": [
+        0.037336559994910895,
+        0.12804327844812138,
+        0.3510238026989125
+      ],
+      "axial_spin_mean_rad_s": 5.108661067959056,
+      "axial_spin_std_rad_s": 11.135095541825489,
+      "stretch_range": [
+        0.942688468221114,
+        1.0272766508972588
+      ]
+    },
+    {
+      "run": "dropout-diagnostic-01",
+      "time": 3.6000099999482957,
+      "max_omega_component_rad_s": 27.28413034226836,
+      "ring98_rotational_energy": 0.37945569813779606,
+      "max_curvature_per_mm": 0.21247352488197757,
+      "omega_axis_max_rad_s": [
+        6.216571614073479,
+        9.217330396491699,
+        27.28413034226836
+      ],
+      "max_transverse_angular_speed_rad_s": 9.610301395020494,
+      "rotational_energy_by_axis": [
+        0.009126276478149321,
+        0.023774515113466406,
+        0.3465549065461803
+      ],
+      "axial_spin_mean_rad_s": -4.132080842545896,
+      "axial_spin_std_rad_s": 11.454436080316476,
+      "stretch_range": [
+        0.9565203028489794,
+        1.026684124747074
+      ]
+    },
+    {
+      "run": "dropout-diagnostic-01",
+      "time": 3.70000999994451,
+      "max_omega_component_rad_s": 3405.0920919469995,
+      "ring98_rotational_energy": 26594.90775252378,
+      "max_curvature_per_mm": 0.23333106978478987,
+      "omega_axis_max_rad_s": [
+        5.900556582472688,
+        9.39674890138662,
+        3405.0920919469995
+      ],
+      "max_transverse_angular_speed_rad_s": 9.826905650960901,
+      "rotational_energy_by_axis": [
+        0.006712208436165173,
+        0.019648365978111475,
+        26594.88139194937
+      ],
+      "axial_spin_mean_rad_s": 3337.1593509246936,
+      "axial_spin_std_rad_s": 43.890642833288936,
+      "stretch_range": [
+        0.9351577704222231,
+        1.0262925765094133
+      ]
+    },
+    {
+      "run": "dropout-diagnostic-01",
+      "time": 3.750009999942617,
+      "max_omega_component_rad_s": 10108.652720097123,
+      "ring98_rotational_energy": 121398.22612238975,
+      "max_curvature_per_mm": 0.9053473419719829,
+      "omega_axis_max_rad_s": [
+        7127.9980435424295,
+        10108.652720097123,
+        7049.730943838542
+      ],
+      "max_transverse_angular_speed_rad_s": 10434.440522670397,
+      "rotational_energy_by_axis": [
+        15807.86708138259,
+        22739.385692071828,
+        82850.97334893534
+      ],
+      "axial_spin_mean_rad_s": 5800.144111462443,
+      "axial_spin_std_rad_s": 987.0425584968034,
+      "stretch_range": [
+        0.8704621158376461,
+        1.0386132467382097
+      ]
+    },
+    {
+      "run": "dropout-diagnostic-01",
+      "time": 3.7800099999414813,
+      "max_omega_component_rad_s": 22064.441506420582,
+      "ring98_rotational_energy": 316761.77915204107,
+      "max_curvature_per_mm": 3.166072367281165,
+      "omega_axis_max_rad_s": [
+        20813.184719771918,
+        22064.441506420582,
+        14090.588888677152
+      ],
+      "max_transverse_angular_speed_rad_s": 27254.89676348084,
+      "rotational_energy_by_axis": [
+        84027.27485322341,
+        75069.84722317383,
+        157664.65707564383
+      ],
+      "axial_spin_mean_rad_s": 7304.271701629414,
+      "axial_spin_std_rad_s": 3637.4503899427978,
+      "stretch_range": [
+        0.7761291663958982,
+        1.0675080850717618
+      ]
+    },
+    {
+      "run": "dropout-halfstep-01",
+      "time": 3.70000499994451,
+      "max_omega_component_rad_s": 39.24593714180269,
+      "ring98_rotational_energy": 0.9825832367724192,
+      "max_curvature_per_mm": 0.21382746423656707,
+      "omega_axis_max_rad_s": [
+        18.164195531853288,
+        11.105055362588626,
+        39.24593714180269
+      ],
+      "max_transverse_angular_speed_rad_s": 19.058465226866538,
+      "rotational_energy_by_axis": [
+        0.0523853060199716,
+        0.031651178613798,
+        0.8985467521386497
+      ],
+      "axial_spin_mean_rad_s": 5.002529802349275,
+      "axial_spin_std_rad_s": 18.793204978070918,
+      "stretch_range": [
+        0.9449958390470838,
+        1.026725854802049
+      ]
+    },
+    {
+      "run": "dropout-halfstep-01",
+      "time": 3.7500049999426173,
+      "max_omega_component_rad_s": 12.891810638488598,
+      "ring98_rotational_energy": 0.20190012114632672,
+      "max_curvature_per_mm": 0.21708755664298807,
+      "omega_axis_max_rad_s": [
+        12.891810638488598,
+        11.76249095718853,
+        11.304841111184084
+      ],
+      "max_transverse_angular_speed_rad_s": 17.451503518510656,
+      "rotational_energy_by_axis": [
+        0.03267805221149993,
+        0.05069152392130165,
+        0.11853054501352514
+      ],
+      "axial_spin_mean_rad_s": -0.7994809089176167,
+      "axial_spin_std_rad_s": 7.013238982846553,
+      "stretch_range": [
+        0.940434740562421,
+        1.0266736926926818
+      ]
+    },
+    {
+      "run": "dropout-halfstep-01",
+      "time": 3.7800049999414815,
+      "max_omega_component_rad_s": 9.241603209222394,
+      "ring98_rotational_energy": 0.07152250452636355,
+      "max_curvature_per_mm": 0.21346645747351875,
+      "omega_axis_max_rad_s": [
+        9.241603209222394,
+        7.3235245448707635,
+        8.59955597881026
+      ],
+      "max_transverse_angular_speed_rad_s": 10.139509625361187,
+      "rotational_energy_by_axis": [
+        0.021611884343087095,
+        0.01612730729097135,
+        0.03378331289230511
+      ],
+      "axial_spin_mean_rad_s": 2.384229956487551,
+      "axial_spin_std_rad_s": 2.9321359827794944,
+      "stretch_range": [
+        0.9467290058934897,
+        1.0267642530192036
+      ]
+    },
+    {
+      "run": "dropout-halfstep-01",
+      "time": 3.8000049999407244,
+      "max_omega_component_rad_s": 14.4779372097457,
+      "ring98_rotational_energy": 0.28334561642388756,
+      "max_curvature_per_mm": 0.2211516468664511,
+      "omega_axis_max_rad_s": [
+        11.358175446055899,
+        13.618562471308232,
+        14.4779372097457
+      ],
+      "max_transverse_angular_speed_rad_s": 16.175336150611173,
+      "rotational_energy_by_axis": [
+        0.04317186145118708,
+        0.049580949879194806,
+        0.19059280509350568
+      ],
+      "axial_spin_mean_rad_s": 7.857789374449311,
+      "axial_spin_std_rad_s": 4.267536679569153,
+      "stretch_range": [
+        0.9457009213259159,
+        1.0266813427134482
+      ]
+    },
+    {
+      "run": "dropout-halfstep-01",
+      "time": 3.810004999940346,
+      "max_omega_component_rad_s": 24.448448181583284,
+      "ring98_rotational_energy": 0.697874648277431,
+      "max_curvature_per_mm": 0.24100190132207783,
+      "omega_axis_max_rad_s": [
+        8.450271095437945,
+        7.95350005041497,
+        24.448448181583284
+      ],
+      "max_transverse_angular_speed_rad_s": 10.108772004008499,
+      "rotational_energy_by_axis": [
+        0.017202364419189327,
+        0.0204436588555381,
+        0.6602286250027035
+      ],
+      "axial_spin_mean_rad_s": -15.756754378878242,
+      "axial_spin_std_rad_s": 5.418985977149866,
+      "stretch_range": [
+        0.9400562677314124,
+        1.0266427440671861
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 3.70000999994451,
+      "max_omega_component_rad_s": 3223.332265324388,
+      "ring98_rotational_energy": 23925.16707225854,
+      "max_curvature_per_mm": 0.2350954122738815,
+      "omega_axis_max_rad_s": [
+        6.788495511150511,
+        13.052008156132057,
+        3223.332265324388
+      ],
+      "max_transverse_angular_speed_rad_s": 14.287873965758056,
+      "rotational_energy_by_axis": [
+        0.010864640577392917,
+        0.03297343828044476,
+        23925.123234179682
+      ],
+      "axial_spin_mean_rad_s": 3165.462024373075,
+      "axial_spin_std_rad_s": 33.07754047405411,
+      "stretch_range": [
+        0.9352597501925551,
+        1.0263075791811838
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 3.750009999942617,
+      "max_omega_component_rad_s": 5678.786493807727,
+      "ring98_rotational_energy": 76574.37024465442,
+      "max_curvature_per_mm": 0.24499418541739953,
+      "omega_axis_max_rad_s": [
+        7.721601964815928,
+        16.09760115638207,
+        5678.786493807727
+      ],
+      "max_transverse_angular_speed_rad_s": 17.73084837975057,
+      "rotational_energy_by_axis": [
+        0.009781864790398791,
+        0.062051532861137786,
+        76574.29841125678
+      ],
+      "axial_spin_mean_rad_s": 5658.6001948828925,
+      "axial_spin_std_rad_s": 10.181254773944422,
+      "stretch_range": [
+        0.935205349017524,
+        1.0263143265106005
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 3.7800099999414813,
+      "max_omega_component_rad_s": 6225.873457063365,
+      "ring98_rotational_energy": 89058.31465453276,
+      "max_curvature_per_mm": 0.21915304480581663,
+      "omega_axis_max_rad_s": [
+        10.492296845142125,
+        12.035965240588821,
+        6225.873457063365
+      ],
+      "max_transverse_angular_speed_rad_s": 13.200432671097875,
+      "rotational_energy_by_axis": [
+        0.02234961087356405,
+        0.02690092691044632,
+        89058.26540399497
+      ],
+      "axial_spin_mean_rad_s": 6088.7250273963455,
+      "axial_spin_std_rad_s": 68.46568654312561,
+      "stretch_range": [
+        0.9397333188405343,
+        1.0266309567333356
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 3.800009999940724,
+      "max_omega_component_rad_s": 6286.9661375792075,
+      "ring98_rotational_energy": 92134.64683393278,
+      "max_curvature_per_mm": 0.21894858878715115,
+      "omega_axis_max_rad_s": [
+        9.709690831063462,
+        8.118250834275583,
+        6286.9661375792075
+      ],
+      "max_transverse_angular_speed_rad_s": 10.079373804871063,
+      "rotational_energy_by_axis": [
+        0.023217290269767828,
+        0.016138372278901646,
+        92134.60747827022
+      ],
+      "axial_spin_mean_rad_s": 6192.985127019225,
+      "axial_spin_std_rad_s": 35.88468589946957,
+      "stretch_range": [
+        0.9389800296904437,
+        1.026817378145822
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 3.8500099999388313,
+      "max_omega_component_rad_s": 6331.218031721246,
+      "ring98_rotational_energy": 95220.25690293516,
+      "max_curvature_per_mm": 0.23552861461263702,
+      "omega_axis_max_rad_s": [
+        35.46426093551896,
+        13.90858092848969,
+        6331.218031721246
+      ],
+      "max_transverse_angular_speed_rad_s": 38.094125887686715,
+      "rotational_energy_by_axis": [
+        0.13565849849478046,
+        0.03271841698758284,
+        95220.08852601968
+      ],
+      "axial_spin_mean_rad_s": 6294.529426181415,
+      "axial_spin_std_rad_s": 19.843248788789563,
+      "stretch_range": [
+        0.9402495238197514,
+        1.0262240137043224
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 4.000009999933153,
+      "max_omega_component_rad_s": 6438.829779384831,
+      "ring98_rotational_energy": 99206.9558486801,
+      "max_curvature_per_mm": 0.21893980726326606,
+      "omega_axis_max_rad_s": [
+        9.193186052153887,
+        14.079544568519282,
+        6438.829779384831
+      ],
+      "max_transverse_angular_speed_rad_s": 16.52790829228456,
+      "rotational_energy_by_axis": [
+        0.028944848306980256,
+        0.033092520554675535,
+        99206.89381131122
+      ],
+      "axial_spin_mean_rad_s": 6423.137262578188,
+      "axial_spin_std_rad_s": 8.133545616856644,
+      "stretch_range": [
+        0.9367239796160938,
+        1.0263881173052551
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 4.500009999914224,
+      "max_omega_component_rad_s": 6461.80558485403,
+      "ring98_rotational_energy": 99425.23384146109,
+      "max_curvature_per_mm": 0.2144359146433796,
+      "omega_axis_max_rad_s": [
+        13.362278118623589,
+        20.089314526516443,
+        6461.80558485403
+      ],
+      "max_transverse_angular_speed_rad_s": 20.771481167481035,
+      "rotational_energy_by_axis": [
+        0.053614907354304735,
+        0.0605116893180951,
+        99425.11971486441
+      ],
+      "axial_spin_mean_rad_s": 6427.5153432985535,
+      "axial_spin_std_rad_s": 14.039581891390476,
+      "stretch_range": [
+        0.9369117588128695,
+        1.026303503345528
+      ]
+    },
+    {
+      "run": "dropout-gyro-midpoint-01",
+      "time": 5.000009999895295,
+      "max_omega_component_rad_s": 6406.741671907466,
+      "ring98_rotational_energy": 98237.72989671407,
+      "max_curvature_per_mm": 0.21638090520390843,
+      "omega_axis_max_rad_s": [
+        13.4192606459082,
+        23.071656434690734,
+        6406.741671907466
+      ],
+      "max_transverse_angular_speed_rad_s": 23.432954160836406,
+      "rotational_energy_by_axis": [
+        0.03525380649164215,
+        0.07919336478408773,
+        98237.61544954279
+      ],
+      "axial_spin_mean_rad_s": 6388.521334962641,
+      "axial_spin_std_rad_s": 7.081857016594886,
+      "stretch_range": [
+        0.9359890915701959,
+        1.026281601262729
+      ]
+    }
+  ],
+  "scope": "Same-activation method comparisons are original dropout, half-step dropout and gyroscopic midpoint. Full-activation and 50% runs are different physical controls, not ground truth. Rod energy sums omit connection potentials and muscle work and are not a conserved system energy. Callback comparisons use nearest times; exact times are recorded."
+}

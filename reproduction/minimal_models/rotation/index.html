@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>旋转最小模型实验室</title>
+<style>
+:root{color-scheme:light dark;--bg:#f7f8fa;--fg:#172b39;--muted:#526776;--panel:#fff;--line:#d9e1e7;--exact:#167c65;--source:#ce6638;--mid:#526fce}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--fg);font:15px/1.55 system-ui,sans-serif}main{max-width:1150px;margin:auto;padding:30px 24px 60px}h1{font-size:29px;margin:0}h2{font-size:19px;margin:24px 0 10px}p{max-width:850px;margin:10px 0;color:var(--muted)}.eyebrow{letter-spacing:.12em;text-transform:uppercase;font-size:12px;color:var(--muted)}.equation{padding:15px 0;font:17px/1.8 ui-monospace,monospace;overflow-wrap:anywhere}.controls{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px 18px;margin:16px 0}label{font-size:13px;color:var(--muted);display:flex;flex-direction:column;gap:5px}input,select,button{font:inherit;color:var(--fg);background:var(--panel);border:1px solid var(--line);border-radius:5px;padding:8px;min-width:0}button{cursor:pointer}button:hover{border-color:var(--mid)}.preset{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.preset select{max-width:100%}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.stat{background:var(--panel);padding:16px;border:1px solid var(--line);border-top:3px solid var(--color)}.value{font-size:24px;font-variant-numeric:tabular-nums}.detail{font-size:12px;color:var(--muted)}.legend{display:flex;gap:18px;flex-wrap:wrap;margin:20px 0 0}.legend span:before{content:'';display:inline-block;width:18px;height:3px;background:var(--color);vertical-align:middle;margin-right:6px}.charts{display:grid;grid-template-columns:1fr 1fr;gap:22px}canvas{width:100%;height:280px;display:block}.wide{grid-column:1/-1}.warning{color:var(--source);min-height:24px}details{border-top:1px solid var(--line);margin-top:22px;padding-top:12px}summary{cursor:pointer;font-weight:600}li{margin:8px 0}code{font:13px ui-monospace,monospace}a{color:var(--mid)}@media(prefers-color-scheme:dark){:root{--bg:#151c23;--fg:#e2eaf0;--muted:#a9b9c5;--panel:#1d2730;--line:#34424d;--exact:#63d1b0;--source:#f39b70;--mid:#9cafff}}@media(max-width:700px){main{padding:20px 16px}.controls{grid-template-columns:repeat(2,minmax(0,1fr))}.stats,.charts{grid-template-columns:1fr}.wide{grid-column:auto}canvas{height:260px}}
+</style></head><body><main>
+<div class="eyebrow">软体臂力学 · 简化系统 01</div>
+<h1>多出来的旋转，从哪里来？</h1>
+<p>想象从一根等效肌肉杆上取下一小段，给它一个初始转动，然后松手。本模型只研究它的旋转，暂时固定伸长、去掉杆件连接。下面三条曲线求解的是同一个物理方程。</p>
+<div class="equation">J dω/dt = (Jω) × ω − cω + τ<br>J = A diag(1, 1, r) · τ = (0, 0, A q)</div>
+<div class="preset"><label for="preset">选择实验</label><select id="preset"><option value="teaching">1 · 无阻尼入门实验</option><option value="ring98">2 · 参考环 98 的快速自转</option><option value="sphere">3 · 三个方向惯量相同</option><option value="damped">4 · 加入阻尼</option></select><button id="run" type="button">重新计算</button><button id="export" type="button">导出参数和结果</button></div>
+<div class="controls">
+<label>惯量比 r = J₃ / J₁<input id="inertia_ratio" type="number" min="0.1" step="0.1"></label>
+<label>初始轴向自转 ω₃（rad/s）<input id="omega3" type="number" step="1"></label>
+<label>初始横向角速度（rad/s）<input id="perturbation" type="number" min="0.000001" step="0.1"></label>
+<label>阻尼强度 c/A（s⁻¹）<input id="damping" type="number" min="0" step="0.1"></label>
+<label>轴向外力矩 / A（s⁻²）<input id="axial_torque" type="number" step="1"></label>
+<label>时间步 Δt（s）<input id="dt" type="number" min="0.000001" step="any"></label>
+<label>模拟时长（s）<input id="duration" type="number" min="0.001" step="0.1"></label>
+<label>步长对照<button id="halve" type="button">时间步减半</button></label>
+</div>
+<div id="status" class="warning" role="status" aria-live="polite"></div>
+<div class="stats">
+<div class="stat" style="--color:var(--exact)"><div>解析解：最终横向角速度</div><div id="exactValue" class="value"></div><div class="detail">方程的精确解 · rad/s</div></div>
+<div class="stat" style="--color:var(--source)"><div>原代码式显式更新</div><div id="sourceValue" class="value"></div><div id="sourceDetail" class="detail"></div></div>
+<div class="stat" style="--color:var(--mid)"><div>隐式中点法</div><div id="midpointValue" class="value"></div><div id="midpointDetail" class="detail"></div></div>
+</div>
+<div class="legend"><span style="--color:var(--exact)">解析解</span><span style="--color:var(--source)">原代码式更新</span><span style="--color:var(--mid)">隐式中点法</span></div>
+<div class="charts">
+<section><h2>横向角速度的大小</h2><div class="detail">rad/s · 纵轴为对数刻度</div><canvas id="amplitude" role="img" aria-label="横向角速度随时间变化，对数纵轴"></canvas></section>
+<section><h2>当前转动能量 / 初始能量</h2><div class="detail">无量纲 · 纵轴为对数刻度；无阻尼、无外力矩时应保持为 1</div><canvas id="energy" role="img" aria-label="转动能量与初始能量之比随时间变化，对数纵轴"></canvas></section>
+<section class="wide"><h2>在角速度平面里看误差</h2><label style="display:inline-flex;flex-direction:row;align-items:center"><input id="referenceScale" type="checkbox"> 放大到解析解轨道（超出范围的数值曲线会被裁切）</label><canvas id="orbit" role="img" aria-label="随截面转动的坐标系内，角速度第二分量与第一分量的关系"></canvas><p class="detail">横轴 ω₁、纵轴 ω₂，都是角速度分量。这张图里的点不是触手的位置：点离原点越远，表示横向旋转越快。无阻尼时，正确轨道是圆；向外绕的螺线表示速度被越算越大。</p></section>
+</div>
+<details open><summary>先弄清楚：三个方向分别是什么？</summary><p>把等效肌肉杆想成一根很短的圆柱。第三轴沿杆的长度方向，ω₃ 表示绕这条轴自转；第一、第二轴横穿截面，ω₁ 和 ω₂ 表示朝另外两个方向的转动分量。这三个轴固定在材料上，会跟着圆柱一起转，不是固定在实验室里的坐标轴。</p><p>J 是转动惯量，类似旋转问题里的“质量”：改变转动有多困难，取决于绕哪个轴转。r = 2 表示第三轴惯量是另两个方向的两倍；r = 1 表示三个方向相同。这里的 A 只是惯量的共同尺度。</p><p>我们已经去掉了相邻截面和它们之间的弹性作用。因此理解这个小实验不需要先学弹性力学。以后加入“相邻截面转得不一致，就产生恢复力矩”的连接，才开始进入弯曲和扭转的弹性问题。</p></details>
+<details open><summary>跟着做三个小实验</summary><ol>
+<li><strong>默认实验：先给初速度，再松手。</strong> 外力矩和阻尼都为零，能量不应增加。解析解给出正确答案；看橙线是否凭空获得了更多转动。</li>
+<li><strong>点“时间步减半”。</strong> 时间步表示每隔多久计算一次更新，不是材料性质。更短的步长能减少“沿当前方向走一小段直线”代替真实曲线产生的误差。对 r = 2，原更新每步把横向角速度平方乘上 1 + (Δt ω₃)²。</li>
+<li><strong>把惯量比改成 1。</strong> 三个方向惯量相同，当前方程中的陀螺耦合消失，虚假的放大也消失。中点法在无阻尼时保持能量，但转到哪里仍可能有误差；守恒不是“算得完全正确”的充分条件。</li>
+</ol></details>
+<details><summary>这次验证了什么？还没有验证什么？</summary><p>模型保留原文的局部坐标系陀螺项和与角速度成正比的阻尼力矩。伸长固定为 1，去掉弹性、肌肉激活、接触和连接力矩；外力矩只能沿第三轴且保持恒定。参数 c/A 和 τ₃/A 已除以共同惯量尺度。</p><p>“原代码式更新”只对应这部分角速度更新，不是完整触手仿真。环 98 预设借用了一个代表性的轴向自转速度和原时间步，横向扰动是演示用的，不是完整 checkpoint 状态。它验证已有自转如何被数值放大，还不能解释触手里最初为什么出现自转。</p><p>解析解适用于这里允许的所有参数。每种数值方法最多计算 200,000 步，角速度超过 10¹⁰⁰ 或出现非有限值时停止。图形会抽取部分时间点，计算本身使用全部时间步。</p></details>
+<p class="detail">依据：Tekinalp 等（2024），正文 Methods 第 10 页，式 3；原仓库肌肉杆力矩和角加速度计算。推导和验证见 README.md 与 reproduction/reports/minimal_rotation/validation.json。</p>
+</main><script src="model.js"></script><script src="viewer.js"></script></body></html>

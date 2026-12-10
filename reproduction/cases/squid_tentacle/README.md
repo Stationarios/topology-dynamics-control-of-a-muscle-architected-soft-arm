@@ -54,3 +54,11 @@ Syntax, command-line help, and plotting with a three-frame synthetic trajectory 
 
 See the [experiment log](../../reports/squid_tentacle.md) for parameters, errors, and literature sources.
 
+
+## Local activation-weakness experiment
+
+Run `run_local_weakness.py` to dispatch independent proximal/distal treatments and create comparison plots after both finish. `compute_local_weakness.py --region proximal|distal --output RUN` changes only the original ring activation amplitudes: 19 of 96 rings are scaled by 0.5. Versioned numerical/trajectory snapshots are saved at 40 ms,60 ms,and completion. See [experiment log](../../reports/squid_local_weakness.md) for definitions and outputs. `compare_local_weakness.py` compares both treatments with baseline-01.
+
+## Club-load control
+
+`run_half_load.py` dispatches normal/proximal/distal activation runs with a 0.9 g club load. The isolated environment copy preserves stalk mass,geometry,and the original 39.8593 mm club length. Results and comparison definitions are in [half-load experiment log](../../reports/squid_half_load.md). `compare_half_load.py` compares these three runs with their existing 1.8 g counterparts. A feature-level force/impulse ledger supplements the standard observations.

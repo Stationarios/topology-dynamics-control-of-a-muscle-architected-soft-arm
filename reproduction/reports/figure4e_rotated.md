@@ -56,3 +56,33 @@ This narrows the rapid terminal event to 4.178005-4.180005 s and the distal end 
 `audit_terminal_state.py` scanned all 9,107 saved numerical-array fields across 200 systems in the terminal checkpoint. Thirty fields contain NaN/Inf, distributed over systems 178, 179, 195, 196, 197, 198, and 199. The affected arm states include directors on systems 178/179 and broad translational/angular/internal-force states on helices 195/196. All three fixed cylinders have nonfinite angular acceleration and external torque fields. A position-only NaN stop test therefore reports fewer affected systems than a complete numerical-state scan.
 
 The complete field inventory, finite ranges, counts, and sample bad indices are in `runs/figure4e_rotated/revised-contact-01/diagnostics/terminal_state_audit.json`. A terminal snapshot cannot establish the temporal order of these failures. Parameter arrays being finite does not establish that their values are appropriate. No short restart or full simulation was launched during this audit; a validated complete restart loader and a pre-failure valid checkpoint are not currently available.
+
+## Stage-diagnostic-01 launch
+
+Started a new 5 s revised-contact run using the original step and physical parameters. Monitoring begins at 2.5 s with full numerical-array scans every 1 ms at computation-stage boundaries; after 4.1 s, seven previously affected systems are additionally scanned every step. A 50-step recent-state buffer is retained after 4.1 s. First observed NaN/Inf stops the run and saves the stage event, full numerical state, preceding buffer, and observations. Stage summaries and the existing 2 ms local contact-force stream are retained.
+
+Versioned checkpoint files are saved every 30 minutes and at simulated times 2.5,3.8,4.1 s; each valid checkpoint is checked for finite numerical arrays first. They are no longer overwritten by subsequent checkpoints or terminal failures. The normal three-step retention test and injected-NaN integration test both passed before launch. See the contact_experiment README for exact scope and output format. Logs: reproduction/figure4e_rotated-stage-diagnostic-01.stdout.log and .stderr.log. Output: runs/figure4e_rotated/stage-diagnostic-01/.
+
+## Stage-diagnostic-01: first nonfinite event localized
+
+The monitor stopped as designed at step 418,153,time 4.181530 s,after 14,582.85 s wall time. Stage: `after_kinematic_and_value_constraints`,specifically the final half-step position/director update of PositionVerlet. The first observed nonfinite field is rod 195's `director_collection`,90 entries across elements 348-357. An offline scan of all 200 systems in the saved event snapshot finds this is the only nonfinite numerical-array field there. The previous position-only stop occurred one step later at 4.181540 s,after contamination spread.
+
+The 50 preceding full-step states span 4.181030-4.181520 s. Position,velocity,stress,and angular-velocity arrays are still finite before the event,but their magnitudes have already diverged. Maximum angular-velocity component rises to 5.48e33 in the last complete preceding state and 1.10e189 in the event state. The rotation kernel forms `sqrt(w0*w0+w1*w1+w2*w2)` on the half-step scaled angular velocity; these squares overflow at the event state. Calling the original compiled `_get_rotation_matrix(1,dt/2*omega)` on the saved event angular velocity reproduces nonfinite rotation matrices at exactly elements 348-357,matching the observed director failure. This identifies the direct NaN-generating operation; it does not make the already divergent motion physically valid.
+
+### Passive-law extrapolation amplifies the final divergence
+
+The source passive constitutive curve for this helix is an eighth-degree polynomial loaded from the longitudinal muscle coefficient file. At positive material axial stretch approximately 2.825158 its high-stretch branch crosses zero and becomes negative. The implementation does not constrain or replace this large-stretch continuation. The source comments describing lower polynomial degrees do not describe the actual nine-coefficient runtime expression.
+
+At distal element 358,active muscle activation is zero. Using the cached material stretch `sigma_z-rest_sigma_z+1` and source passive coefficients reproduces the recorded axial internal-force resultant:
+
+| Step | Material axial stretch | Passive-law resultant from coefficients | Recorded resultant |
+| --- | ---: | ---: | ---: |
+| 418149 | 3.14051 | -2.55788e5 | -2.55788e5 |
+| 418151 | 4.87674 | -3.79488e8 | -3.79488e8 |
+| 418152 | 1207.47 | -2.13758e29 | -2.13758e29 |
+
+Values use source force units. The field is named internal_stress in the code but includes rest area,so these are force resultants. The fitted curve's empirical validity interval is not encoded in the coefficient NPZ. We have established negative large-stretch extrapolation,not the original fitting domain.
+
+This extrapolation supplies a concrete late-stage amplification mechanism. It is not yet the initial trigger: strong finite rotational oscillations and distorted material stretch are present before the polynomial's large-tension sign reversal. Earlier contact loading,connection response,rotational dynamics,and integration stability remain candidates for that trigger. Altering only the rotation norm would avoid this particular overflow but would not repair the unphysical pre-overflow state. No new kernel edit or simulation was performed.
+
+Analysis script: `reproduction/cases/figure4e_rotated/analyze_stage_stop.py`. Figure and machine-readable results: `runs/figure4e_rotated/stage-diagnostic-01/diagnostics/stage_stop_analysis.png` and `.json`. Versioned pre-failure checkpoints and the first-nonfinite snapshot remain separate.

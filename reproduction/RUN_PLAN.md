@@ -48,3 +48,19 @@ Figure2e retry-03 is integrating with the original 7 s model and corrected check
 Figure4e rotated revised-contact-01 is running at the original 1e-5 s time step for 5 s. The isolated revised contact module is the only model change. It saves 30-minute snapshots and local midstep diagnostics every 0.002 s from 3.8 s.
 
 Revised-contact-01 stopped invalid at 4.181540 s. Saved final observations/checkpoint and 191 local diagnostic records; no new run queued.
+
+Active overnight run: Figure4e rotated stage-diagnostic-01. Versioned checkpoints; full-system stage scans from 2.5 s, per-step suspect-system stage scans from 4.1 s. Stops on first observed nonfinite field.
+
+Active short extensions: squid weak-proximal-01 and weak-distal-01, 19/96 transverse rings at 50% activation, original 80 ms duration and original time step. Batch performs post-processing automatically when both complete.
+
+Squid weak-proximal-01 and weak-distal-01 completed, with automatic plots and baseline comparison. Proximal/distal peak extension decreased 12.09%/4.37%; peak velocity decreased 13.96%/5.70%. No additional squid run queued.
+
+Active short batch: squid half-load-normal-01,half-load-proximal-01,half-load-distal-01 running concurrently. Automatic six-run load comparison follows. All use 80 ms duration and single numerical threads.
+
+All three squid half-load runs completed; automatic six-run comparison is available. Reduced load increases strike performance but does not narrow proximal/distal sensitivity gaps. No further squid run queued.
+
+Active overnight batch: figure3a wave-weak50-01 and wave-dropout-01. Both run source Transport for 2 additional simulated seconds at 1e-5 s,from the common Inject state. Separate checkpoint directories retained every 30 wall minutes and at 3.5/4/4.5 s. Squid follow-ups deferred until the user returns.
+
+Figure3a weakness batch finished: scale 0.5 completed to 5 s; scale 0 stopped invalid at 3.79657 s on ring98 (band boundary). Valid 3.5 s checkpoint retained. Both full/partial trajectories have post-processing and a labeled baseline comparison; no rerun queued.
+
+Stage-diagnostic-01 stopped as designed at 4.181530 s on rod195 directors,one step before the earlier position-only stop. Offline replay localizes NaN generation to rotation-norm overflow; negative large-stretch passive-law extrapolation is confirmed as a late amplifier. Earlier trigger remains open. No rotated job is currently queued.

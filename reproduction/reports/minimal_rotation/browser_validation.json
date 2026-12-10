@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "preset": "teaching",
+      "source": "7.316",
+      "midpoint": "1",
+      "exact": "1",
+      "status": "400 步 / 方法 · 三种解对应同一方程和时间网格"
+    },
+    {
+      "preset": "ring98",
+      "source": "328.2103",
+      "midpoint": "1",
+      "exact": "1",
+      "status": "10,000 步 / 方法 · 三种解对应同一方程和时间网格"
+    },
+    {
+      "preset": "sphere",
+      "source": "1",
+      "midpoint": "1",
+      "exact": "1",
+      "status": "10,000 步 / 方法 · 三种解对应同一方程和时间网格"
+    },
+    {
+      "preset": "damped",
+      "source": "0.3222",
+      "midpoint": "0.1356",
+      "exact": "0.1353",
+      "status": "400 步 / 方法 · 三种解对应同一方程和时间网格"
+    }
+  ],
+  "halved_source": "18.1394",
+  "python_js_amplitude_difference": 0,
+  "mobile_horizontal_overflow": false,
+  "page_errors": []
+}

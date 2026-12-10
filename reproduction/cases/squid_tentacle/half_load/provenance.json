@@ -1,0 +1,19 @@
+{
+  "original": "Cases\\SquidTentacle\\set_environment.py",
+  "original_sha256": "11b5038bc66572e88eaec4d322fda04c704eaa80dd580b30fe701ad9e1e35d71",
+  "copy_sha256": "d355a103ef14acf3dd561d65545d07626f8ec8a1d89849acb5e579e0956adab4",
+  "changes": [
+    {
+      "original": "mass_club = 1.8  # g",
+      "revised": "mass_club = 0.9  # g; isolated load-only experiment"
+    },
+    {
+      "original": "mass_stalk = mass_club / 0.75",
+      "revised": "mass_stalk = 1.8 / 0.75  # keep the source stalk mass"
+    },
+    {
+      "original": "self.club_length = mass_club / (density * (np.pi * outer_base_radius**2))",
+      "revised": "self.club_length = 1.8 / (density * (np.pi * outer_base_radius**2))  # keep source geometry"
+    }
+  ]
+}

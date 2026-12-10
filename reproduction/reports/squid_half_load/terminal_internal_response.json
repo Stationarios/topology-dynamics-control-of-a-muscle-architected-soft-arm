@@ -1,0 +1,98 @@
+[
+  {
+    "region": "normal",
+    "maximum_longitudinal_activation": 0.0,
+    "maximum_longitudinal_force_dissipation_coefficient": 0.0,
+    "samples": [
+      {
+        "time_s": 0.030001093767120714,
+        "median_terminal_element_strain": 0.002032631181711597,
+        "tip_internal_force_mN": -0.1267953567148916
+      },
+      {
+        "time_s": 0.03400115626809161,
+        "median_terminal_element_strain": 0.019199662822439123,
+        "tip_internal_force_mN": -3.88096249619192
+      },
+      {
+        "time_s": 0.03600118751857359,
+        "median_terminal_element_strain": 0.05897618823243933,
+        "tip_internal_force_mN": -12.254186584176315
+      },
+      {
+        "time_s": 0.03800121876905557,
+        "median_terminal_element_strain": 0.11609483822475952,
+        "tip_internal_force_mN": -26.005606259685212
+      },
+      {
+        "time_s": 0.041001265644778545,
+        "median_terminal_element_strain": 0.19948768499209746,
+        "tip_internal_force_mN": -52.48357427437801
+      }
+    ]
+  },
+  {
+    "region": "proximal",
+    "maximum_longitudinal_activation": 0.0,
+    "maximum_longitudinal_force_dissipation_coefficient": 0.0,
+    "samples": [
+      {
+        "time_s": 0.030001093767120714,
+        "median_terminal_element_strain": 0.004098403120251559,
+        "tip_internal_force_mN": -0.3968883830322689
+      },
+      {
+        "time_s": 0.03400115626809161,
+        "median_terminal_element_strain": 0.039427653786193506,
+        "tip_internal_force_mN": -7.642392506793842
+      },
+      {
+        "time_s": 0.03600118751857359,
+        "median_terminal_element_strain": 0.08616637901116309,
+        "tip_internal_force_mN": -18.411580562093196
+      },
+      {
+        "time_s": 0.03800121876905557,
+        "median_terminal_element_strain": 0.13302948783558732,
+        "tip_internal_force_mN": -30.893640982864227
+      },
+      {
+        "time_s": 0.041001265644778545,
+        "median_terminal_element_strain": 0.21153908837481827,
+        "tip_internal_force_mN": -55.97985929912651
+      }
+    ]
+  },
+  {
+    "region": "distal",
+    "maximum_longitudinal_activation": 0.0,
+    "maximum_longitudinal_force_dissipation_coefficient": 0.0,
+    "samples": [
+      {
+        "time_s": 0.030001093767120714,
+        "median_terminal_element_strain": -0.01706099178375775,
+        "tip_internal_force_mN": 13.70886101577855
+      },
+      {
+        "time_s": 0.03400115626809161,
+        "median_terminal_element_strain": -0.048410696696009836,
+        "tip_internal_force_mN": 40.27154955153467
+      },
+      {
+        "time_s": 0.03600118751857359,
+        "median_terminal_element_strain": -0.0475689445250671,
+        "tip_internal_force_mN": 40.31697125201793
+      },
+      {
+        "time_s": 0.03800121876905557,
+        "median_terminal_element_strain": -0.01030326471533105,
+        "tip_internal_force_mN": 5.194192076209062
+      },
+      {
+        "time_s": 0.041001265644778545,
+        "median_terminal_element_strain": 0.05673788496829224,
+        "tip_internal_force_mN": -10.690709808829078
+      }
+    ]
+  }
+]

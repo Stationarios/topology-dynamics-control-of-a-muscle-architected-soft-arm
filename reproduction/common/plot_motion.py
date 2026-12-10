@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[2]
 os.environ.setdefault('MPLCONFIGDIR', str(ROOT / '.cache/matplotlib'))
 parser = argparse.ArgumentParser(description=__doc__)
 parser.add_argument('--run', type=Path, required=True)
+parser.add_argument('--rod-counts',nargs=3,type=int,metavar=('STRAIGHT','RING','HELICAL'))
 args = parser.parse_args()
 import numpy as np
 import matplotlib
@@ -20,7 +21,10 @@ with (args.run / 'observations.pickle').open('rb') as stream:
 histories = data['histories']
 out = args.run / 'plots'
 out.mkdir(exist_ok=True)
-counts = data['rod_counts']
+counts = data.get('rod_counts')
+if counts is None:
+    if args.rod_counts is None:parser.error('Provide --rod-counts for legacy diagnostic observations')
+    counts=dict(zip(['straight','ring','helical'],args.rod_counts))
 objects = histories[sum(counts.values()):]
 summary = {'objects': []}
 if objects:

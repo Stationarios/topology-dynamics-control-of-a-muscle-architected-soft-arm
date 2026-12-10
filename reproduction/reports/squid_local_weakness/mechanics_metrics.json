@@ -1,0 +1,136 @@
+{
+  "length_time_s": 0.05992718636223007,
+  "velocity_time_s": 0.04194940545946016,
+  "cases": [
+    {
+      "run": "baseline-01",
+      "extension_loss_by_zone_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "total_extension_loss_mm": 0.0,
+      "tip_extension_loss_mm": 0.0,
+      "velocity_loss_by_zone_m_s": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "traction_at_velocity_peak_by_zone_source_units": [
+        562510.6166602595,
+        473459.42851803836,
+        377524.94922462205
+      ],
+      "pressure_at_velocity_peak_by_zone_Pa": [
+        90940.09423069056,
+        71472.71617456064,
+        52110.085739337555
+      ],
+      "ring_circumference_ratio_at_length_peak_by_zone": [
+        0.8431277703318906,
+        0.866083784573947,
+        0.8975292074717769
+      ],
+      "pressure_work_by_zone_to_velocity_peak_mJ": [
+        3.5420801348773225,
+        7.669317525243766,
+        1.288156240793767
+      ],
+      "pressure_work_to_velocity_peak_mJ": 12.499553900914854,
+      "max_arc_vs_axial_length_mm": 0.029022752928838713
+    },
+    {
+      "run": "weak-proximal-01",
+      "extension_loss_by_zone_mm": [
+        1.1811548066705875,
+        2.0831296855454617,
+        1.3128148580597667
+      ],
+      "total_extension_loss_mm": 4.577099350275816,
+      "tip_extension_loss_mm": 4.577099350275816,
+      "velocity_loss_by_zone_m_s": [
+        0.13168011299047663,
+        0.03381937045356767,
+        0.1552043131499331
+      ],
+      "traction_at_velocity_peak_by_zone_source_units": [
+        416140.00567400124,
+        449581.26218636014,
+        371524.5465693938
+      ],
+      "pressure_at_velocity_peak_by_zone_Pa": [
+        56263.13578492095,
+        68293.2714830466,
+        51411.15928457373
+      ],
+      "ring_circumference_ratio_at_length_peak_by_zone": [
+        0.8997048622577115,
+        0.8679661226647809,
+        0.8988790420885737
+      ],
+      "pressure_work_by_zone_to_velocity_peak_mJ": [
+        1.4322053421569212,
+        6.697586564687873,
+        1.152549087006781
+      ],
+      "pressure_work_to_velocity_peak_mJ": 9.282340993851575,
+      "max_arc_vs_axial_length_mm": 0.0207609250938674
+    },
+    {
+      "run": "weak-distal-01",
+      "extension_loss_by_zone_mm": [
+        0.5683481728211355,
+        1.1912120953509309,
+        -0.10615638029906904
+      ],
+      "total_extension_loss_mm": 1.6534038878729973,
+      "tip_extension_loss_mm": 1.6534038878729973,
+      "velocity_loss_by_zone_m_s": [
+        -0.0012591067639324365,
+        0.15629273320835513,
+        -0.02412836765233169
+      ],
+      "traction_at_velocity_peak_by_zone_source_units": [
+        550591.2559293,
+        444943.4173459583,
+        314828.45655646524
+      ],
+      "pressure_at_velocity_peak_by_zone_Pa": [
+        89237.65443429511,
+        67730.73052576189,
+        38178.739292586455
+      ],
+      "ring_circumference_ratio_at_length_peak_by_zone": [
+        0.845892561086663,
+        0.8674957452133389,
+        0.9418720765447275
+      ],
+      "pressure_work_by_zone_to_velocity_peak_mJ": [
+        3.385081222359754,
+        7.346404589864393,
+        0.4948343835821793
+      ],
+      "pressure_work_to_velocity_peak_mJ": 11.226320195806327,
+      "max_arc_vs_axial_length_mm": 0.03534805860917345
+    }
+  ],
+  "derived_summary": [
+    {
+      "run": "weak-proximal-01",
+      "affected_zone_extension_loss_mm": 1.1811548066705875,
+      "outside_zone_extension_loss_mm": 3.3959445436052285,
+      "pressure_work_loss_mJ": 3.2172129070632796,
+      "pressure_work_loss_pct": 25.73862181455778,
+      "affected_zone_pressure_work_loss_mJ": 2.1098747927204013
+    },
+    {
+      "run": "weak-distal-01",
+      "affected_zone_extension_loss_mm": -0.10615638029906904,
+      "outside_zone_extension_loss_mm": 1.7595602681720663,
+      "pressure_work_loss_mJ": 1.2732337051085274,
+      "pressure_work_loss_pct": 10.18623316641195,
+      "affected_zone_pressure_work_loss_mJ": 0.7933218572115877
+    }
+  ],
+  "baseline_proximal_to_distal_equal_zone_work_ratio": 2.749728660783166
+}

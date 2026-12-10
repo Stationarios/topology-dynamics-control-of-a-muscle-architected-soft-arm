@@ -50,3 +50,7 @@ Topology comparisons require consistent centerline, material normal, and open-cu
 - SI p. 23 onward: Fig. S10 and grasping controls S11/S12.
 
 The table identifies comparison targets before computation. Each case report records the measured result and the parameters used in its run.
+
+## Observed comparison outcomes
+
+See [illustrated report](reports/comparison/comparison_report.pdf) and [HTML version](reports/comparison/comparison_report.html) for all 15 runnable branches. Fourteen branches complete numerically; this count does not imply fourteen successful task reproductions. Figure4i's completed trajectory does not retrieve the target. Figure4e rotated remains numerically incomplete. Topology curves, signed curvature profiles, speed validation, and full parameter sweeps remain separate quantitative comparisons.

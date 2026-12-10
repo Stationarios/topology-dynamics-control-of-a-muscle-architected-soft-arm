@@ -1,0 +1,45 @@
+{
+  "step": 29655,
+  "time": 3.796559999940855,
+  "stage": "after_kinematic_and_value_constraints",
+  "scope": "suspect systems",
+  "fields": [
+    {
+      "system": 98,
+      "field": "director_collection",
+      "count": 216,
+      "indices": [
+        [
+          0,
+          0,
+          6
+        ],
+        [
+          0,
+          0,
+          7
+        ],
+        [
+          0,
+          0,
+          8
+        ],
+        [
+          0,
+          0,
+          9
+        ],
+        [
+          0,
+          0,
+          10
+        ],
+        [
+          0,
+          0,
+          11
+        ]
+      ]
+    }
+  ]
+}

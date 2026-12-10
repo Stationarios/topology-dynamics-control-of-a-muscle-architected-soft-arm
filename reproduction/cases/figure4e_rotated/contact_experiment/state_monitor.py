@@ -7,6 +7,8 @@ class FirstNonfinite(RuntimeError):
     pass
 
 class StateMonitor:
+    full_scan_start = 2.5
+    detailed_scan_start = 4.1
     suspects=[178,179,195,196,197,198,199]
     metric_fields={'velocity_collection','omega_collection','internal_forces','internal_torques','external_forces','external_torques','kappa','dilatation','internal_stress'}
     def __init__(self,env,output,smoke=False):
@@ -19,10 +21,10 @@ class StateMonitor:
         temp=path.with_suffix(path.suffix+'.tmp')
         with temp.open('wb') as f:pickle.dump(value,f,protocol=pickle.HIGHEST_PROTOCOL)
         temp.replace(path)
-    def scan(self,stage,time):
-        if not self.smoke and time<2.5:return
-        full=self.smoke or self.step%100==0
-        if not full and time<4.1:return
+    def scan(self,stage,time,force=False):
+        if not force and not self.smoke and time<self.full_scan_start:return
+        full=force or self.smoke or self.step%100==0
+        if not full and time<self.detailed_scan_start:return
         indices=range(len(self.systems)) if full else self.suspects
         bad=[];metrics={}
         for i in indices:

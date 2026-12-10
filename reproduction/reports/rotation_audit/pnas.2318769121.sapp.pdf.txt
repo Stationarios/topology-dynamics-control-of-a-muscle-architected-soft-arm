@@ -1,0 +1,1192 @@
+
+PAGE 1
+Supplementary Information for1
+Topology, dynamics, and control of a muscle-architected soft arm2
+Arman Tekinalp1, Noel Naughton2, Seung-Hyun Kim1, Udit Halder3
+Rhanor Gillette4, Prashant Mehta1,3, William Kier5, Mattia Gazzola1∗
+1Mechanical Science and Engineering, University of Illinois at Urbana-Champaign,
+2Beckman Institute for Advanced Science and Technology, University of Illinois at Urbana-Champaign,
+3Coordinated Science Laboratory, University of Illinois at Urbana-Champaign,
+4Department of Molecular and Integrative Physiology, University of Illinois at Urbana-Champaign
+5Department of Biology, University of North Carolina, Chapel Hill, North Carolina,
+∗To whom correspondence should be addressed; E-mail: mgazzola@illinois.edu.
+3
+Contents4
+Supplementary Method 1: Octopus behavioral experiments, protocols and analysis 35
+Supplementary Method 2: Cosserat rod-based modeling of muscular hydrostats 56
+2.1 Summary of computational methods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 57
+2.1.1 Modeling active and passive mechanics of octopus muscles. . . . . . . . . . . . . . . . . . 58
+2.1.2 Connecting rods via distributed boundary conditions. . . . . . . . . . . . . . . . . . . . . . 69
+2.1.3 Contact between rods. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 710
+2.1.4 Intramuscular pressure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 711
+2.1.5 Rigid body contact. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 712
+2.1.6 Fluid drag on the arm. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 813
+2.2 Modeling muscle groups as Cosserat rods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 814
+2.2.1 Experimentally-fit force-length relationships of octopus muscle . . . . . . . . . . . . . . . 815
+2.2.2 Muscle activation templates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 916
+2.2.3 Internal energy dissipation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 917
+2.2.4 Additional material properties . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1018
+2.3 Assembling Cosserat rods into a muscular hydrostat . . . . . . . . . . . . . . . . . . . . . . . . . . 1119
+2.3.1 Connecting Cosserat rods together . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1120
+2.3.2 Modeling contact between rods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1421
+2.3.3 Modeling intramuscular pressure forces . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1422
+2.3.4 Modeling contact between Cosserat rods and external rigid bodies . . . . . . . . . . . . . . 1623
+2.4 Activation sequences and parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1624
+2.5 Geometrical arrangement of octopus arm model . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1625
+2.6 Connection parameters testing and validation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1726
+Supplementary Method 3: Computing bend propagation speed 1827
+Supplementary Text 1: Experimental validation of squid tentacle strike dynamics 1928
+Supplementary Text 2: Analysis of oblique muscle winding angle 2029
+Supplementary Text 3: Helix formation with only longitudinal muscle activation 2230
+Supplementary Text 4: Grasping objects with a compliant muscular arm 2331
+Supplementary Text 5: Link, writhe, and twist of an open curve 2332
+1
+
+PAGE 2
+Supplementary Text 6: Functional equivalence of muscular hydrostat anatomies 2633
+Supplementary Text 7: Comparison of passive unfolding and active reaching 2634
+Supplementary movie captions 2735
+2
+
+PAGE 3
+Supplementary Method 1: Octopus behavioral experiments, protocols and analysis36
+This section provides additional details regarding the experimental protocol used to analyze the deformation modes of37
+an Octopus rubescens arm interacting with objects.38
+The octopus was placed in a clear acrylic box with a 9.5 mm (3/8 inch) diameter hole in the lower corner (sized39
+to allow only 1-2 arms to reach through). Two different objects were used to broaden the range of deformations40
+observed. The first object (Fig. S1b-d) was a short, 12.7 mm (0.5 inch) diameter and 25.4 mm (1.0 inch) tall cylinder41
+made of CPVC. The middle of the cylinder was cored out and packed with cheesecloth with small radial holes drilled42
+as well. A fishing line was tied to it and anchored to the top of the aquarium to allow more precise positioning of the43
+object in the test space, including the ability to have it rest suspended off the floor or to jiggle the object to attract44
+the octopus’ attention. Prior to use, the object would be soaked in clam juice procured from a local supermarket to45
+increase its appeal to the octopus. For several days before data were recorded, the object was regularly presented to46
+the octopus both within the box the octopus was placed in and near the hole in the box’s lower corner to allow the47
+octopus to become familiar with it. The second object (Fig. S1e,f) consisted of a 6.35 mm (0.25 inch) diameter, 65548
+mm long acrylic dowel with 130 mm of its length wrapped in cheesecloth (glued at endpoints) and similarly soaked in49
+clam juice. When presented to the octopus, the end of the second object rested on the bottom of the aquarium near the50
+hole and the distal end rested on the top of the clay pot. This angled the cylinder downward and allowed the octopus51
+to easily grasp the object from all sides.52
+The section of the aquarium used for the experiment was covered by an opaque plastic film to allow the operator53
+to be hidden from the octopus’ view, reducing distractions. The operator would first begin recording the video and54
+then place the object in the aquarium. Videos were recorded using a Sony Alpha a7III camera with an adjustable55
+18-135mm f/3.5-5.6 lens at 30 fps with either 1080p or 4k resolution. The octopus was left to investigate and interact56
+with the object. Its shadow and body were faintly visible through the plastic film, allowing approximate tracking of57
+its location and behavior. A recording would terminate when it was deemed the octopus was no longer willing to58
+Figure S1: Octopus arm behavior during object grasping and manipulation. a, Radar plot of the deformation modes employed by different
+sections of an octopus arm during grasping and manipulation behaviors. b-d, Example frames of an octopus arm interacting with the shorter
+object. e-f, Example frames of an octopus arm interacting with the long, slender object.
+3
+
+PAGE 4
+interact with the object, often withdrawing to an opposite corner of the box it was located in. Multiple trials were59
+performed within a single day, with time between trials to allow the octopus to recover its interest in the objects.60
+To analyze the recorded data, clips were trimmed to isolate independent interactions with the objects. An61
+independent interaction was defined as a distinct interaction with an object, generally consisting of the octopus62
+reaching through the hole, interacting with the object, and then retracting its arm. Multiple independent interactions63
+would sometimes occur in a single recording session with the octopus briefly withdrawing. If the arm stayed through64
+the hole for an extended period of time without interacting with the object before re-grasping the object, this would65
+also be counted as a distinct interaction. Twenty-three independent interactions were recorded for each object type.66
+Frames from these clips were extracted at 5-second intervals and any frame that did not have an arm in contact (or67
+almost contact) with an object was discarded, resulting in 691 frames for analysis.68
+Each frame was independently scored by three reviewers. To quantify the deformation modes that emerge from69
+the combination of muscular actuation, sucker adhesion, and environmental interactions, the shape of the arm was70
+characterized based on the static poses visible in these frames. Adopting a similar methodology to that of Kennedy et71
+al. [6], we considered the deformations over the proximal, medial, and distal sections of the arm. For each section,72
+the arm’s pose was categorized as one-dimensional (straight), two-dimensional (bending or coiling approximately73
+within a plane), or three-dimensional (helical or multi-plane bending). Reviewers met as a group beforehand to review74
+example frames together and agree on definitions. If a section of the arm was not visible in a frame (e.g. the proximal75
+section of the arm was not fully extended through the hole) or the reviewer felt they could not adequately identify its76
+pose, it was labeled as unclear. Any labels of unclear resulted in removal from the data set. Additionally, cases where77
+all reviewers disagreed (19 proximal, 34 medial, and 15 distal) were discarded. This resulted in labeled data for 33678
+proximal, 513 medial, and 445 distal arm deformations. The arm deformation mode agreed on by at least two of the79
+three reviewers was then used to classify the arm deformation mode. Results of the distribution of deformation modes80
+for each section of the arm are reported in Fig. 3a-4 of the main text.81
+To compare counts of deformation modes between arm sections, we used a Pearson Chi Square test with82
+Bonferroni Adjustment. Significant differences were found in the distribution of deformations employed by the83
+proximal and medial arm sections (χ2=452, p<0.0001), the medial and distal sections (χ2=359, p<0.0001), and the84
+proximal and distal sections (χ2=461, p<0.0001). The distribution of arm deformations by each of the three arm85
+sections is shown in Fig. S2 while a summary of observation counts is given in TableS1.86
+Inter-rater reliability was analyzed using a Fliess kappa metric, with a computed value of κ = 0.51, indicating87
+moderate inter-rater reliability. This is thought to reflect the often ambiguous nature of the arm’s deformation as it88
+Figure S2: Distribution of arm deformations types observed for each of proximal, medial, and distal arm sections. Stars ( ∗) denote statistically
+significant differences in the distribution of deformations employed by two arm sections (p<0.0001). Black lines denote the two sections for
+which the statistical analyses are performed. The distributions of each arm section were found to be statistically significantly different from
+each other.
+4
+
+PAGE 5
+Table S1: Arm behavior observation results
+1D Straight 2D Bending 3D Helix Total
+Proximal 280 16 40 336
+Medial 113 72 328 513
+Distal 113 235 97 445
+transitions between modes. Indeed, as Fig. 3 in the main text shows, these three deformation modes can be understood89
+as parts of a continuum of deformation. A straight arm can directly morph into a 3D helix through OM and LM90
+contraction or into a 2D coil through LM contraction. Similarly, a 3D helix can morph into a 2D coil by relaxing91
+its OM contractions while maintaining LM contractions. Thus the categories can be viewed as a discretization of92
+a continuum of deformation modes. To analyze how the arm transitions between these deformation modes, the93
+disagreement between scorers was incorporated into the analysis by expanding the deformation options to include94
+transition states (e.g. straight/bending) that account for the cases where reviewers were not unanimous. Fig. S1a95
+shows the distribution of the arm behaviors accounting for these transition states. The proximal section is primarily96
+in a straight configuration while the medial and distal sections of the arm appear to more regularly employ these97
+transition states. Each section still has a dominant deformation mode that agrees with the initial classification.98
+The kinematic behaviors of octopus arms have been extensively characterized by Kennedy et al. [6], including99
+the role of suckers in facilitating different behaviors. While that work considered bending and twisting primitives,100
+it had limited analysis of the types of deformations employed by an octopus arm specifically when manipulating101
+an object, and how primitives may be combined to enable deformations in three-dimensional space. However, our102
+results are consistent with a number of their findings, in particular the dominant role of bending motions in the arm’s103
+distal section, the increased prevalence of shortening and elongation (resulting in a deforming straight arm) in the104
+proximal section of the arm, and the high rate of torsion, which is a key attribute of forming a 3D helix, in the medial105
+section. The use of the medial section for grasping is also consistent with the observations of Grasso [46] for when an106
+octopus is restricted to using a single arm. We note that here the behavior of the proximal section of the arm is likely107
+influenced by the constraint of having to reach through a hole, which is known to impact the kinematics of the arm108
+[7]. Additionally, the arm’s compliant conformation and sucker adhesion to environmental features complicate the109
+ability to determine the muscle contractions that yield the observed deformations, thus motivating the focus of this110
+behavioral study on static deformation modes, as well as the general use of an arm dynamic model to infer underlying111
+actuation strategies.112
+Supplementary Method 2: Cosserat rod-based modeling of muscular hydrostats113
+Here we provide additional implementation details for our modeling of muscular hydrostats beyond those described in114
+the main text. For a general description of the methods, please refer to the Methods section of the main text. Here, we115
+begin with an overview of the modeling approach, followed by implementation details in the subsequent subsections.116
+2.1 Summary of computational methods117
+2.1.1 Modeling active and passive mechanics of octopus muscles.118
+Biological muscles actively generate internal forces that cause them to axially contract while exhibiting hyperelastic119
+passive behavior when stretched. Both effects render a linear treatment of the Cosserat rod’s axial stretch inaccurate in120
+the context of the octopus. Instead, we model the axial component (n3) of the internal force vector n by considering121
+the active σa(s, t) ∈ R and passive σp(s, t) ∈ R axial stresses developed along each muscle122
+n3 = A(σa + σp) (1)
+5
+
+PAGE 6
+The active stresses developed by the muscle are modeled as [23]123
+σa = faσmaxflfv (2)
+where fa(s, t) ∈ [0, 1] is the muscle’s activation level,σmax is the maximum stress the muscle can develop, and fl124
+and fv capture, respectively, the force-length and force-velocity dependence at play during muscle contractions. Note125
+that fa(s, t) can spatially vary along the rod’s length s.126
+Zullo and coworkers [30] have previously experimentally characterized the active and passive mechanical127
+properties of O. vulgaris longitudinal and transverse muscles. Their reported experimental data were digitized (details128
+in section 2.2.1) and used to determine active and passive material properties of both the longitudinal and transverse129
+equivalent muscle groups. For each muscle group, an 8th-order polynomial was fit to the digitized data to determine130
+the active force-length relationships as a function of axial strain131
+fl =
+8X
+i=0
+ai (ϵ + 1)i (3)
+where ai are the polynomial coefficients and ϵ = ϵ · Q¯d3 is the axial strain. Numerical values of ai are reported in132
+Table S2. Additionally, based on the reported data, we set σmax = 130 kPa for all muscle groups. Experimental133
+data of the force-velocity relationship fv of octopus muscle has not yet been reported so we model this dependence134
+as a function of strain rate ˙ϵ = ∂tϵ using a relationship previously reported by Van Leeuwen and Kier [23] for the135
+transverse muscles of squid tentacle muscles136
+fv =
+(
+1.8 − 0.8 1+ ˙ϵ∗1−7.56 ˙ϵ∗/0.25 for ˙ϵ∗ < 0
+1− ˙ϵ∗
+1+ ˙ϵ∗/0.25 for ˙ϵ∗ ≥ 0 (4)
+where ˙ϵ∗ = ˙ϵ/ ˙ϵmin and ˙ϵmin = −1.8 is the minimum unloaded strain rate [23]. This relation was experimentally137
+validated against recordings of squid tentacle strikes [5] and we further characterized the accuracy of our overall138
+approach against the same experiments (see section 2.2.1).139
+Passive force-length behaviors are similarly determined by fitting an 8th-order polynomial to the digitized140
+experimental data of Zullo et al. [30] for the longitudinal and transverse equivalent muscle’s passive response under141
+axial stretch. We supplement this with a linear elastic model of muscle’s response under compression, resulting in the142
+overall passive response143
+σp =
+(
+σmax
+P8
+i=0 bi (ϵ + 1)i for ϵ >0
+Ecϵ for ϵ ≤ 0 (5)
+Numerical values of bi are reported in Table S3. The Young’s modulus under compression Ec is set consistent with144
+indentation stiffness measurements of O. vulgaris suckers [58] (25 kPa for LM and OM and 10 kPa for TM).145
+To control individual muscle groups, we utilize three activation templates: a ramp-up activation over either a146
+localized interval or the entire muscle group, an activation wave traveling along the arm, and a sigmoid wavefront147
+traveling out from the arm’s base. Additional template details are provided in the section 2.2.2.148
+2.1.2 Connecting rods via distributed boundary conditions.149
+To connect neighboring rods together, we implement distributed displacement-force boundary conditions to capture,150
+at first-order, the response of the collagen connective tissue that surrounds and binds together the octopus’ muscle151
+groups [34]. Details of how connections are geometrically defined are provided in the section 2.3.1, with the general152
+mechanical approach similar across muscles groups. Given two neighboring elements Ri for i ∈ {1, 2} belonging to153
+two rods that are to be connected, we define a force-displacement boundary condition proportional to the distance154
+between their corresponding locations on the surface of each rod ¯ xsi = ¯ xci + ri¯ si, where ¯ xci denotes the center position155
+6
+
+PAGE 7
+of elements Ri, and ri is the element’s radius. The unit vector ¯ si denotes the point on the surface of Ri where the156
+connection is located. It is defined in the rest configuration such that ¯ s1 points from ¯ xc1 to ¯ xc2 and ¯ s2 = −¯ s1. Then, at157
+each timestep, a restoring force and torque proportional to the distance between these two points ¯δsi = ¯ xsj − ¯ xsi for158
+i ∈ {1, 2} and j ∈ {2, 1} is applied as an external force and couple to each element159
+¯Fi = αsks ¯δsi
+¯Ci = ri¯ si × ¯Fi ∀i ∈ {1, 2} (6)
+where αs is a scaling parameter and ks is a spring constant that is a function of the material and geometric properties160
+of the rods. Dissipative effects related to the connective tissue’s viscoelastic material response are implicitly accounted161
+for at the level of our overall integration scheme through the use of Rayleigh potentials and Laplacian filters (described162
+in section 2.2.3).163
+2.1.3 Contact between rods.164
+In addition to connecting rods together, we consider the forces that arise from contact between two elements Ri for165
+i ∈ {1,2}. We consider contact to occur when ϵi ≥ 0 for ϵi = ri + rj − |δci | where δci = ¯xcj − ¯xci is the distance166
+vector between the center location of the elements for i ∈ {1, 2} and j ∈ {2, 1}. We model contact between elements167
+as a repulsive force ¯Fi on element Ri via the Hertzian contact model [59]168
+¯Fi = −H(ϵi)αckcϵ3/2i ˆδci ∀i ∈ {1, 2} (7)
+where H(·) is a Heaviside function that ensures a force is produced only in case of contact (ϵi ≥ 0), ˆδci = δci /|δci |, αc169
+is a scaling parameter, and kc is the contact stiffness coefficient which is a function of the material and geometric170
+properties of the rods and is defined in Table S4. This (soft) approach allows some amount of penetration to occur171
+during arm deformations, quantification of the degree of penetration (Fig.S4) shows it to be small (ϵi/(ri+rj) ≲ 0.15),172
+so that geometric architecture of the arm is never compromised, i.e. no rods slip past each other.173
+2.1.4 Intramuscular pressure.174
+A key mode of deformation for muscular hydrostats is the exploitation of muscle’s near incompressibility to convert175
+radially compressive stresses into axial elongation. In the octopus, for example, this is achieved by contracting the176
+transverse muscles to squeeze the arm and thus extend it. While the effect of axial stress is accounted for by rescaling177
+a rod element’s cross-sectional area [31], the role of radial stress on the rod element must be similarly accounted for.178
+We incorporate this effect into our Cosserat rod formulation by computing a resultant radial stress on each discretized179
+rod element, defined in the section 2.3.3. We translate this radial compression stress into an axial elongation stress180
+by treating the element as linearly isotropic and incompressible so that σa = −σr. This axial extension stress is181
+scaled by the element’s cross-sectional area and applied as an external force along the elements axis ¯Fa = −Acσr¯d3.182
+Details of the procedure for computing the resultant radial stress are provided in the section 2.3.3.183
+2.1.5 Rigid body contact.184
+All external obstacles are modeled as fixed, rigid cylinders discretized into elements along the axial length. We185
+model their interaction with the arm through a combination of friction and contact boundary conditions applied to186
+the outermost muscle fibers (oblique muscles), following the approach of Haff and Werner [60]. Similar to contact187
+between neighboring rods, we define contact between a rod element Ri and a cylinder element Cj as occurring when188
+ϵi ≥ 0 for ϵi = ri + rj − |δci |, where ri and rj are the radii of the element and obstacle, respectively, andδci = xcj − xci189
+is the distance between the center-points of rod element Ri and the nearest element of the obstacle Cj. We model190
+both repulsive and energy-dissipative forces that arise during contact via a contact (normal) force term191
+¯Fri = H(ϵi) −krϵi − γr ¯vi · ˆδci  ˆδci (8)
+7
+
+PAGE 8
+where H(·) is the Heaviside function, ˆδci = δci /|δci |, and ¯vi = ¯vj − ¯vi is the relative velocity of the rod element and192
+the obstacle element. The penetration distance ϵi is scaled by the coefficient kr to compute the restoring force, which193
+is then modulated by an energy dissipation term proportional to the coefficient γr and the normal component of the194
+relative velocity ¯vi · ˆδci . We model friction (shear) effects at contacting locations according to195
+¯Ffi = − min(γf |¯vsi |, µf | ¯Fri |) ¯vsi|¯vsi | (9)
+where ¯vsi = ¯vi − ¯vi · ˆδci  ˆδci is the surface slip velocity between the rod and cylinder, µf is the Coulomb friction196
+coefficient, and γf is a friction damping coefficient. Values of kr, γr, µf and γf are given in Table S5.197
+2.1.6 Fluid drag on the arm.198
+Drag forces depend on the geometrical and surface properties of the arm as well as fluid properties and flow conditions.199
+While the full resolution of hydrodynamic effects is beyond the scope of this work, we do implement a simplified200
+drag model based on the assumption that, within the octopus’ operational regime, relevant time and length scales201
+allow us to consider the flow environment as inertia-dominated. Under this assumption, drag may be modeled as202
+proportional to the density of water ρw, the square of the arm’s velocity v, and the surface area perpendicular to the203
+flow. Specifically, we model drag forces in the perpendicular ¯FDp and tangential ¯FDt direction of the arm via the204
+approach of Yekutieli et al. [26]205
+¯FDt = −0.5ρwAtCt|¯vt|2ηt
+¯FDp = −0.5ρwApCp|¯vp|2ηp (10)
+where At = 2πrl is the arm’s surface area, Ap = 2rl is the arm’s projected area in the perpendicular direction, ¯vt =206
+(¯v · ¯xs) ¯xs and ¯vp = (¯v − ¯vt) are the arm’s velocities in the tangential and perpendicular directions, respectively,207
+and ηt = ¯vt/|¯vt| and ηp = ¯vp/|¯vp| are the normalized velocity directions. Ct = 0.0256 and Cp = 1.01 are208
+experimentally measured tangential and perpendicular drag coefficients of an O. vulgaris arm [26].209
+2.2 Modeling muscle groups as Cosserat rods210
+2.2.1 Experimentally-fit force-length relationships of octopus muscle211
+The experimental data of Zullo et al. [30] was digitized and an 8th-order polynomial was fit to the data to determine212
+both active and passive force-length properties for the longitudinal and transverse muscles of anOctopus vulgaris213
+(shown in Fig. 2e of main text). Data for the axial nerve cord and oblique muscle groups do not yet exist and so we214
+model these tissues as having the same properties of the longitudinal muscles. The data of Zullo et al. [30] reports the215
+force-length relationship with the reference muscle length normalized to the maximum isometric force, however, in216
+our Cosserat rod implementation, the reference muscle length corresponds to zero passive stress in the rod. Therefore,217
+we shifted the digitized experimental data to align its reference length to the point where the passive force-length218
+response is zero. For the longitudinal muscle this required shifting the data rightward 10.1% and for the transverse219
+muscle the data was shifted rightward 22.5%. The polynomial coefficients fitted to the active force-length relationship220
+data are reported in Table S2 and the polynomial coefficients fitted to the passive force-length relationship data are221
+reported in Table S3.222
+Table S2: Polynomial coefficients for active force-length relationship
+Muscle group a0 a1 a2 a3 a4 a5 a6 a7 a8
+LM, OM -16.28 138.46 -501.57 971.36 -1086.62 725.56 -285.8 61.33 -5.33
+TM -14.99 99.90 -284.40 441.54 -400.97 218.87 -70.80 12.52 -0.93
+8
+
+PAGE 9
+Table S3: Polynomial coefficients for passive force-length relationship
+Muscle group b0 b1 b2 b3 b4 b5 b6 b7 b8
+LM, ANC, OM -560.2 3089.4 -7227.7 9375.8 -7388.9 3631.2 -1089.1 182.6 -13.1
+TM 47.6 -355.2 1088.8 -1786.1 1712.7 -986.2 335.6 -62.2 4.8
+2.2.2 Muscle activation templates223
+Here we provide additional details for the activation templates used for muscle groups actuations. The templates are224
+the ramp-up template and the activation wave (or pulse) template. From the latter a third template, a sigmoid template,225
+can be derived as a special case.226
+The ramp-up template smoothly increases the (local or global) muscle activations to the desired level, and then227
+holds the activation constant. Its functional form is228
+a(t, i) =
+
+
+
+0, if t − ts < 0 af (i)
+2
+
+1 + sin
+
+π t−tstramp − π2
+q
+if
+ 
+t − ts > 0 & t − ts < tramp
+
+af (i), otherwise
+(11)
+where a is the activation function, af (i) is the final activation value of the ith element index, q is an activation229
+exponent (q = 1 for all simulations except the squid tentacle strike simulations in Supplementary Text 3), t is the230
+current simulation time, ts is the ramp start time, and tramp is the ramp duration. An example of this template is231
+plotted in Fig. S3a.232
+The pulse wave template consists of a square wave activation that travels along the arm, beginning at the base233
+and traveling to the tip. Its functional form is234
+a(t, i) = amax
+2
+
+1 + tanh
+ t − ts
+τ − i
+
+− amax − af
+2
+
+1 + tanh
+ t − tf
+τ − i
+
+(12)
+where a is the activation function, t is the current simulation time, i is the element index, amax is the maximum235
+activation, af is the final activation value of the element after the pulse wave passes, and τ is the speed of the wave in236
+terms of elements per second. An example of this template is plotted in Fig. S3b.237
+We note that a similar approach to propagating an activation signal was proposed in Yekutieli et. al. [26] to model238
+bend propagation in an octopus arm using an inverted sigmoid function. The square wave used here can replicate this239
+sigmoid wave by increasing the timing parameter tf in SI Eq. 12 to some arbitrarily large value. We use this special240
+case of a wavefront of activation to replicate the bend propagation behavior in Fig. 4a of the main text as well as in241
+Fig. 5 to grasp objects. We term this special case the sigmoid template.242
+2.2.3 Internal energy dissipation243
+Muscles are subjected to internal friction and viscoelastic energy losses. To account for these effects we model244
+dissipating energy losses using Rayleigh potentials [31], including viscous forces and torques as linear functions of245
+translational and rotational velocities246
+¯fv(s, t) = −γρπr 2l¯v
+cv(s, t) = −γρπr 2lω (13)
+where γ is a dissipation constant, ρ is the element density, l is the element length, and r is the element radius.247
+This approach captures, at first order, energy losses due to internal friction within tissues. In the absence of direct248
+experimental guidance, we empirically set γ = 21 s-1 for the transverse equivalent and oblique muscles and γ = 0249
+s-1 for the longitudinal muscle and the axial nerve cord. These values allow robust numerical stability while being250
+9
+
+PAGE 10
+Figure S3: Activation types. a, Sinusoidal ramp up activation. Parameters used for ramp up activation function are: af = 1, q = 1, ts = 2 s,
+tramp = 1 s. b, Pulse activation snapshots in time. Parameters used for pulse activation are: amax = 1, af = 0, ts = 1.0 s, tf = 1.4 s, and
+τ = 0.01.
+consistent with quantitative validations against bend propagation (main text) and squid tentacle strike (Supplementary251
+Text 3) measurements.252
+In addition to Rayleigh damping, we apply a high-order Laplacian filter to the translational and rotational253
+velocities, where high-frequency modes (numerical noise that may arise in case of extreme actuation) are filtered254
+out, while having a negligible effect on low-frequency modes (i.e. actual deformation). The employed technique is255
+standard in fluid and mechanics numerical literature [62, 63]. An nth-order Laplacian filter is defined as [63]256
+qfiltered = q − Ln(q) (14)
+where q is the rod’s translational or rotational velocity and Ln(q) denotes n iterative applications of the filter (with n257
+referred to as the filter order)258
+Ln(q) = L (L (L (... L (q)))) (15)
+and L (q) is defined as259
+L (q) = 14 (qi−1 − 2qi + qi+1) (16)
+where qi is the ith node’s translational velocity or the ith element’s angular velocity. The filter order n refers to the260
+number of times the filter is applied. A small filter order (n = 1–2) results in aggressively filtering velocities, which261
+strongly dampens the rod’s dynamics. In contrast, a high filter order ( n = 8–10) results in minimal filtering and a262
+negligible effect on velocities. Empirically, we found that an intermediate filter order (n = 3–7) successfully removes263
+high-frequency velocity modes with negligible impact on rod dynamics. For all rods, we used a 5th-order filter.264
+2.2.4 Additional material properties265
+While the axial strain behavior of the rod is determined by the model of muscle mechanics described in the Methods,266
+the bending stiffness and shear stiffness of the rod also need to be defined. For the bending stiffness, we model rods267
+as having a linearly elastic response with a bending stiffness matrix defined as B = diag (EbI1, EbI2, GI3) where268
+Ii is the second moment of area around the i-director. We set a reference bending Young’s modulusEb for all rods of269
+10 kPa in keeping with experiments of octopus sucker tissue [58]. We set the shear modulus G to be 6.67 kPa for all270
+rods, which is the corresponding shear modulus for an incompressible and isotropic linearly elastic material and is in271
+a range similar to experimental measurements of muscle tissue [64]. We model the stiffness matrix using a linear272
+elastic model of the shear response S = diag (αcGA, αcGA, s3) where αc is the Timoshenko shear correction factor273
+10
+
+PAGE 11
+[31]. Note that the third entry is arbitrary as it is replaced here in favor of the model of muscle’s passive and active274
+response described in the Materials and Methods.275
+2.3 Assembling Cosserat rods into a muscular hydrostat276
+Figure S4: Schematics of modeling approach for connections, contact, and intramuscular pressure. a, Schematic of how elements of
+two straight rods located side-by-side are connected. b, Schematic of how elements of a straight rod and a ring rod are connected together. c,
+Schematic of how elements of two ring rods located side-by-side are connected. d, Schematic of how elements of a helical rod and a ring rod
+are connected together. e, Schematic of how contact between two rods is modeled. f, Schematic of how intramuscular pressure effects are
+modeled to extend a rod due to radial compression.
+2.3.1 Connecting Cosserat rods together277
+To connect neighboring rods together, we implement distributed, displacement-force boundary conditions to capture278
+the role of the collagen connective tissues that bind the different muscle groups of the octopus together [34]. To279
+aid in enforcing the geometrical relationships between different muscle groups, we define four types of boundary280
+conditions. These are (1) connections between longitudinal muscles and neighboring longitudinal muscle or the axial281
+nerve cord (two straight rods), (2) connections between longitudinal muscles and transverse equivalent muscles (a282
+straight rod and a ring rod). (3) connections between neighboring transverse equivalent muscles (two ring rods), and283
+(4) connections between transverse equivalent muscles and oblique muscles (a ring rod and a helically wound rod).284
+Diagrams depicting the major components of each connection type are provided in Fig. S4a–d. The procedure to285
+define boundary conditions to connect Cosserat rods together was first described in Zhang et al. [33].286
+In our numerical methods, we discretize the rod into a series of nodes connected by elements. To connect rods287
+together, we apply the boundary condition between two elements, whose position is defined as being the center of the288
+element’s axial centerline. Additionally, the Young’s modulus used to scale the connection forces throughout is the289
+reference bending Young’s modulus described in Supplementary Method2.2.1, which is the same for all rods.290
+11
+
+PAGE 12
+Connecting two straight rods. To connect straight rods laying parallel and adjacent to each other, neighboring291
+elements are connected together. Given two neighboring elements that are to be connected, Ri for i ∈ {1,2}, we292
+define a force-displacement boundary condition proportional to the distance between two points on the discretized293
+surface of each rod ¯ xsi = ¯ xci + ri¯ si, where ¯ xci denotes the position of element Ri and ri is the element’s radius294
+(Fig. S4a). The unit vector ¯ si denotes the point on the surface of Ri where the connection is located. It is defined in295
+the rest configuration such that¯ s1 points from ¯ xc1 to ¯ xc2 and ¯ s2 = −¯ s1. At each timestep, a restoring force proportional296
+to the distance between these two points ¯δsi = ¯ xsj − ¯ xsi for i ∈ {1, 2} and j ∈ {2, 1} is applied297
+¯Fi = αsskss ¯δsi ∀i ∈ {1, 2} (17)
+where αss = 0.17 is an empirically determined scaling parameter (see Supplementary Method 2.6) and kss is a spring298
+constant. To account for the tapering of the rod and the rod’s material properties we model the spring constant kss as299
+kss = r1r2
+(r1 + r2)2 dlE (18)
+where dl is the element length of R1 and R2 (which in our case are always the same), and E is the Young’s modulus300
+of the rods (which is the same for all rods). The restoring torques applied to each element are then determined based301
+on the restoring force according to302
+¯Ci = ri¯ si × ¯Fi ∀i ∈ {1, 2} (19)
+As a practical matter, rods will bend, twist, and rotate during the simulation, requiring reestablishing the connection303
+vector ¯ si in the global frame at every time step. To facilitate this we store the connection vector in the local frame si304
+while the arm is in its rest configuration. When needed, this local frame vector can be converted to the global frame305
+according to ¯ si = QTi si.306
+Connecting straight rods and ring rods. Connecting longitudinal and transverse equivalent muscles entails connecting307
+a straight rod and a ring rod together. Each longitudinal muscle and transverse equivalent muscle pair is only connected308
+at one location. For the element R1 of a straight rod and the element R2 of a ring rod that are being connected, the309
+locations on the surface of each rod that are connected together are determined according to ¯ xsi = ¯ xci + ri¯ si, where310
+ri is the element’s radius and ¯ si is the connection unit vector (n.b. ¯ s2 = −¯ s1). The connection unit vector ¯ s1 is311
+determined in the rod’s rest configuration based on the ring rod element’s position ¯ xc2 and ¯ xc2,0.5 which is the position312
+of the element located one half of the rod’s total length along the rod (Fig. S6b)313
+¯ s1 = ¯ xc2 − ¯ xc2,0.5|¯ xc2 − ¯ xc2,0.5| (20)
+Practically, ¯ xc2,0.5 is located on the opposite side of the ring rod, so ¯ s1 is a unit vector pointing from ¯ xc2 towards the314
+center of the ring rod. At each time step, a restoring force proportional to the distance between these two points315
+¯δsi = ¯ xsj − ¯ xsi for i ∈ {1, 2} and j ∈ {2, 1} is applied316
+¯Fi = αsrksr ¯δsi ∀i ∈ {1, 2} (21)
+where αsr = 1.0 is an empirically determined scaling parameter (see Supplementary Method 2.6) and ksr is a spring317
+constant. To account for the tapering of the rod and the rod’s material properties we model the spring constant ksr as318
+ksr = 2r2L2ncon Er1 + r2 (22)
+where L2 is the total length of the ring rod, E is the Young’s modulus, andncon is the total number of connections a319
+ring rod has to straight rods. Here, ncon = 8 for each ring rod because each transverse muscle equivalent (ring rod)320
+makes one connection with each of the eight longitudinal muscles (straight rods, see Fig. S6 for muscle arrangement).321
+In the context of the octopus’ muscular hydrostat geometry, connections between a ring rod and a straight rod322
+are organized with the straight rod running through the middle of the ring rod. When undergoing deformation, this323
+12
+
+PAGE 13
+alignment can become skewed, even when ¯δsi ≈ 0, as the straight rod can rotate in its alignment (Fig. S4b). To324
+re-align the orientations of the ring rod and the straight rod, we modify the applied restoring torque so that instead of325
+being based on the distance between the surface connection points, it realigns the straight rod’s orientation to the326
+ring rod. We track this deviation in orientation between rods by measuring the difference between a target-aligned327
+position (ˆ xa1) and the actual position (¯ xa1) of the adjacent node along the straight rod as ¯δa1 = ˆ xa1 - ¯ xa1. We define the328
+aligned target node position to be ˆ xa1 = 0.5 dl1 ¯ st + ¯ xc2 − (r1 + r2)¯ s1, where dl1 is the element length of R1 and ¯ st is329
+a vector that represents the target orientation of the straight rod’s tangent vector relative to the plane the ring rod lies330
+in. We define the ring rod plane as that spanned by the surface connection vector ¯ s1 and a hinge vector ¯ sh defined as331
+¯ sh = ¯ xc2,0.25 − ¯ xc2,−0.25|¯ xc2,0.25 − ¯ xc2,−0.25| (23)
+where ¯ xc2,0.25 and ¯ xc2,−0.25 are the locations of elements located one-quarter the rod’s length in front of and behind332
+the ring rod element R2. Practically, these positions correspond to arc angles of 90◦ and −90◦ along the ring. We333
+then compute the perpendicular (normal) vector to this plane of the ring rod via ¯ sp = ¯ sh × ¯ s1. Finally, to account for334
+the fact that the straight rod and ring rod are not orthogonal due to the tapering of the straight rod, giving it a slight335
+off-axis orientation, we compute an offset of the target tangent vector as st = R(θ, sh)sp where R(θ, u) is a rotation336
+matrix that rotates a vector around the unit vector u by an angle θ. The angle θ is defined based on the arm’s rest337
+configuration, θ = arccos (sp · st,0) where st,0 is the tangent vector of the straight rod when the arm is initialized at338
+rest. The restoring torque applied on the rods is then339
+¯Ci = αtsrktsr   ¯ m× ¯δai  ∀i ∈ {1, 2} (24)
+where ¯ m= ¯ xa1 − ¯ xc1 is the moment arm, ¯δa2 = −¯δa1, ktsr = (L2E) /ncon is the torque constant, and αtsr = 5.0 is the340
+empirically determined torque scaling parameter (see Supplementary Method 2.6).341
+Connecting two ring rods. To connect transverse equivalent muscles together, two ring rods are joined together342
+pairwise at every element. To avoid misalignment of the ring rods, we adopt an approach similar to the restoring343
+torques applied between a ring rod element and a straight rod element above, where we compute a target-aligned344
+position and then apply a restoring force proportional to the deviation between this target-aligned position and345
+the actual position (Fig. S4c). For two elements of adjacent ring rods being connected ( Ri for i ∈ {1,2} where346
+R1 is the ring nearer the base of the arm) located at ¯ xci, the restoring force ¯Fi is proportional to the deviation347
+¯δc2 = ˆ x2 − ¯ xc2 between the current element position ¯ xc2 and an aligned target position ˆ x2. The target position is348
+defined as ˆ xc2 = ¯ xc1 + dp¯ sp + dr¯ sr, where the unit vector ¯ sp is defined as ¯ sp = ¯ sr × ¯ sh. Here, ¯ sh is the hinge vector349
+computed using SI Eq. 23 and ¯ sr is the unit vector pointing in the radial direction toward the center of ring rod R1350
+computed using SI Eq. 20. Additionally, dp is the perpendicular distance between R1 and R2, and dr is the radial351
+distance between R1 and R2. To determine these measures, the neighboring (longitudinal muscle) straight rod is used352
+as a reference, and distances are computed based on the straight rod element R3,1, which neighbors R1, and R3,2,353
+which neighbors R2 (where ¯ xc3,1 and ¯ xc3,2 are the element locations). With these reference locations, the perpendicular354
+distance is defined as dp =
+ 
+¯ xc3,2 − ¯ xc3,1 · ¯ sp while the radial distance is dr = |r1 − r2| + |r3,2 − r3,1| where r1, r2,355
+r3,1, and r3,2 are the radii of the respective elements. The restoring force between the two elements is then determined356
+via357
+¯Fi = αrrkrr ¯δci ∀i ∈ {1, 2} (25)
+where ¯δc1 = −¯δc2, αrr = 0.24 is an empirically determined scaling parameter (see Supplementary Method 2.6), and358
+krr is the spring constant. To account for the tapering of the rod and the rod’s material properties we model the spring359
+constant krr as360
+krr = 2r2L2ncon Edl3,2 (26)
+where L2 is the total length of R2, ncon is the number of connections that the ring rod of element R2 makes with the361
+ring rod of element R1, dl3,2 is the element length of R3,2, and E is the Young’s modulus. Because the restoring362
+13
+
+PAGE 14
+forces for this connection are defined in reference to the location of the elements’ center and not at the surface points363
+of the elements, no restoring torques are generated for this type of connection.364
+Connecting helical rods and ring rods. The final type of connection joins transverse equivalent muscles with the365
+oblique muscles that helically wind around them, connecting the neighboring helical rod elements R1 with ring rod366
+elements R2 (Fig. S4d). We again adopt the strategy of determining a target location for one of the elements. Here367
+we define a target location of the helical rod element ˆ xc1 which we define as ˆ xc1 = ¯ xc2 + (r2 + r1)¯ s2 where ¯ xc2 is the368
+position of the ring rod element, r1 and r2 are the element radii and ¯ s2 is the connection vector that defines the desired369
+spatial relationship between the two elements. The connection vector ¯ s2 is defined as the negative of the vector that370
+points between the ring rod element R2 and the ring rod element on the opposite side of the ring (i.e. the inverse371
+of SI Eq. 20). The distance between the current element location and the target location of the helical element is372
+¯δc1 = ˆ x1 − ¯ xc1, A restoring force proportional to this distance is applied to both elements as373
+¯Fi = αhrkhr ¯δci ∀i ∈ {1, 2} (27)
+where ¯δc2 = −¯δc1, αhr = 1.0 is an empirically determined scaling parameter (see Supplementary Method 2.6), and374
+ksr is a spring constant. To account for the tapering of the rod and the rod’s material properties we model the spring375
+constant khr as376
+khr = 2r2dl2Er1 + r2 (28)
+where dl2 is the element length of R2, and E is the Young’s modulus. Because the restoring forces for this connection377
+are defined in reference to the location of the elements’ center and not at the surface points of the elements, no378
+restoring torques are generated for this type of connection.379
+2.3.2 Modeling contact between rods380
+The above boundary conditions model the binding effect of the octopus arm’s connective tissue and are designed381
+to “glue” the rods together. Here we complement these with a second set of contact conditions to prevent rods382
+from interpenetrating and passing through each other, compromising the arm architecture. Contact between rods383
+is modeled as a restoring force (Fig. S4e) proportional to a defined contact stiffness kc and a scaling parameter αc.384
+We use the same definition for this contact stiffness term as for connections between rods in the section above (e.g.385
+kcss = kss for two straight rods). Contact between elements is tested for any elements that are connected together as386
+well as four adjacent elements along each rod to ensure contact is not occurring with neighboring elements. Here, the387
+scaling parameters αc are larger than the scaling parameters used to model connections between rods to reflect the388
+non-penetration constraint on the rods (Table S4).389
+To verify that contact forces adequately prevent rods from passing through each other, in Fig.S5 we quantify390
+the degree of penetration between rods during the simulations shown in the main text. We compute a penetration391
+strain metric ϵp = −ϵi,j/(ri + rj) (for i ∈ {1, 2} and j ∈ {2, 1}) between all elements R1 and R2 that are connected.392
+With this metric, ϵp = −1.0 corresponds to a degree of penetration for which the considered elements completely393
+pass through each other, while ϵp ≈ 0 means the rods are perfectly adjacent, and ϵp > 0 means the rods are pulling394
+apart and thus the connection boundary conditions are in effect. Penetration is tracked at all time steps throughout395
+the simulations, revealing average penetration strains to be low, withϵp rarely larger than |0.15|. Additionally, the396
+penetration strain for all simulations are distributed around zero, implying the connection and contact boundary397
+conditions are well-calibrated with no systemic bias in their implementation. Thus we conclude that our boundary398
+conditions adequately preserve the arm muscular arrangement at all times and in all tested conditions.399
+2.3.3 Modeling intramuscular pressure forces400
+A key mode of deformation for muscular hydrostats is the exploitation of muscle’s near incompressibility to convert401
+radially compressive stresses into axial elongation. We incorporate this intramuscular pressure effect into our Cosserat402
+14
+
+PAGE 15
+Figure S5: Penetration histograms. The amount of penetration between different pairs of muscle groups for the simulations shown in Fig. 3c,
+Fig. 4c, and Fig. 6a are given in a, b, and c respectively. Penetration strains are separated into 30 bins and the probability density is plotted for
+different muscle group pairings: axial nerve cord–longitudinal muscles ϵp,AL, longitudinal–longitudinal muscles ϵp,LL, longitudinal–transverse
+muscle ϵp,LT , and transverse–helical muscles ϵp,T H. The black dotted line corresponds to the average penetration throughout the simulation.
+The red solid line corresponds to ϵp ≤ −1. As can be noted, under no circumstances are rods observed to slip through each other. Therefore
+the arm’s architectural arrangement is preserved at all times.
+Table S4: Contact coefficients between different rod groups
+Connection type Symbol Value
+straight-straight αcss 2
+straight-ring αcsr 10
+helical-ring αchr 96
+ring-ring αcrr 0
+rod formulation by computing a resultant radial stress, which we define as the magnitude of the external contact force403
+vectors that cancel out with the components of contact force vectors in opposite directions (Fig. S4f). To compute the404
+resultant radial compression stress, we first compute a resultant radial force magnitude as the difference between the405
+sum of the magnitude of all external forces individually and the magnitude of the net external force their combination406
+15
+
+PAGE 16
+yields407
+F r =
+nX
+j=0
+ ¯Fj
+| {z }
+Overall
+magnitude
+−
+ nXj=0 ¯Fj| {z }
+Net
+magnitude
+(29)
+where ¯Fj are the external forces applied to the element and n is the total number of external forces acting on the408
+element (Fig. S4f). We assume this resultant force magnitude to be equally distributed around the element’s radius,409
+leading to a radial compression stress on the element σr = −Fr/As where As = 2πrdl is the surface area of the410
+element (r is the element’s radius and dl is the element length). Treating the element as an isotropic, incompressible,411
+and linearly elastic cylinder, uniform radial compression stress σr results in an axial elongation stress σa = −σr.412
+Finally, we convert this axial elongation stress to a force (Fa = Acσa, where Ac = πr2 is the element’s cross-section413
+area) and apply it as an external force in the element’s axial direction. We validate this intramuscular pressure414
+modeling approach against experimental measurements of squid tentacle strikes in Supplementary Text 3.415
+2.3.4 Modeling contact between Cosserat rods and external rigid bodies416
+Table S5 provides the values used to model contact and friction forces between the oblique muscle groups and external417
+objects as described in the Methods section. A kinetic friction coefficient µf for octopus arms has not yet been418
+experimentally reported and so was set to µ = 0.1 in our simulations to match typical values found in studies of worms419
+[65].420
+Table S5: Rigid body contact and friction model parameters
+Parameter Value Units
+kr 500 kg/s2
+γr 1.0 kg/s
+µf 0.1 –
+γf 105 kg/s
+2.4 Activation sequences and parameters421
+Table S6 provides details regarding the active muscle group, activation type, and the activation function parameters422
+used for all cases presented in the main text.423
+2.5 Geometrical arrangement of octopus arm model424
+In this section, we present the geometric parameters used to instantiate the octopus arm model depicted in Fig. S6.425
+The number of rods used to represent each muscle group and the number of elements each type of rod is discretized426
+into are given in Table S7. Representative geometric properties of the arm were taken from measurements of an427
+Octopus rubescens arm with a radius at the base of the arm of rbase = 12 mm and an overall length of L = 200 mm.428
+The relative cross-sectional area and mass of each muscle group were organized to match reported literature values of429
+O. bimaculoides with the longitudinal muscles and axial nerve cord occupying 62%, transverse muscles occupying430
+17%, and helical muscles occupying 21% of the arm’s cross-sectional area [34]. The taper ratio ( rbase/rtip) of the431
+arm was set to 12 based on [34], requiring individual rods to also be modeled as tapered rods. The radius of the base432
+and the tip of each rod muscle group is given in Table S7. The density of all rods is 1.05 kg/m3 [23, 26] and the433
+winding angle of the helical rods that represent the oblique muscles is 74◦ (at the base) based on dMRI experiments434
+and reported literature values in [34]. To aid in connecting the oblique muscle rods with the transverse equivalent435
+muscle rods along the length of the rod, the pitch of the oblique muscle rods helix was set to be constant. This causes436
+16
+
+PAGE 17
+Table S6: Parameters of activation sequences in the main text. Muscle IDs correspond to the diagram in Fig. S10. All simulations in Fig. 4
+undergo preprocessing and curvature injection to run until tf = 3.0 sec, followed by a restart at t = 3.0 sec to finalize the Fig. 4 simulations.
+Figure
+Primitive Muscle ID Template ts tf τ t ramp amax af s/L
+Fig.
+3
+Twist L-OM all Ramp 0.0 3.0 – 0.2 – 0.3 0.0–1.0
+Bending LM 1, 2, 8 Ramp 1.5 ∞ – 4.0 – 0.3 0.0–1.0
+Twist R-OM all Ramp 4.1 ∞ – 1.0 – 0.3 0.0–1.0
+Pre-process
+Fig. 4a Bending LM 1, 2, 8 Ramp 0.0 3.1 – 1.0 0.8 0.0 0.0–0.5
+Fig.
+4a Stiffening LM 1, 2, 8TM all Sigmoid 3.1 ∞ 0.0055 0.1 – 0.1 0.0–1.0
+Pre-process
+Fig. 4b Bending LM 1, 2, 8 Ramp 0.0 3.0 – 1.0 0.8 0.0 0.0–0.44
+Fig.
+4b Bending LM 1, 2, 8 Pulse 2.2 3.0 0.01 – 0.5 0.0 0.0–1.0
+Pre-process
+Fig. 4c Bending LM 1, 2, 8 Ramp 0.0 3.0 – 1.0 0.8 0.0 0.0–0.44
+Twist R-OM all Ramp 0.0 3.0 – 1.0 0.3 0.0 0.0–0.5
+Fig.
+4c Bending LM 1, 2, 8 Pulse 2.2 3.0 0.01 – 0.8 0.0 0.0–1.0Twist R-OM all Pulse 2.2 3.0 0.005 – 0.3 0.0 0.0–1.0
+Fig.
+5a,c,e Bending LM 1, 2, 8 Sigmoid 1.0 ∞ 0.02 – 0.3 0.3 0.0–1.00Twist R-OM all Ramp 0.0 ∞ – 0.5 – 0.2 0.0–0.41
+Fig.
+5f
+Bending LM 1, 2, 8 Sigmoid 1.0 0.8 0.02 – 0.3 0.3 0.0–1.00
+Twist R-OM all Ramp 0.0 4.5 – 0.5 – 0.2 0.0–0.41
+Twist L-OM all Ramp 6.1 14 – 0.5 – 0.2 0.0–0.41
+Fig.
+5g Bending LM 1, 2, 8 Sigmoid 1.0 6.5 0.02 – 0.3 0.3 0.0–1.00Twist R-OM all Ramp 0.0 4.5 – 0.5 – 0.2 0.0–0.41
+Fig.
+6a
+Bending LM 1, 2, 8 Pulse 0.0 4.9 0.03 – 0.2 0.2 0.05–0.27
+Bending LM 1, 2, 8 Pulse 0.0 0.42 0.006 – 1.0 0.0 0.00–1.00
+Twist R-OM all Ramp 0.5 4.5 – 1.0 0.2 0.0 0.28–1.00
+Bending LM 1, 2, 8 Sigmoid 2.6 ∞ 0.02 – 0.3 0.3 0.63–1.00
+Shortening LM all Pulse 4.9 ∞ 0.01 – 0.25 0.0 0.00–0.55
+Table S7: Geometric and numerical parameters for rod groups of octopus arm model
+Muscle
+group Rod type # of rods Elements per rod rbase [mm] rtip [mm]
+Axial
+nerve cord (ANC) straight rod 1 180 4.68 0.39
+Longitudinal muscles (LM) straight rod 8 180 2.88 0.26
+Transverse equivalent muscles (TMe) ring rod 180 40 0.55 0.55
+Right oblique muscles (R-OM) helical rod 4 359 1.13 0.09
+Left oblique muscles (L-OM) helical rod 4 359 1.13 0.09
+the winding angle of the helix to decrease as the arm tapers, however, empirical testing revealed a limited difference437
+in twisting performance with a constant winding angle. For all simulations, we use a time-step of dt = 10−5 seconds.438
+2.6 Connection parameters testing and validation439
+The connection parameters k and α used to define the stiffness of the connection between neighboring rods in440
+Supplementary Method 2.3.1 must be appropriately determined to ensure both numerical stability and that the441
+17
+
+PAGE 18
+Figure S6: Octopus arm model. The computational model of an octopus arm used in the main text as informed by histology and dMRI data.
+Longitudinal muscles (LM), oblique muscles (OM), transverse equivalent muscles (TMe) and axial nerve cord (ANC) are modeled as Cosserat
+rods.
+mechanics of the arm are not misrepresented. If the constants are too high, the rods will be tightly bound together,442
+artificially stiffening the arm. If the constants are too low, the rods will easily pull apart from each other and will443
+not transmit locally developed forces throughout the arm. In the absence of experimental guidelines, our strategy444
+here is to set these connection parameters to replicate the passive elastic material response of the arm (i.e. no muscle445
+activations) as if it was made of a single soft rod, to limit distortions from the connections (Fig.S5). To determine446
+these constants, we scale the spring constants k by the arm’s material parameters and geometry to reflect the arm’s447
+elastic behavior as described in Supplementary Method 2.3.1. This reduces the problem to determining a scaling448
+parameter α for each type of connection.449
+To determine connection parameters, we considered the steady-state analytical solution for large deflections in a450
+tapered beam under different loads. The equation describing the deflection of a tapered beam is [66]451
+d2θ
+dξ2 = 4(1 − γ)1 − ξ(1 − γ) dθdξ − F L2EI cos θ(1 − ξ (1 − γ))4 (30)
+where θ is the slope at any point (x, y) and defined as θ = arctan (dy/dx), ξ is the non-dimensional length, γ452
+is the taper ratio, F is the tip load, E is the Young’s modulus, and I is the second moment of inertia. We then453
+empirically determined the scaling parameters α to match the deflection of a tapered beam characterized by material454
+and geometrical properties typical of the octopus arm (e.g. E = 10 kPa). Comparison between the octopus arm455
+deflection with the selected parameters and the analytical solution for the soft tapered beam under different loading456
+conditions are given in Fig. S7. As can be noticed, our arm maintains its cohesiveness while behaving similarly to the457
+soft tapered beam across a range of applied loads. After fixing these connection parameters, in the next section, we458
+proceed to validate our model against experiments of squid tentacle strike behavior.459
+Supplementary Method 3: Computing bend propagation speed460
+The octopus arm bend propagation shown in Fig. 4a in the main text is initialized by contracting longitudinal muscles461
+at the base of the arm to form an initial bend. We define the location of the bend as the point (xb) along the arm462
+that is the furthest from the arm’s base in the projected axial direction of the arm at rest. We track the bend point463
+location throughout the simulation and fit a sigmoid function to the position data as a function of time t. We then464
+compute the bend speed according to V (t) = |dxb/dt|. To compare this result with previous experiments [7, 26, 47],465
+we normalized bend speed Vn = V (t)/Vmax and time Tn = Vmax × (t − tVmax)/D following the procedure described466
+by [47] where D is the distance traveled between the beginning of the motion and the time tVmax the bend reaches467
+its maximum speed Vmax. The peak bend speed of the simulation was Vmax = 30 cm/s, which is consistent with468
+experimentally reported measurements [13, 47].469
+18
+
+PAGE 19
+Figure S7: Bending validation. Deformation of the octopus arm model under different tip loads (simulation) and the comparison of the arm’s
+tip deformation with the analytical solution of an equivalent tapered beam.
+Supplementary Text 1: Experimental validation of squid tentacle strike dynamics470
+In this section, we validate our Cosserat rod assembly approach to modeling muscular hydrostats against experimental471
+data recordings of squid tentacle strikes previously reported by Kier and Van Leeuwen [5]. Squid tentacles consist472
+of two parts: a long, slender stalk and a club. The stalk is a muscular hydrostat whose muscle contractions actively473
+generate the tentacle strike motion by axially elongating the tentacle, allowing the club to hit and grasp prey with its474
+suckers. During the strike motion, the stalk’s transverse muscles are activated to create the extension force while the475
+remaining muscle groups (longitudinal & oblique muscles) generate passive, elastic resistance forces.476
+We create a Cosserat rod assembly of a squid tentacle to validate our methodology by attempting to replicate477
+these strike dynamics. We replicate the muscular architecture of a squid’s tentacle stalk, which, similar to an octopus478
+arm, consists of longitudinal, transverse, and oblique muscles as well as an axial nerve cord, however, in a non-tapered479
+configuration and with different relative proportions and material properties. We model this muscular architecture480
+using the same approach as the octopus arm, treating individual muscle groups as separate Cosserat rods (straight481
+rods for longitudinal muscles and axial nerve cord, ring rods for transverse equivalent muscles, and helical rods for482
+oblique muscles) and connecting them using distributed boundary conditions to create the model assembly depicted483
+in Fig. S8a. In keeping with previous analyses [67, 68] of the transverse muscles being the dominant muscle group in484
+the stalk, we model the stalk’s transverse equivalent muscles as occupying 70% of the cross-sectional area. We treat485
+the remaining muscle groups as well as the axial nerve cord as passive rods with the same material properties. We486
+model the longitudinal muscle and the axial nerve cord as combined occupying 20% of the stalk’s cross-sectional area487
+while the oblique muscles occupy the remaining 10%.488
+Previously, Van Leeuwen and Kier [23] modeled squid tentacle strike dynamics to explore how ultrastructural489
+adaptions, in particular variations in myosin filament lengths, enable the observed fast strike dynamics of the squid.490
+To model the active and elastic forces of different muscle groups in the stalk, we adopted their constitutive model and491
+directly implement it using the parameters listed in Table 1 of [23]. They assumed the passive cross-sectional area492
+occupying only 15% of the stalk in [23]. This implies that the passive force-length response is to be scaled by a factor493
+of 0.5 to reconcile with our model’s assumption of the passive cross-sectional area occupying 30% of the stalk. Here,494
+we do not explicitly model the tentacle club but rather account for its mass by adding point masses to the tip of the495
+tentacle stalk, similar to the approach taken by Van Leeuwen and Kier [23].496
+19
+
+PAGE 20
+Figure S8: Squid tentacle model and strike experiment. a, The squid tentacle model consists of transverse muscle equivalent, longitudinal,
+and oblique muscles and an axial nerve cord. The squid tentacle’s length (b) and velocity (c) time history are plotted for the present Cosserat
+rod assembly method, a previous modelling approach (van Leeuwen and Kier, 1997 [23]) and experimental recordings (Kier and van Leeuwen,
+1997 [5]), showing good agreement among all three. d, Snapshots of the tentacle at different time-steps during the strike motion.
+We model a tentacle strike using a ramp-up activation template (SI Eq. 11 with af = 1.0, q = 15, ts = 0 s,497
+tramp = 38 ms) that contracts the transverse equivalent muscles, applying radial stresses along the stalk that extends498
+the stalk while simultaneously generating passive elastic forces that resist this extension in the longitudinal and499
+oblique muscles (and axial nerve cord). Snapshots of the strike behavior, showing the extension and partial retraction500
+of the stalk due to passive elasticity are provided in Fig. S8d. Comparison of the squid tentacle length and extension501
+velocity between our model and previous experimental recording [5] and simulations [23] are provided in Fig.S8b and502
+S8c, respectively. Our model accurately replicates the fast dynamic motion of a squid tentacle strike, agreeing with503
+both experimental data and previous simulations, thus validating our proposed methodology for modeling muscular504
+hydrostat mechanics and dynamics.505
+Supplementary Text 2: Analysis of oblique muscle winding angle506
+In Figure 2h of the main text, the winding angle of the oblique muscle fibers that maximizes twist performance is507
+found to be ∼70◦, which closely matches the angle of 74◦ measured from dMRI tractography of an O. rubescens508
+arm. In this section, we derive an analytical result for the oblique muscle winding angle that results in an equilibrium509
+force balance (i.e. no strain) within the arm. We find our model replicates the winding angle where no strain should510
+occur, further validating our model and providing confidence in the results of both Fig. 2h and subsequent twisting511
+simulations throughout the main text. We also consider how the derived winding angle compares to the winding angle512
+where no fiber shortening can occur while maintaining a constant volume (54.73◦) [1], showing how the constraint of513
+incompressible elasticity within the arm explains the observed difference in winding angles.514
+We consider a simplified model of a muscular hydrostat as an incompressible, linear elastic cylinder (core) of515
+constant radius that is surrounded by two sheaths of helically wound fibers (oblique muscles) in opposite directions516
+as illustrated in Fig. S9a. The simultaneous contraction of these helical fibers will generate surface tractions on the517
+20
+
+PAGE 21
+Axial strain
+Winding angle (deg)
+Predicted angle for no axial strain
+Simulation results
+α
+σrr
+σz
+dℓ
+rdθ
+σh
+σv
+σ
+α
+r
+2
+π p
+α
+2π r
+ba
+Figure S9: Analysis of oblique muscle winding angle. a, Schematic of simplified problem setup of a sheath of helically wound fibers
+surrounding a linear elastic and incompressible inner core. b, Axial strain results of a Cosserat rod assembly muscular hydrostat model with a
+constant radius for different oblique muscle winding angles.
+linear elastic core. These tractions will result in both contraction and compression stresses distributed along the core518
+while canceling out the shear stress (or twisting torque) that would occur if helical fibers wound in a single direction519
+were contracted. The resulting stresses on the cylindrical core can then be modeled as a radial (squeezing) stress σrr520
+and an axial (compression) stress σz. For an incompressible, linear elastic cylinder at static equilibrium, σrr = σz.521
+Thus, the winding angle that results in equal radial and compressive stresses on the inner core will be at equilibrium,522
+resulting in no radial or axial strain of the inner core.523
+To determine how the forces generated by the contracting helical fibers result in stresses on the inner core, we524
+consider an element of the helical sheath with height dℓ and width rdθ, where r is the radius of the core and dθ is525
+some radial angle. The helical fiber’s combined contraction stress σ can be decomposed into two parts: a vertical526
+contraction stress (σv) and a horizontal compression stress (σh). From these a total vertical contraction force Fv and527
+total horizontal contraction force Fh can be computed. The total vertical compression force generated by the sheath is528
+Fv =
+Z 2π
+0
+σvrdθ = 2πrσv (31)
+while the total horizontal (compression) stress is529
+Fh =
+Z L
+0
+σhdℓ = σhL (32)
+where L is the height of the core.530
+The vertical compression force generated by the helically contracting fibers results in an axial (compression)531
+stress on the inner elastic core of532
+σz = FvAcs = 2πrσvπr2 = 2σvr (33)
+where Acs is the cross-sectional area of the core. To determine the radial (squeezing) stress generated on the core533
+by the horizontal force, it is first necessary to determine how the horizontal stress, which is oriented in a loop, is534
+translated into a radial force oriented inwards on the core. An evenly distributed, circular contraction force acting on535
+a solid inner core will generate a radial squeezing force that can be computed by integrating along the circumference536
+of the sheath537
+Fr =
+Z 2πr
+0
+κFhds = 2πFh (34)
+21
+
+PAGE 22
+where r is the radius of the core and κ = 1/r is the curvature. This radial force then results in radial stress on the538
+inner core of539
+σrr = FrAsurf = 2πσhL2πrL = σhr (35)
+where Asurf is the surface area of the inner core. Setting the radial and axial stresses equal then identifies540
+σh = 2σv (36)
+as the condition when the inner elastic core should undergo no strain.541
+Finally, we determine the winding angle α that provides σh = 2σv. If a helically wrapped fiber is unrolled one542
+turn, it results in a triangle with height 2πp where p is the helix pitch and width 2πr where r is the radius of the543
+helix (Fig. S9a). The pitch and radius of this helix are related to the fibers winding angle via tan α = r/p. We can544
+decompose the contraction stress σ generated by the contraction of the helically wound fibers in both directions into545
+its vertical (pitch) σv and horizontal (radial) σh components546
+σv = σ ppr2 + p2 and σh = σ rpr2 + p2 (37)
+Combining SI Eq. 37 and SI Eq. 36 and rearranging results in r/p = 2, which is a winding angle α = 63.43◦. We547
+compare this result with our arm model (modified to have a constant cross-section along its length) and consider how548
+changes in the oblique muscle winding angle influence the axial strain in Fig. S9b. We find our model predicts zero549
+axial strain for a winding angle of 60◦, in good agreement with the predicted winding angle.550
+We note that this predicted angle is higher than the winding angle 54.73◦ previously derived [1]. The previous551
+winding angle of 54.73◦ is for a fiber wound around a cylinder with constant volume that can no longer shorten552
+without changing the volume of the inner cylinder. While the previous analysis of fiber shortening considers a constant553
+volume of the arm, it does not account for the linear elastic internal forces that are generated by the contraction of the554
+helical muscles. Such an assumption is appropriate when modeling hydrostatic structures where the internal volume555
+is a fluid such as water or air and can not develop internal stresses. Indeed, a winding angle of 54.73◦ has been556
+identified to be important to the design of pneumatic muscles with fiber sheaths such as McKibben artificial muscles557
+[69]. However, when the internal volume is an elastic solid, as with muscular hydrostats, deformation of the internal558
+volume is also constrained by the generation of internal elastic forces that develop when the core is strained. A559
+winding angle of 63.43◦ then defines the point where the applied helical contraction forces balance without additional560
+elastic strain forces necessary.561
+Supplementary Text 3: Helix formation with only longitudinal muscle activation562
+The helical structure formed by the arm in Figure 3 of the main text was achieved by the simultaneous contraction of563
+longitudinal muscles (LM) and oblique muscles (OM). While this activation pattern provides appealing simplicity564
+and the ability to automatically align the arm’s suckers, it is not the only possible activation pattern that can form a565
+helical structure. Indeed, if the orientation of the suckers is not considered, the broad connection between longitudinal566
+muscles and the injection of writhe suggests that only longitudinal muscle activation should be sufficient to form567
+a helical structure. As Fig. S10 shows, a staggered activation of the longitudinal muscles is, in fact, capable of568
+producing a helical structure. However, due to the longitudinal muscle’s general inability to inject twist into the arm,569
+this helical structure does not have its suckers oriented in a single direction, as naturally occurs when LM and OM570
+contractions are combined. This intuition is confirmed by the writhe and twist of the final configurations, where the571
+writhe and twist are Wr = 1.25 and T w = 0.678 for the helix with both LM and OM activation and Wr = 1.136572
+and T w = 0.188 for the helix with only LM activation.573
+22
+
+PAGE 23
+Figure S10: Helix formation by longitudinal muscle activation. a, The final helical arm configuration using a staggered activation of
+longitudinal muscles. b, The activation patterns of the longitudinal muscles and a diagram showing the longitudinal muscle numbers.
+Supplementary Text 4: Grasping objects with a compliant muscular arm574
+In this section we consider two aspects of the object grasping behavior explored in Figure 5 of the main text: the role575
+of the activation template used in grasping and the role of interfacial friction effects in grasping.576
+Effect of activation template type on grasping577
+In Figure 5a of the main text, an object is successfully grasped by using a wave of bending activation that travels from578
+the base of the arm to its tip, allowing it to dynamically wrap around the object. In Fig. S11a, we demonstrate how579
+this wave of activation is key to successful grasping behavior. Indeed, as shown in Fig.S11b, a ramp template globally580
+increases the bending activation along the arm, causing the tip of the arm to coil too quickly and thus becoming581
+unable to wrap around the object. In contrast, an activation wave avoids the distal portion of the arm coiling too582
+quickly. While the speed of the activation wave is here chosen empirically, the incorporation of sensory feedback to583
+modulate the speed of the activation wave may further increase the robustness of grasping behaviors.584
+Effect of friction on grasping performance585
+In Figures 5c and 5d in the main text, we find that our model octopus arm is able to successfully grasp a cylinder586
+in cases where the length of the arm is longer than the circumference of the object as it can tightly coil around the587
+object. However, as the arm’s length approaches the circumference of the obstacle, interfacial friction effects become588
+important to ensure the arm is able to grip the surface of the object instead of slipping off. Figure S12 demonstrates589
+how for the same object geometry and arm grasping behavior, the arm will slip off a smooth, friction-less cylinder590
+while successfully grasping a cylinder with a rougher surface ( µ = 0.1) as the arm is able to adequately grip the591
+surface of the object.592
+Supplementary Text 5: Link, writhe, and twist of an open curve593
+In this section, we describe the connection between the link, writhe, and twist of a closed curve and an open curve.594
+The Calugareanu-Fuller-White (CFW) theorem Lk = Wr + T w is traditionally defined over a closed curve, with595
+link constant under continuous deformations [40, 44]. However, under certain conditions, the link of a closed curve596
+can be described by the writhe and twist of an open curve [45, 70, 71]. Using the strategy given in Section 2 of van597
+der Heijden et al. [45], here we describe such conditions and describe their relevance to analyzing the deformations of598
+an octopus arm. In particular, we consider the open curve described in Fig. 3b of the main text and describe why the599
+summation of its twist and writhe is constant and equal to the link of an equivalent closed curve.600
+23
+
+PAGE 24
+Figure S11: Grasping with different activation functions. Initially, a local twist primitive is injected on the interval s ∈ [0, 0.3L] by
+contracting right-handed oblique muscles and then either a wave/pulse activation function (a) or a global ramp-up activation function (b)
+contract longitudinal muscles. a, The arm successfully grasps the cylinder by injecting a global bend wave activation. Parameters for applied
+wave activation are ts = 1 s, tf = ∞, τ = 0.02, amax = 0.3, and af = 0.3. b, The arm fails to grasp the cylinder and becomes stuck behind
+it when using a global simultaneous (ramp-up) bend activation. Parameters for global ramp-up activation are ts = 1 s, tramp = 2.0 s, and
+af = 0.3.
+Figure S12: Effect of friction on grasping performance. The same activation sequence in Fig. 5a is used to attempt to grasp a (a) smooth
+cylinder without friction and a (b) rough cylinder with friction.
+Consider the open curve with position ¯xa(s) parameterized by its arc-length s ∈ [0, L] and with an associated601
+reference frame Qa(s) as depicted in Fig. S13a (here termed a ‘rod’, which is similar to the common terminology602
+of ‘ribbon’ [40]). Similar to Fig. 3b in the main text, the end directors of the open curve are fixed and equal to each603
+other (Qa(0) = Qa(L)). Given such an open curve, we can define a non-self-intersecting, planar closure ¯xb with604
+24
+
+PAGE 25
+Figure S13: Illustration of CFW for open rods: a, A 3D open rod with T wa = 2 is described by the center-line ¯xa(s) and local frame
+Qa(s) which both are the functions of the arc-length s. Local frames at the rod’s ends are equal to each other Qa(0) = Qa(L). b, A
+non-self-intersecting, twistless, planar closure (orange) is defined to close the open rod. c, Smoothly deforming the closed rod such that the
+open rod section follows the deformations presented in Figure 3b, while the closure has Wrb = 0 and T wb = 0.
+no axial rotation that results in the closed curve ¯xc on which the CFW theorem can be applied (Fig. S13b). The605
+requirement for such a closure to exist is that the end tangents of the open rod (∂s¯xa(0) and ∂s¯xa(L)) and the line606
+segment connecting the two ends (¯xa(L) − ¯xa(0)) must all lie in the same plane. The link, writhe, and twist for this607
+closed rod can then be computed as Lkc, Wrc, and T wc, respectively, and related to the writhe and twist of the open608
+rod, which we now do term by term.609
+Twist is a local, additive quantity. Therefore, the twist of the open rod is simply the difference between the twist610
+of the total, closed rod and its closure: T wa = T wc − Twb. In this case, T wb = 0 by construction since the end611
+directors of the open rod are the same ( Qa(0) = Qa(L)), resulting in T wa = T wc. For a non-self-intersecting,612
+planar closure like that defined here, Van der Heijden et al. [45] have shown that Wra is independent of the closure,613
+allowing us to similarly write Wra = Wrc (theorem 2.5). Thus the writhe and twist of the open rod are sufficient614
+to describe the link of the system, allowing us to write an analogue of the CFW theorem Lkc = Wra + T wa for615
+analysis of the open rod. Notably, this implies that the sum of the writhe and twist of the open rod will be constant616
+under continuous deformations of the open rod that satisfy the conditions for a planar closure to exist (Fig. S13c), like617
+those shown in Fig. 3b in the main text. Given this result, it is natural to consider if, under the prescribed conditions,618
+the link of the open curve (here defined according to the definition of Charles et al. [61]) is similarly equal to the link619
+of the closed curve (Lka = Lkc). While van der Heijden et al. do not consider the link of the open curve segment, we620
+numerically validate this relationship in the bottom row of Fig. 3b of the main text, where we compute the link of the621
+open rod according to the procedure of Charles et al. [61] to be constant ( Lk = 2) while the twist of the rod converts622
+into writhe as the rod continuously deforms.623
+Extending this analysis to the octopus arm, the criteria for defining a non-self-intersecting, planar closure is not,624
+in general, satisfied. As a result, the link of the arm is not necessarily constant under continuous deformations and we625
+can no longer relate the link, writhe, and twist of the arm to that of a closed curve. We can not then exactly apply the626
+CFW theorem to this arm. However, using the methodology described in the Methods (Knot Theory Calculations) to627
+compute the Lka, Wra, and T wa of the arm independently, we empirically verify that the CFW theorem continues to628
+(approximately) hold for the octopus arm (Fig. 3d). This means that the combination of writhe and twist — which629
+are manipulated by longitudinal and oblique muscle activations, respectively — in turn indirectly controls the link630
+of the arm. As discussed in the main text, this view is showed to be practically useful in a number of contexts (arm631
+morphological reconfigurations, suckers’ alignment, complex maneuvers).632
+25
+
+PAGE 26
+Figure S14: Functionally equivalent muscular hydrostats a, Micrograph of a monitor lizard tongue labeled with circular and longitudinal
+muscles [1]. b, Micrograph of a python tongue cross-section with labels of hyoglossal bundle and circular muscles [37]. The functional role of
+the hyoglossal muscles bundle is to retract the tongue, similar to longitudinal muscles in octopus arms and monitor lizard tongue.
+Supplementary Text 6: Functional equivalence of muscular hydrostat anatomies633
+Here we illustrate muscular hydrostat architectural arrangements found in nature that are functionally equivalent to634
+the transverse muscles of an octopus arm, in that their activation causes axial extension of the organ through radial635
+compression. Figure S14, shows histological cross-sections of a monitor lizard tongue (adapted from Kier et. al.636
+[1]) and a python tongue (adapted from Smith et. al. [37]) visualizing the highly developed circular muscles that637
+envelope the longitudinal muscles (or the hyoglossal bundle). Activation of these circular muscles generates radial638
+compression over the organ cross-section, causing the increase of internal pressure and thus tongue extension, the639
+signature mechanism of muscular hydrostats. These tongue structures are therefore mechanically equivalent to the640
+transverse muscles encountered in octopuses. Indeed, in the case of the octopus, the fan of trabeculae discussed in641
+the main text serves the purpose of transmitting transverse muscle contractions (located between the nerve cord and642
+the longitudical muscles) to the arm’s outer layer which then cause radial compressions over the cross-section. The643
+observation of the structures of Fig. S14 then further justifies our transverse-equivalent modeling approach, both from644
+a mechanical and biological standpoint.645
+Supplementary Text 7: Comparison of passive unfolding and active reaching646
+The geometric transport of bend curvature shown in Fig. 4a in the main text is an example of active transport. The647
+curvature is pushed by a traveling wavefront of isometric longitudinal and transverse muscle co-contractions, until it648
+reaches the tip, returning the arm to its straight, rest configuration. Initially, this bend curvature is injected into the649
+arm through the contraction of longitudinal muscles. A seemingly similar unrolling of the arm can be also achieved650
+by simply removing all muscle activations, causing the arm’s passive elasticity to relax and straighten the arm. In this651
+section, we compare the dynamics of this passive unfolding with the active stiffening wave presented in Fig. 4a.652
+To passively unfold the arm, the longitudinal muscle activations used to initially bend the arm are released, and653
+the arm naturally relaxes to its straight rest configuration (Fig. S15a). Similar to the active stiffening wave of Fig. 4a654
+in the main text, the relaxation can be characterized by a bend point that travels from the base of the arm to its tip. As655
+can be noticed in Fig. S15b, passive unfolding is substantially slower than the arm’s response to the active stiffening656
+wave (which in turn matches experimental data, see Fig 4a in the main text). Indeed, the bend propagation speed for657
+the passive case is found to be over twice as slow as the active one. Further, the curvature evolution of the arm during658
+passive unfolding is notably different relative to the case where muscles are engaged. During passive unfolding, the659
+curvature of the arm from the base to the bend point rises uniformly (Fig. S15c), leading to global response of the660
+26
+
+PAGE 27
+Figure S15: Comparison of passive unfolding and stiffening wave simulations. a, Snapshots illustrating passive unfolding of the arm from
+the same initial configuration as Fig. 4a in the main text. b, Bend speed profiles for passive unfolding and stiffening wave simulations showing
+the approximately 2 times higher bend speed of the active stiffening wave. Normalized time is defined as Tn = Vmax × t/D, where Vmax
+is the peak bend speed and D is the distance traveled by the bend point at the time the bend reaches Vmax. Inset displays dimensional time,
+illustrating passive relaxation’s slower dynamics (1.5 seconds to unfold vs. the active stiffening wave’s 0.73 seconds). c, Evolution of bending
+curvature (κ1) in the arm for both passive unfolding and a stiffening wave of muscle activation (same as Fig. 4a in main text).
+arm as its overall strain energy is minimized. In contrast, the use of a stiffening wave localizes the curvature to a661
+narrow packet that then travels down the arm, pushed by the muscle stiffening that occurs behind it.662
+Supplementary movie captions663
+Movie S1: Selected clips of an octopus manipulating objects, demonstrating the consistent use of three-dimensional664
+helical structures to wrap around objects to grasp and manipulate them. Details of the experimental protocol and665
+statistical analysis are provided in Supplementary Method 1.666
+Movie S2: Dynamic formation of helical coils by the model octopus arm. The arm on the left contracts the longitudinal667
+muscles along its suckers to automatically orient and align the suckers inwards (Figure 3c top panel), while the arm668
+on the right contract the longitudinal muscles opposite to its suckers to orient them outwards (Figure 3c bottom panel).669
+This demonstration shows that 3D helical coils with suckers facing inwards or outwards can be generated using only670
+two degrees of freedom (uniform contraction of LM and L/R-OM). Activation details for the simulations are provided671
+in Table S6.672
+Movie S3: Transport of activation kernels for the dynamic control of the arm. The arm first produces a planar reaching673
+motion by propagating a stiffening wave of longitudinal and transverse along the arm to push the bend (Figure 4a).674
+Second, the arm transports a planar bend along the arm by passing a local kernel (pulse) of longitudinal muscle675
+activations from the base to the tip of the arm (Figure 4b). Third, a 3D deformation is similarly transported along the676
+arm by a propagating kernel (pulse) of localized longitudinal and oblique muscle activation (Figure 4c). This strategy677
+enables the formation and transport of a tightening spiral which, as presented in Movie S5, can be used for object678
+displacement. Activation details for the simulations are provided in Table S6.679
+Movie S4: Grasping of objects. First, the octopus arm is able to successfully grasp cylinders of different sizes using680
+the same activation sequence up to some critical diameter (Figure 5c). Second, the same sequence is also able to681
+successfully grasp objects of different shapes and orientations (Figure 5e). Here the mechanical intelligence of the682
+arm simplifies and robustifies control, leading to successful grasping across scenarios. Activation details for the683
+simulations are provided in Table S6.684
+Movie S5: Manipulation of objects. Once grasped, the arm is able to manipulate objects by activating the oblique685
+muscles at the base to twist the arm and translate the object to the opposite plane (Figure 5f), or by relaxing muscles686
+27
+
+PAGE 28
+from the base to straighten the arm and so transport the object away from the arm’s base (Figure 5g). Activation687
+details for the simulations are provided in Table S6.688
+Movie S6: Demonstration of reaching, grasping, and retrieval of an object in the presence of obstacles (Figure 6a).689
+This entire motion sequence is accomplished by composing only three actuation primitives (bending wave, twisting,690
+and shortening). Activation details for the simulations are provided in Table S6.691
+Movie S7: Qualitative comparison of simulation motions (Figures 3, 4a, 5a, 5f, and 6a) with experimentally-observed692
+octopus arm behaviors. The kinematic similarity between the experimentally observed motions and the simulated693
+model demonstrates the model’s ability to generate testable muscle activation hypotheses for complex arm motions.694
+However, the muscle activation patterns underlying the experimentally observed arm motions remain unknown and695
+further investigations are needed to fully connect the two.696
+References697
+1. Kier, W. M. & Smith, K. K. Tongues, tentacles and trunks: the biomechanics of movement in muscular-hydrostats.698
+Zoological journal of the Linnean Society 83, 307–324 (1985).699
+2. Pretorius, Y .et al. Why elephant have trunks and giraffe long tongues: how plants shape large herbivore mouth700
+morphology. Acta Zoologica 97, 246–254 (2016).701
+3. Shoshani, J. Understanding proboscidean evolution: a formidable task. Trends in Ecology & Evolution 13,702
+480–487 (1998).703
+4. Pfeifer, R. & Bongard, J. How the body shapes the way we think: a new view of intelligence (MIT press, 2006).704
+5. Kier, W. & Leeuwen, J. A kinematic analysis of tentacle extension in the squid Loligo pealei.The Journal of705
+experimental biology 200, 41–53 (1997).706
+6. Kennedy, E., Buresch, K. C., Boinapally, P. & Hanlon, R. T. Octopus arms exhibit exceptional flexibility.707
+Scientific reports 10, 1–10 (2020).708
+7. Richter, J. N., Hochner, B. & Kuba, M. J. Octopus arm movements under constrained conditions: adaptation,709
+modification and plasticity of motor primitives. The Journal of Experimental Biology 218, 1069–1076 (2015).710
+8. Hanassy, S., Botvinnik, A., Flash, T. & Hochner, B. Stereotypical reaching movements of the octopus involve711
+both bend propagation and arm elongation. Bioinspiration & biomimetics 10, 035001 (2015).712
+9. Zelman, I. et al. Kinematic decomposition and classification of octopus arm movements. Frontiers in computa-713
+tional neuroscience 7, 60 (2013).714
+10. Smith, K. K. The use of the tongue and hyoid apparatus during feeding in lizards (Ctenosaura similis and715
+Tupinambis nigropunctatus). Journal of Zoology 202, 115–143 (1984).716
+11. Wainwright, P. C. & Bennett, A. F. The mechanism of tongue projection in chameleons: II. Role of shape change717
+in a muscular hydrostat. Journal of Experimental Biology 168, 23–40 (1992).718
+12. Dagenais, P., Hensman, S., Haechler, V . & Milinkovitch, M. C. Elephants evolved strategies reducing the719
+biomechanical complexity of their trunk. Current Biology 31, 4727–4737 (2021).720
+13. Gutfreund, Y ., Flash, T., Fiorito, G. & Hochner, B. Patterns of arm muscle activation involved in octopus721
+reaching movements. Journal of Neuroscience 18, 5976–5987 (1998).722
+14. Sumbre, G., Gutfreund, Y ., Fiorito, G., Flash, T. & Hochner, B. Control of octopus arm extension by a peripheral723
+motor program. Science 293, 1845–1848 (2001).724
+15. Sumbre, G., Fiorito, G., Flash, T. & Hochner, B. Motor control of flexible octopus arms. Nature 433, 595–596725
+(2005).726
+16. Sumbre, G., Fiorito, G., Flash, T. & Hochner, B. Octopuses use a human-like strategy to control precise727
+point-to-point arm movements. Current Biology 16, 767–772 (2006).728
+17. Bao, G. et al. Trunk-like soft actuator: design, modeling, and experiments. Robotica 38, 732–746 (2020).729
+18. Laschi, C. et al. Soft robot arm inspired by the octopus. Advanced robotics 26, 709–727 (2012).730
+19. Walker, I. D.et al. Continuum robot arms inspired by cephalopods in Unmanned Ground Vehicle Technology731
+VII 5804 (2005), 303–314.732
+28
+
+PAGE 29
+20. Kang, R. et al. Embodiment design of soft continuum robots. Advances in Mechanical Engineering 8,733
+1687814016643302 (2016).734
+21. Martinez, R. V .et al. Robotic tentacles with three-dimensional mobility based on flexible elastomers. Advanced735
+materials 25, 205–212 (2013).736
+22. Wehner, M. et al. An integrated design and fabrication strategy for entirely soft, autonomous robots. nature 536,737
+451–455 (2016).738
+23. Van Leeuwen, J. & Kier, W. M. Functional design of tentacles in squid: linking sarcomere ultrastructure to739
+gross morphological dynamics. Philosophical Transactions of the Royal Society of London. Series B: Biological740
+Sciences 352, 551–571 (1997).741
+24. Chiel, H. J., Crago, P., Mansour, J. M. & Hathi, K. Biomechanics of a muscular hydrostat: a model of lapping742
+by a reptilian tongue. Biological cybernetics 67, 403–415 (1992).743
+25. Liang, Y ., McMeeking, R. & Evans, A. A finite element simulation scheme for biological muscular hydrostats.744
+Journal of theoretical biology 242, 142–150 (2006).745
+26. Yekutieli, Y .et al. Dynamic model of the octopus arm. I. Biomechanics of the octopus reaching movement.746
+Journal of neurophysiology 94, 1443–1458 (2005).747
+27. Kaczmarski, B., Goriely, A., Kuhl, E. & Moulton, D. E. A simulation tool for physics-informed control of748
+biomimetic soft robotic arms. IEEE Robotics and Automation Letters (2023).749
+28. Chang, H.-S. et al. Energy-shaping control of a muscular octopus arm moving in three dimensions. Proceedings750
+of the Royal Society A 479, 20220593 (2023).751
+29. Mengaldo, G. et al. A concise guide to modelling the physics of embodied intelligence in soft robotics. Nature752
+Reviews Physics 4, 595–610 (2022).753
+30. Zullo, L., Di Clemente, A. & Maiole, F. How octopus arm muscle contractile properties and anatomical754
+organization contribute to arm functional specialization. Journal of Experimental Biology 225, jeb243163755
+(2022).756
+31. Gazzola, M., Dudte, L., McCormick, A. & Mahadevan, L. Forward and inverse problems in the mechanics of757
+soft filaments. Royal Society open science 5, 171628 (2018).758
+32. Antman, S. S. Nonlinear Problems of Elasticity (Springer New York, 1995).759
+33. Zhang, X., Chan, F. K., Parthasarathy, T. & Gazzola, M. Modeling and simulation of complex dynamic760
+musculoskeletal architectures. Nature communications 10, 1–12 (2019).761
+34. Kier, W. M. & Stella, M. P. The arrangement and function of octopus arm musculature and connective tissue.762
+Journal of Morphology 268, 831–843 (2007).763
+35. Di Clemente, A., Maiole, F., Bornia, I. & Zullo, L. Beyond muscles: role of intramuscular connective tissue764
+elasticity and passive stiffness in octopus arm muscle function.Journal of Experimental Biology 224, jeb242644765
+(2021).766
+36. Thompson, J. T., Taylor-Burt, K. R. & Kier, W. M. One size does not fit all: diversity of length–force properties767
+of obliquely striated muscles. Journal of Experimental Biology 226, jeb244949 (2023).768
+37. Smith, K. K. & Mackay, K. A. The morphology of the intrinsic tongue musculature in snakes (Reptilia, Ophidia):769
+functional and phylogenetic implications. Journal of morphology 205, 307–324 (1990).770
+38. Mori, S. & Van Zijl, P. C. Fiber tracking: principles and strategies–a technical review.NMR in Biomedicine: An771
+International Journal Devoted to the Development and Application of Magnetic Resonance In Vivo 15, 468–480772
+(2002).773
+39. Gaige, T. A., Benner, T., Wang, R., Wedeen, V . J. & Gilbert, R. J. Three dimensional myoarchitecture of the774
+human tongue determined in vivo by diffusion tensor imaging with tractography.Journal of Magnetic Resonance775
+Imaging 26, 654–661 (2007).776
+40. Fuller, F. B. Decomposition of the linking number of a closed ribbon: a problem from molecular biology.777
+Proceedings of the National Academy of Sciences 75, 3557–3561 (1978).778
+41. Chang, H.-S. et al. Energy shaping control of a cyberoctopus soft arm in 2020 59th IEEE Conference on779
+Decision and Control (CDC) (2020), 3913–3920.780
+42. Matzner, H., Gutfreund, Y . & Hochner, B. Neuromuscular system of the flexible arm of the octopus: physiological781
+characterization. Journal of Neurophysiology 83, 1315–1328 (2000).782
+29
+
+PAGE 30
+43. Bauer, W. R., Crick, F. H. & White, J. H. Supercoiled DNA. Scientific american 243, 118–133 (1980).783
+44. Calugareanu, G. L’int´egrale de Gauss et l’analyse des nœuds tridimensionnels. Rev. Math. pures appl 4 (1959).784
+45. Van der Heijden, G., Peletier, M. & Planqu´e, R. On end rotation for open rods undergoing large deformations.785
+Quarterly of applied mathematics 65, 385–402 (2007).786
+46. Grasso, F. W. Octopus sucker-arm coordination in grasping and manipulation.American Malacological Bulletin787
+24, 13–23 (2008).788
+47. Gutfreund, Y .et al. Organization of octopus arm movements: a model system for studying the control of flexible789
+arms. Journal of Neuroscience 16, 7297–7307 (1996).790
+48. Wang, T.et al. A Sensory Feedback Control Law for Octopus Arm Movementsin 2022 IEEE 61st Conference on791
+Decision and Control (CDC) (2022), 1059–1066.792
+49. Sholl, N., Moss, A., Kier, W. M. & Mohseni, K. A soft end effector inspired by cephalopod suckers and793
+augmented by a dielectric elastomer actuator. Soft robotics 6, 356–367 (2019).794
+50. Xie, Z. et al. Octopus arm-inspired tapered soft actuators with suckers for improved grasping. Soft robotics 7,795
+639–648 (2020).796
+51. Richter, J. N., Hochner, B. & Kuba, M. J. Pull or push? Octopuses solve a puzzle problem. PloS one 11,797
+e0152048 (2016).798
+52. Yeh, F.-C., Verstynen, T. D., Wang, Y ., Fern´andez-Miranda, J. C. & Tseng, W.-Y . I. Deterministic diffusion fiber799
+tracking improved by quantitative anisotropy. PloS one 8, e80713 (2013).800
+53. Tekinalp, A.et al. PyElastica: Open-source software for the simulation of assemblies of slender, one- dimensional801
+structures using Cosserat Rod theory version v0.3.0.post1. Feb. 2023. https://doi.org/10.5281/zenodo.7658872.802
+54. Naughton, N. et al. Elastica: A compliant mechanics environment for soft robotic control. IEEE Robotics and803
+Automation Letters 6, 3389–3396 (2021).804
+55. Aydin, O. et al. Neuromuscular actuation of biohybrid motile bots. Proceedings of the National Academy of805
+Sciences 116, 19841–19847 (2019).806
+56. Wang, J. et al. Computationally assisted design and selection of maneuverable biological walking machines.807
+Advanced Intelligent Systems 3, 2000237 (2021).808
+57. Zhang, X., Naughton, N., Parthasarathy, T. & Gazzola, M. Friction modulation in limbless, three-dimensional809
+gaits and heterogeneous terrains. Nature communications 12, 1–8 (2021).810
+58. Tramacere, F., Kovalev, A., Kleinteich, T., Gorb, S. N. & Mazzolai, B. Structure and mechanical properties of811
+Octopus vulgaris suckers. Journal of The Royal Society Interface 11, 20130816 (2014).812
+59. Hertz, H. Ueber die Ber ¨uhrung fester elastischer K¨orper. (1882).813
+60. Haff, P. K. & Werner, B. T. Computer simulation of the mechanical sorting of grains.Powder technology 48,814
+239–245 (1986).815
+61. Charles, N., Gazzola, M. & Mahadevan, L. Topology, Geometry, and Mechanics of Strongly Stretched and816
+Twisted Filaments: Solenoids, Plectonemes, and Artificial Muscle Fibers. Physical Review Letters 123 (2019).817
+62. Jeanmart, H. & Winckelmans, G. Investigation of eddy-viscosity models modified using discrete filters: a818
+simplified “regularized variational multiscale model” and an “enhanced field model”. Physics of fluids 19,819
+055110 (2007).820
+63. Lorieul, G. Development and validation of a 2D Vortex Particle-Mesh method for incompressible multiphase821
+flows PhD thesis (Universit´e Catholique de Louvain Ottignies-Louvain-la-Neuve, Belgium, 2018).822
+64. Siracusa, J. et al. Resting muscle shear modulus measured with ultrasound shear-wave elastography as an823
+alternative tool to assess muscle fatigue in humans. Frontiers in physiology 10, 626 (2019).824
+65. Soh, Z., Suzuki, M. & Tsuji, T. An Estimation Method for Environmental Friction Based on Body Dynamic825
+Model of Caenorhabditis elegans. J. Robotics Netw. Artif. Life 4, 32–40 (2017).826
+66. Horibe, T. & Mori, K. Large deflections of tapered cantilever beams made of axially functionally graded material.827
+Mechanical Engineering Journal 5, 17–00268 (2018).828
+67. Kier, W. M. The functional morphology of the musculature of squid (Loliginidae) arms and tentacles.Journal829
+of Morphology 172, 179–192 (1982).830
+68. Kier, W. M. Muscle development in squid: ultrastructural differentiation of a specialized muscle fiber type.831
+Journal of Morphology 229, 271–288 (1996).832
+30
+
+PAGE 31
+69. Tondu, B. Modelling of the McKibben artificial muscle: A review.Journal of Intelligent Material Systems and833
+Structures 23, 225–253 (2012).834
+70. Starostin, E. in Physical and Numerical Models In Knot Theory: Including Applications to the Life Sciences835
+525–545 (World Scientific, 2005).836
+71. Berger, M. A. & Prior, C. The writhe of open and closed curves. Journal of Physics A: Mathematical and837
+General 39, 8321 (2006).838
+31

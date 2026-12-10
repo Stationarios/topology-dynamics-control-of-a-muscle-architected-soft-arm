@@ -1,0 +1,89 @@
+{
+  "definition": "13 distal longitudinal nodes; pressure and connection actual feature increments; rate constraints converted from exact per-step impulse for balance only.",
+  "regions": [
+    {
+      "region": "normal",
+      "frames": 40,
+      "first_time_s": 0.025001015640888004,
+      "last_time_s": 0.06400162502532133,
+      "single_step_max_force_residual_source_units": 6.43794919596985e-08,
+      "single_step_relative_to_max_net": 4.0303153780919463e-13,
+      "tip_nodal_mass_g": 0.9024998701692929,
+      "integration_start_s": 0.030001093767120714,
+      "integration_end_s": 0.041001265644778545,
+      "integrated_force_mN_s": {
+        "internal": -0.17739836959205285,
+        "connections": -0.028878632290688537,
+        "pressure": 4.049269138110233,
+        "rate_constraints_equivalent": -1.3834852615483162,
+        "net": 2.459506874679176
+      },
+      "measured_momentum_change_mN_s": 2.4751156730744155,
+      "coarse_integration_residual_mN_s": 0.015608798395239543,
+      "forces_near_41ms_mN": {
+        "internal": -52.48357427437801,
+        "connections": 0.1602708044827363,
+        "pressure": 240.71880246364637,
+        "rate_constraints_equivalent": -219.28090236319744,
+        "net": -30.8854033694463
+      },
+      "mass_weighted_tip_velocity_near_41ms_m_s": 2.8923976348687406
+    },
+    {
+      "region": "proximal",
+      "frames": 40,
+      "first_time_s": 0.025001015640888004,
+      "last_time_s": 0.06400162502532133,
+      "single_step_max_force_residual_source_units": 3.973400453105569e-08,
+      "single_step_relative_to_max_net": 3.288374066173786e-13,
+      "tip_nodal_mass_g": 0.9024998701692929,
+      "integration_start_s": 0.030001093767120714,
+      "integration_end_s": 0.041001265644778545,
+      "integrated_force_mN_s": {
+        "internal": -0.21295082164868012,
+        "connections": -0.024571466554387075,
+        "pressure": 3.5326037990752517,
+        "rate_constraints_equivalent": -1.2040183857857365,
+        "net": 2.091063125086448
+      },
+      "measured_momentum_change_mN_s": 2.0915413784010632,
+      "coarse_integration_residual_mN_s": 0.0004782533146152623,
+      "forces_near_41ms_mN": {
+        "internal": -55.97985929912651,
+        "connections": -0.3352975114453493,
+        "pressure": 234.9333078144441,
+        "rate_constraints_equivalent": -186.93867557561546,
+        "net": -8.3205245717432
+      },
+      "mass_weighted_tip_velocity_near_41ms_m_s": 2.4657665462807015
+    },
+    {
+      "region": "distal",
+      "frames": 40,
+      "first_time_s": 0.025001015640888004,
+      "last_time_s": 0.06400162502532133,
+      "single_step_max_force_residual_source_units": 6.664777174592018e-08,
+      "single_step_relative_to_max_net": 4.2195368634496626e-13,
+      "tip_nodal_mass_g": 0.9024998701692929,
+      "integration_start_s": 0.030001093767120714,
+      "integration_end_s": 0.041001265644778545,
+      "integrated_force_mN_s": {
+        "internal": 0.23493363918674562,
+        "connections": -0.02789807530460303,
+        "pressure": 3.4351823085028874,
+        "rate_constraints_equivalent": -1.280303727909374,
+        "net": 2.3619141444756564
+      },
+      "measured_momentum_change_mN_s": 2.404911888472514,
+      "coarse_integration_residual_mN_s": 0.04299774399685763,
+      "forces_near_41ms_mN": {
+        "internal": -10.690709808829078,
+        "connections": 0.24129642467148488,
+        "pressure": 213.00957725494996,
+        "rate_constraints_equivalent": -209.96061382449145,
+        "net": -7.400449953699052
+      },
+      "mass_weighted_tip_velocity_near_41ms_m_s": 2.7694288111751524
+    }
+  ]
+}

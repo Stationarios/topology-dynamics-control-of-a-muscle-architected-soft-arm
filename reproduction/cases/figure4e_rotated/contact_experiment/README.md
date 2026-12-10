@@ -53,3 +53,19 @@ Finite revised pair-force balance errors were below 1e-10 in source force units.
 Periodic snapshots are saved every 30 wall-clock minutes. From 3.8 s, local diagnostics are appended every 0.002 s to `local_diagnostics.pickle-stream`. Each record is an independent pickle object, read by repeated `pickle.load` until EOF. Records contain rods 195/196 at the midstep contact evaluation: geometry, velocity, radius, curvature, stretch, and actual aggregate nodal force increment from the contact group, plus cylinder geometry. The force increment includes the revised kernel's equilibrium term; it is the combined contact contribution, not a per-cylinder scalar normal-force decomposition. Appended records retain earlier samples if the process later stops.
 
 `--smoke-steps 2` runs a short integration and enables local recording immediately. Such runs receive status `smoke_completed` and are separate from a complete 5 s comparison.
+
+## Stage-diagnostic overnight runner
+
+`../compute_diagnostic.py` retains the same revised contact module, original 1e-5 s step, 5 s duration, and physical parameters as revised-contact-01. It adds read-only stage monitoring through `state_monitor.py`.
+
+- Before 2.5 s: normal integration, apart from a complete numerical-array check before writing any checkpoint.
+- From 2.5 s: scan every saved numerical array on all 200 systems at 100-step intervals (1 ms simulated time), at hooked computation stages.
+- From 4.1 s: additionally scan every numerical array of systems 178,179,195,196,197,198,199 every step at those stages. The all-system scan remains at 1 ms intervals.
+- Hooked stages: after each memory block internal-force calculation, after each synchronization feature (including connection and forcing groups), after dynamic update before rate constraints, after rate constraints, and after kinematic/value constraints.
+- Scalar summaries in `stage_summary.jsonl` contain maximum absolute components per selected metric field and the system attaining each maximum. These are not vector norms or universal physical thresholds.
+- The last 50 end-of-step full numerical states of the seven suspect systems are retained in a bounded deque after 4.1 s. The first observed nonfinite event writes `first_nonfinite.json` and `first_nonfinite_state.pickle`, including all systems' numerical state and this preceding buffer, then stops integration. Histories accumulated so far are also saved as observations.
+- Checkpoints are separate files under `checkpoints/`, every 30 wall-clock minutes and at simulated times 2.5,3.8,4.1 s. A complete numerical-array scan precedes saving a valid checkpoint. A terminal NaN snapshot receives a terminal filename; a stage-detected failure uses the separate first_nonfinite_state file. Existing files are not replaced by later states.
+
+These checks locate the first observed NaN/Inf at the instrumented stage resolution. They do not guarantee detection of an unphysical but finite precursor, nor identify a single line inside a compiled calculation. Available diagnostics include component extrema, preceding states, and the retained 2 ms contact-force stream to investigate those precursors.
+
+Three-step integration verified distinct checkpoint retention. A separate two-step injected-NaN test verified stage stop, valid checkpoint preservation, recent-state capture, and saved observations. The injected anomaly exists only in `test_monitor_integration.py`, not in the production runner. Full checkpoint resume loading remains unimplemented and unvalidated.

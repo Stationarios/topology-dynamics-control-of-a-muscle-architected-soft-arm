@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "mass_removed_g": 0.8999999999999977,
+  "club_length_preserved_mm": 39.85931998544806,
+  "geometry_stalk_mass_and_material_arrays_unchanged": true,
+  "original_total_mass_g": 4.195181456851999,
+  "half_load_total_mass_g": 3.2951814568519984,
+  "note": "Damping objects are constructed with changed nodal mass during reset; no stale mass-dependent damping coefficients."
+}
