@@ -43,3 +43,11 @@ Reproduction: `reproduction/cases/figure3a/audit_axial_origin.py`. [Checkpoint b
 ## Completed-control check
 
 The completed Figure3a baseline independently exhibits coherent ring1 axial spin: measured mean -1228.50 rad/s, versus -1223.74 rad/s from connection drive divided by summed damping. The inferred external torque is applied at the same eight ring-element indices. Figure3b also has coherent spin near -419.17 rad/s on ring3, while Figure3c remains slow. This supports examining the shared connection model beyond the originally failing case. The [cross-case screen](completed_rotation.md) separates direct angular-velocity evidence from magnitude-only energy bounds.
+
+## Targeted correction experiment
+
+The closed material-roll work test and geometry-coupled ring-reaction experiment are documented in [the correction record](figure3a_connection_reaction.md). The original source torque law is retained on the straight side; the ring reaction is applied through nodes instead of material torques. Validation and short-run outputs are linked there.
+
+
+
+[Complete validation and limitations](geometry_reaction_validation.md): the continued high-spin state is removed, but full trajectory convergence has not been established.

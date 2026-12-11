@@ -5,7 +5,13 @@
     2.1316282072803006e-14
   ],
   "source_torque_law_max_abs_error": 0.0,
+  "deforming_cloud_virtual_work_max_error": 1.7763568394002505e-14,
+  "material_frame_torque_error": 0.0,
+  "rigid_coordinate_covariance_error": 2.220446049250313e-16,
+  "degenerate_geometry_rejected": true,
   "source_example_material_roll_power": 1.2411245522368084,
   "new_material_roll_power": 0.0,
+  "source_closed_material_roll_cycle_work": 0.779821555099418,
+  "new_closed_material_roll_cycle_work": 0.0,
   "scope": "Algebraic and kinematic checks, not a complete coupled dynamics validation"
 }

@@ -27,3 +27,6 @@ The implementation is `local_weakness/angular_midpoint.py`. `test_angular_midpoi
 `compare_angular_updates.py` compares saved midpoint, half-step and original explicit outputs, alongside completed activation controls. See the [post-processing report](../../reports/figure3a_angular_updates.md) for figures, the interactive centerline, metrics, and the distinction between suppressed transverse instability and persistent axial spin.
 
 `audit_axial_origin.py` reconstructs matched-phase axial torque budgets from retained checkpoints. See the [axial-spin investigation](../../reports/axial_origin.md). Shared `reproduction/common/audit_completed_rotation.py` screens completed cases without integration. Launcher logs are under `reproduction/logs/figure3a/`.
+
+The [geometry-reaction experiment](connection_experiment/README.md) targets direct connection-driven material spin. Use --geometry-reaction with the existing diagnostic runner; source files remain separate from this experimental implementation.
+

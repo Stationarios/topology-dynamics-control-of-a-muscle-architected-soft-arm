@@ -1,0 +1,43 @@
+{
+  "status": "completed",
+  "started_utc": "2026-12-10T12:12:36.632952+00:00",
+  "max_parallel": 2,
+  "jobs": [
+    {
+      "profile": "proximal75",
+      "run": "activation-proximal75-01",
+      "pid": 30656,
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "profile": "distal75",
+      "run": "activation-distal75-01",
+      "pid": 159364,
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "profile": "uniform75",
+      "run": "activation-uniform75-01",
+      "pid": 159784,
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "profile": "favor_proximal",
+      "run": "activation-favor_proximal-01",
+      "pid": 114960,
+      "status": "completed",
+      "exit_code": 0
+    },
+    {
+      "profile": "favor_distal",
+      "run": "activation-favor_distal-01",
+      "pid": 158172,
+      "status": "completed",
+      "exit_code": 0
+    }
+  ],
+  "finished_utc": "2026-12-10T12:46:33.757967+00:00"
+}

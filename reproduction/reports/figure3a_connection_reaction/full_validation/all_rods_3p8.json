@@ -1,0 +1,2080 @@
+{
+  "state": "reproduction\\runs\\figure3a\\dropout-geometry-reaction-01\\checkpoints\\step-0020000\\restart",
+  "rods": [
+    {
+      "rod": 0,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.0,
+      "rms_tangent_spin": 0.0,
+      "mean_omega3": 0.0,
+      "rms_total_angular_speed": 0.0,
+      "max_angular_component": 0.0
+    },
+    {
+      "rod": 1,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -18.63383474166116,
+      "rms_tangent_spin": 18.637751532509398,
+      "mean_omega3": -18.63147965271883,
+      "rms_total_angular_speed": 27.477123600330316,
+      "max_angular_component": 40.74081688084514
+    },
+    {
+      "rod": 10,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 21.371405530030735,
+      "rms_tangent_spin": 41.5634181132803,
+      "mean_omega3": 21.390436955597465,
+      "rms_total_angular_speed": 49.19569489231002,
+      "max_angular_component": 73.39670880943059
+    },
+    {
+      "rod": 100,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.13695492045083935,
+      "rms_tangent_spin": 3.8564597766401087,
+      "mean_omega3": -0.09911912055123981,
+      "rms_total_angular_speed": 33.989926269279415,
+      "max_angular_component": 76.1885742004645
+    },
+    {
+      "rod": 101,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.18064418899811208,
+      "rms_tangent_spin": 7.8606877407570925,
+      "mean_omega3": -0.19837834938487894,
+      "rms_total_angular_speed": 38.70582334428477,
+      "max_angular_component": 88.51852444500545
+    },
+    {
+      "rod": 102,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.2074215085326682,
+      "rms_tangent_spin": 3.428606913764452,
+      "mean_omega3": -0.24497043569698568,
+      "rms_total_angular_speed": 36.58800716417491,
+      "max_angular_component": 78.50309981763397
+    },
+    {
+      "rod": 103,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.19723722207148994,
+      "rms_tangent_spin": 2.917380108495084,
+      "mean_omega3": -0.20826940949499312,
+      "rms_total_angular_speed": 30.98536183352106,
+      "max_angular_component": 61.87579756175156
+    },
+    {
+      "rod": 104,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.28948862065275405,
+      "rms_tangent_spin": 3.8063753454788483,
+      "mean_omega3": -0.2876681907236606,
+      "rms_total_angular_speed": 32.638925034019756,
+      "max_angular_component": 77.15768502684034
+    },
+    {
+      "rod": 105,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.01614303349299422,
+      "rms_tangent_spin": 6.993852250675121,
+      "mean_omega3": 0.017253955499493136,
+      "rms_total_angular_speed": 45.628800970255575,
+      "max_angular_component": 106.79011886309515
+    },
+    {
+      "rod": 106,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.14152890945071314,
+      "rms_tangent_spin": 9.945180348649629,
+      "mean_omega3": -0.05708839865820954,
+      "rms_total_angular_speed": 50.642542182351114,
+      "max_angular_component": 119.02101344807792
+    },
+    {
+      "rod": 107,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.20901308363688437,
+      "rms_tangent_spin": 11.57154146236906,
+      "mean_omega3": -0.12325194733001794,
+      "rms_total_angular_speed": 51.3273459686078,
+      "max_angular_component": 100.16385669221151
+    },
+    {
+      "rod": 108,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.3604971980847134,
+      "rms_tangent_spin": 11.276648014694931,
+      "mean_omega3": -0.26417291119843683,
+      "rms_total_angular_speed": 50.778937060422955,
+      "max_angular_component": 121.3796779955438
+    },
+    {
+      "rod": 109,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.25074348765706056,
+      "rms_tangent_spin": 9.086544808629219,
+      "mean_omega3": -0.24667359137073883,
+      "rms_total_angular_speed": 43.235135509502236,
+      "max_angular_component": 101.91004089169067
+    },
+    {
+      "rod": 11,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.3724312282721673,
+      "rms_tangent_spin": 1.397510080033313,
+      "mean_omega3": 1.373985146260541,
+      "rms_total_angular_speed": 21.468485824976973,
+      "max_angular_component": 44.07937253515438
+    },
+    {
+      "rod": 110,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.38493119521326485,
+      "rms_tangent_spin": 5.614819472165239,
+      "mean_omega3": 0.292164257988496,
+      "rms_total_angular_speed": 52.52249834630292,
+      "max_angular_component": 127.24663950624543
+    },
+    {
+      "rod": 111,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.348960338677775,
+      "rms_tangent_spin": 3.630242040560125,
+      "mean_omega3": 0.37468725475974607,
+      "rms_total_angular_speed": 54.36475776551572,
+      "max_angular_component": 147.70995311425412
+    },
+    {
+      "rod": 112,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.2084200975091143,
+      "rms_tangent_spin": 8.616929001644293,
+      "mean_omega3": 0.3109707157228495,
+      "rms_total_angular_speed": 66.45201285486783,
+      "max_angular_component": 172.30036214259638
+    },
+    {
+      "rod": 113,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.2580815509848531,
+      "rms_tangent_spin": 9.380027753242082,
+      "mean_omega3": 0.04126009633957643,
+      "rms_total_angular_speed": 85.29578409913259,
+      "max_angular_component": 200.63392985935494
+    },
+    {
+      "rod": 114,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.3335686807913394,
+      "rms_tangent_spin": 7.032081989509217,
+      "mean_omega3": -0.3457173332567006,
+      "rms_total_angular_speed": 64.4352936380008,
+      "max_angular_component": 129.99092579027848
+    },
+    {
+      "rod": 115,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.16368448164390018,
+      "rms_tangent_spin": 5.926138853052981,
+      "mean_omega3": -0.23405175159138603,
+      "rms_total_angular_speed": 64.49883264636311,
+      "max_angular_component": 134.93882127455385
+    },
+    {
+      "rod": 116,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.18104666824890417,
+      "rms_tangent_spin": 4.78768974464389,
+      "mean_omega3": -0.2152498641981942,
+      "rms_total_angular_speed": 69.29957103347914,
+      "max_angular_component": 156.526962339749
+    },
+    {
+      "rod": 117,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.4948630742348964,
+      "rms_tangent_spin": 7.396477824627302,
+      "mean_omega3": 0.42266632295377066,
+      "rms_total_angular_speed": 90.27381733410687,
+      "max_angular_component": 184.5159641328101
+    },
+    {
+      "rod": 118,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.4364686184908625,
+      "rms_tangent_spin": 6.651569967243373,
+      "mean_omega3": 0.44200382290701234,
+      "rms_total_angular_speed": 70.59287698285543,
+      "max_angular_component": 164.94123899554393
+    },
+    {
+      "rod": 119,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.23556419736049444,
+      "rms_tangent_spin": 4.395396830856055,
+      "mean_omega3": -0.19501137649618022,
+      "rms_total_angular_speed": 65.81934740531793,
+      "max_angular_component": 133.89817199406494
+    },
+    {
+      "rod": 12,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -16.85567157787575,
+      "rms_tangent_spin": 16.858703850231482,
+      "mean_omega3": -16.86612305246607,
+      "rms_total_angular_speed": 27.40943219991644,
+      "max_angular_component": 42.43270327019472
+    },
+    {
+      "rod": 120,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.7169595498281257,
+      "rms_tangent_spin": 11.652429591009788,
+      "mean_omega3": -0.6983691008338615,
+      "rms_total_angular_speed": 74.52716982762041,
+      "max_angular_component": 182.28055210514125
+    },
+    {
+      "rod": 121,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.682163965064368,
+      "rms_tangent_spin": 10.819714704836052,
+      "mean_omega3": -0.6185947507977743,
+      "rms_total_angular_speed": 78.88770031349134,
+      "max_angular_component": 163.19658638028505
+    },
+    {
+      "rod": 122,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.356892710485992,
+      "rms_tangent_spin": 4.238056375371684,
+      "mean_omega3": -0.41517249033974224,
+      "rms_total_angular_speed": 34.878281774772724,
+      "max_angular_component": 82.53499170526428
+    },
+    {
+      "rod": 123,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.003195040446476405,
+      "rms_tangent_spin": 5.995670888295011,
+      "mean_omega3": -0.25194921870723586,
+      "rms_total_angular_speed": 86.83148489693222,
+      "max_angular_component": 195.68410661821042
+    },
+    {
+      "rod": 124,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.415738747402438,
+      "rms_tangent_spin": 11.45527857827354,
+      "mean_omega3": 1.1999270743475647,
+      "rms_total_angular_speed": 26.308443228947837,
+      "max_angular_component": 59.40618190087858
+    },
+    {
+      "rod": 125,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.09462975720123037,
+      "rms_tangent_spin": 12.006056100956407,
+      "mean_omega3": 0.07926456436685303,
+      "rms_total_angular_speed": 31.362403637371933,
+      "max_angular_component": 61.60521329352726
+    },
+    {
+      "rod": 126,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.7161098201068782,
+      "rms_tangent_spin": 7.515259564513037,
+      "mean_omega3": -0.6934640483776097,
+      "rms_total_angular_speed": 20.003495421801205,
+      "max_angular_component": 39.267379988519565
+    },
+    {
+      "rod": 127,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.1528286564216814,
+      "rms_tangent_spin": 12.569130116679807,
+      "mean_omega3": -1.087520216521652,
+      "rms_total_angular_speed": 16.397558500024715,
+      "max_angular_component": 25.121572362001288
+    },
+    {
+      "rod": 128,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.452174076642224,
+      "rms_tangent_spin": 6.3185265886654545,
+      "mean_omega3": -0.48176047751958057,
+      "rms_total_angular_speed": 12.53366830751964,
+      "max_angular_component": 18.81879955070835
+    },
+    {
+      "rod": 129,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.5197983167043414,
+      "rms_tangent_spin": 5.804016277751253,
+      "mean_omega3": -1.519881522665107,
+      "rms_total_angular_speed": 11.467706588858142,
+      "max_angular_component": 20.029579226248103
+    },
+    {
+      "rod": 13,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.8809274474179695,
+      "rms_tangent_spin": 0.9080101347055793,
+      "mean_omega3": 0.8774472771011403,
+      "rms_total_angular_speed": 23.778198461828815,
+      "max_angular_component": 43.53853905708305
+    },
+    {
+      "rod": 130,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.9787213295139097,
+      "rms_tangent_spin": 5.542763319064,
+      "mean_omega3": 0.971675707470981,
+      "rms_total_angular_speed": 11.219409806084142,
+      "max_angular_component": 18.760772894987948
+    },
+    {
+      "rod": 131,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.25100831993029293,
+      "rms_tangent_spin": 3.4902125343878576,
+      "mean_omega3": -0.2549930515971156,
+      "rms_total_angular_speed": 8.132364622241857,
+      "max_angular_component": 15.633543769560447
+    },
+    {
+      "rod": 132,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.5116476523655538,
+      "rms_tangent_spin": 4.503503327939273,
+      "mean_omega3": -0.5135238028632334,
+      "rms_total_angular_speed": 8.051365214613774,
+      "max_angular_component": 11.60854038883824
+    },
+    {
+      "rod": 133,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.060753740796719934,
+      "rms_tangent_spin": 3.314278398503652,
+      "mean_omega3": 0.06308299757662547,
+      "rms_total_angular_speed": 6.335037094174963,
+      "max_angular_component": 11.084596130872459
+    },
+    {
+      "rod": 134,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.3880640424795647,
+      "rms_tangent_spin": 2.1261362793746263,
+      "mean_omega3": 0.38877406091750777,
+      "rms_total_angular_speed": 4.190180654256655,
+      "max_angular_component": 8.90853163313124
+    },
+    {
+      "rod": 135,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.12703879648133226,
+      "rms_tangent_spin": 3.5282772598965257,
+      "mean_omega3": -0.1289719093930076,
+      "rms_total_angular_speed": 5.243158822196074,
+      "max_angular_component": 10.721711885679621
+    },
+    {
+      "rod": 136,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.18192698480439362,
+      "rms_tangent_spin": 2.768483001889649,
+      "mean_omega3": -0.18184496739763192,
+      "rms_total_angular_speed": 4.415212742526902,
+      "max_angular_component": 8.739040220447702
+    },
+    {
+      "rod": 137,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.4006454371665827,
+      "rms_tangent_spin": 3.2631905849169796,
+      "mean_omega3": 0.40150323353292716,
+      "rms_total_angular_speed": 4.791435356110323,
+      "max_angular_component": 7.297318746141394
+    },
+    {
+      "rod": 138,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.2251739632749584,
+      "rms_tangent_spin": 1.846448285152689,
+      "mean_omega3": -0.2250272900395997,
+      "rms_total_angular_speed": 3.5021260409164583,
+      "max_angular_component": 5.373276135612069
+    },
+    {
+      "rod": 139,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.5483739672539525,
+      "rms_tangent_spin": 3.160785194703923,
+      "mean_omega3": -0.5480943107894396,
+      "rms_total_angular_speed": 4.34638565707618,
+      "max_angular_component": 5.374918155101017
+    },
+    {
+      "rod": 14,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.3422920631109676,
+      "rms_tangent_spin": 0.43134500991377767,
+      "mean_omega3": 0.34430906403582395,
+      "rms_total_angular_speed": 24.863485491923168,
+      "max_angular_component": 44.114239668719215
+    },
+    {
+      "rod": 140,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.13007927804731714,
+      "rms_tangent_spin": 2.130520524073851,
+      "mean_omega3": 0.13026290302066035,
+      "rms_total_angular_speed": 3.7251921840075437,
+      "max_angular_component": 7.345538642475977
+    },
+    {
+      "rod": 141,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.18751935770562222,
+      "rms_tangent_spin": 3.207835634295964,
+      "mean_omega3": -0.18850732941940676,
+      "rms_total_angular_speed": 4.888396187692203,
+      "max_angular_component": 7.496894271708759
+    },
+    {
+      "rod": 142,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.5898120047101657,
+      "rms_tangent_spin": 1.2899244466950828,
+      "mean_omega3": -0.5902104252460706,
+      "rms_total_angular_speed": 3.9499460069688395,
+      "max_angular_component": 6.446231151339671
+    },
+    {
+      "rod": 143,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.24684693765106464,
+      "rms_tangent_spin": 3.7157246486556037,
+      "mean_omega3": 0.24773037483877833,
+      "rms_total_angular_speed": 5.496049990512302,
+      "max_angular_component": 7.272186668045508
+    },
+    {
+      "rod": 144,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.5500892267031551,
+      "rms_tangent_spin": 1.2493699802661202,
+      "mean_omega3": 0.5494941063861956,
+      "rms_total_angular_speed": 3.949758464146907,
+      "max_angular_component": 5.736468320234374
+    },
+    {
+      "rod": 145,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.6116877419658454,
+      "rms_tangent_spin": 3.690492960242796,
+      "mean_omega3": -0.6114835623767568,
+      "rms_total_angular_speed": 4.997657344566862,
+      "max_angular_component": 7.730359082570921
+    },
+    {
+      "rod": 146,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.04200540829869207,
+      "rms_tangent_spin": 1.6990126157844199,
+      "mean_omega3": -0.04137265011589174,
+      "rms_total_angular_speed": 3.4805033502940215,
+      "max_angular_component": 5.276492039176739
+    },
+    {
+      "rod": 147,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.21492526309448684,
+      "rms_tangent_spin": 3.1163950067216546,
+      "mean_omega3": 0.21530486629815768,
+      "rms_total_angular_speed": 4.34641958999792,
+      "max_angular_component": 5.773817327048743
+    },
+    {
+      "rod": 148,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.06510367828560401,
+      "rms_tangent_spin": 3.5982272868813605,
+      "mean_omega3": 0.06537247499062106,
+      "rms_total_angular_speed": 4.671331981402791,
+      "max_angular_component": 5.23657464817601
+    },
+    {
+      "rod": 149,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.4509632995331595,
+      "rms_tangent_spin": 1.5516773816856053,
+      "mean_omega3": -0.45091760742086473,
+      "rms_total_angular_speed": 3.2852888786545593,
+      "max_angular_component": 4.3401475760361645
+    },
+    {
+      "rod": 15,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.02805612989408729,
+      "rms_tangent_spin": 9.477846507927289,
+      "mean_omega3": 0.026226356001231542,
+      "rms_total_angular_speed": 24.35172643125697,
+      "max_angular_component": 45.10336265553339
+    },
+    {
+      "rod": 150,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.43092763958943203,
+      "rms_tangent_spin": 2.590138460206863,
+      "mean_omega3": 0.43154229720747733,
+      "rms_total_angular_speed": 3.8580297932857484,
+      "max_angular_component": 4.951335233228132
+    },
+    {
+      "rod": 151,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.4834128716767605,
+      "rms_tangent_spin": 3.3235543772036795,
+      "mean_omega3": -0.4831188980736288,
+      "rms_total_angular_speed": 4.426956579170202,
+      "max_angular_component": 5.136029377763417
+    },
+    {
+      "rod": 152,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.2360482542003738,
+      "rms_tangent_spin": 1.5951393746430942,
+      "mean_omega3": -0.23605726531874546,
+      "rms_total_angular_speed": 3.3250138029311103,
+      "max_angular_component": 4.799143770024692
+    },
+    {
+      "rod": 153,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.14508278047776058,
+      "rms_tangent_spin": 2.5917574781815222,
+      "mean_omega3": 0.14523183968153983,
+      "rms_total_angular_speed": 3.9606822399294783,
+      "max_angular_component": 4.528347839535426
+    },
+    {
+      "rod": 154,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.3305403368967762,
+      "rms_tangent_spin": 3.7767186602937213,
+      "mean_omega3": -0.3305192860616889,
+      "rms_total_angular_speed": 4.888611027305695,
+      "max_angular_component": 5.430499312560224
+    },
+    {
+      "rod": 155,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.061713722692804916,
+      "rms_tangent_spin": 3.2279368407611653,
+      "mean_omega3": 0.061889004786513456,
+      "rms_total_angular_speed": 4.507150073211578,
+      "max_angular_component": 4.79489178017445
+    },
+    {
+      "rod": 156,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.08949428296435152,
+      "rms_tangent_spin": 2.5686858954870306,
+      "mean_omega3": -0.08970257113271603,
+      "rms_total_angular_speed": 4.073986513980299,
+      "max_angular_component": 5.058059835770232
+    },
+    {
+      "rod": 157,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.10052792997818691,
+      "rms_tangent_spin": 2.5321060782173026,
+      "mean_omega3": -0.10035867926493805,
+      "rms_total_angular_speed": 4.103650440447188,
+      "max_angular_component": 4.82435004908479
+    },
+    {
+      "rod": 158,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.17270812650364456,
+      "rms_tangent_spin": 2.9648758192067115,
+      "mean_omega3": -0.17241077324094292,
+      "rms_total_angular_speed": 4.406253547076775,
+      "max_angular_component": 4.768965060764672
+    },
+    {
+      "rod": 159,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.25078721119435776,
+      "rms_tangent_spin": 2.8998912831832495,
+      "mean_omega3": -0.2504923563883194,
+      "rms_total_angular_speed": 4.353556107257387,
+      "max_angular_component": 4.597127385136286
+    },
+    {
+      "rod": 16,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.4867143152931506,
+      "rms_tangent_spin": 0.6594610922063782,
+      "mean_omega3": -0.48545766575009547,
+      "rms_total_angular_speed": 23.567228803961992,
+      "max_angular_component": 43.82835754838856
+    },
+    {
+      "rod": 160,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.27955021481350706,
+      "rms_tangent_spin": 2.980155873563182,
+      "mean_omega3": -0.2795024129906796,
+      "rms_total_angular_speed": 4.369083655935509,
+      "max_angular_component": 4.55566073189543
+    },
+    {
+      "rod": 161,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.006195450746245621,
+      "rms_tangent_spin": 3.009411496152109,
+      "mean_omega3": 0.00626110188397781,
+      "rms_total_angular_speed": 4.3392418242079165,
+      "max_angular_component": 4.495428660397711
+    },
+    {
+      "rod": 162,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.11530056809626096,
+      "rms_tangent_spin": 2.706183058809346,
+      "mean_omega3": 0.1153771289171615,
+      "rms_total_angular_speed": 4.074174071608921,
+      "max_angular_component": 4.263353370091852
+    },
+    {
+      "rod": 163,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.21574684167434027,
+      "rms_tangent_spin": 2.5581597984997155,
+      "mean_omega3": 0.2158402223540164,
+      "rms_total_angular_speed": 3.995797683474778,
+      "max_angular_component": 4.381658810434014
+    },
+    {
+      "rod": 164,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.0009846422158263425,
+      "rms_tangent_spin": 2.9878897293197832,
+      "mean_omega3": 0.0010627532733018142,
+      "rms_total_angular_speed": 4.333836808873201,
+      "max_angular_component": 4.460643734886348
+    },
+    {
+      "rod": 165,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.025658988501767805,
+      "rms_tangent_spin": 3.4091450067330613,
+      "mean_omega3": 0.025927010246326442,
+      "rms_total_angular_speed": 4.677508792202305,
+      "max_angular_component": 5.194374244613683
+    },
+    {
+      "rod": 166,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.005443464464083808,
+      "rms_tangent_spin": 3.1902910297053984,
+      "mean_omega3": 0.0057159303402546935,
+      "rms_total_angular_speed": 4.577958549713374,
+      "max_angular_component": 4.8558135081177465
+    },
+    {
+      "rod": 167,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.15316838708567534,
+      "rms_tangent_spin": 3.204563084725763,
+      "mean_omega3": -0.15288871569246454,
+      "rms_total_angular_speed": 4.705946195884613,
+      "max_angular_component": 5.095479437699288
+    },
+    {
+      "rod": 168,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.1547381139085827,
+      "rms_tangent_spin": 3.8773788661042907,
+      "mean_omega3": -0.15434834240551404,
+      "rms_total_angular_speed": 5.382264193781174,
+      "max_angular_component": 5.630795408592697
+    },
+    {
+      "rod": 169,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.15688194384052032,
+      "rms_tangent_spin": 4.192294037568951,
+      "mean_omega3": 0.15726296844513726,
+      "rms_total_angular_speed": 5.7287807532319786,
+      "max_angular_component": 6.3421309654908615
+    },
+    {
+      "rod": 17,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.129364529705073,
+      "rms_tangent_spin": 1.2475576242678705,
+      "mean_omega3": -1.1237260488967105,
+      "rms_total_angular_speed": 24.507875550758367,
+      "max_angular_component": 42.528744287737496
+    },
+    {
+      "rod": 170,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.04696508123642098,
+      "rms_tangent_spin": 4.224859707044749,
+      "mean_omega3": -0.04664269072748717,
+      "rms_total_angular_speed": 5.854117649914208,
+      "max_angular_component": 6.103270157005629
+    },
+    {
+      "rod": 171,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.012668754886935673,
+      "rms_tangent_spin": 4.182909179740371,
+      "mean_omega3": -0.012288462345777068,
+      "rms_total_angular_speed": 5.891181404793965,
+      "max_angular_component": 6.163525334824493
+    },
+    {
+      "rod": 172,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.08268854971259067,
+      "rms_tangent_spin": 4.167489120942457,
+      "mean_omega3": -0.0822423846093445,
+      "rms_total_angular_speed": 5.937658529486291,
+      "max_angular_component": 6.416052151690831
+    },
+    {
+      "rod": 173,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.08638109804396357,
+      "rms_tangent_spin": 4.1992651074468705,
+      "mean_omega3": -0.08596787685542182,
+      "rms_total_angular_speed": 5.983586679202604,
+      "max_angular_component": 6.859236807880579
+    },
+    {
+      "rod": 174,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.0028185725919364023,
+      "rms_tangent_spin": 4.362289499178773,
+      "mean_omega3": -0.0025700224657953406,
+      "rms_total_angular_speed": 6.170699960380855,
+      "max_angular_component": 6.924754161531149
+    },
+    {
+      "rod": 175,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.03825102125176,
+      "rms_tangent_spin": 4.305850974272628,
+      "mean_omega3": -0.037985434645994645,
+      "rms_total_angular_speed": 6.134788434034203,
+      "max_angular_component": 7.7987630042841625
+    },
+    {
+      "rod": 176,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.3495066660415473,
+      "rms_tangent_spin": 4.312415273356409,
+      "mean_omega3": -0.3493204491743307,
+      "rms_total_angular_speed": 6.011853047627154,
+      "max_angular_component": 7.459260856263601
+    },
+    {
+      "rod": 177,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.2609734520459555,
+      "rms_tangent_spin": 4.699005311793797,
+      "mean_omega3": 0.2610024238138361,
+      "rms_total_angular_speed": 6.52640152070524,
+      "max_angular_component": 8.650314674628616
+    },
+    {
+      "rod": 178,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.047346308311245366,
+      "rms_tangent_spin": 6.022124166245558,
+      "mean_omega3": 0.047262649429186676,
+      "rms_total_angular_speed": 7.67140381388428,
+      "max_angular_component": 10.38899092279632
+    },
+    {
+      "rod": 179,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.06360010515045389,
+      "rms_tangent_spin": 5.57173785461939,
+      "mean_omega3": -0.06520150574876962,
+      "rms_total_angular_speed": 7.120823678391892,
+      "max_angular_component": 10.060093787875406
+    },
+    {
+      "rod": 18,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.1429399579818535,
+      "rms_tangent_spin": 1.2647253726375427,
+      "mean_omega3": -1.1344324021253316,
+      "rms_total_angular_speed": 24.241092961744737,
+      "max_angular_component": 42.71870561525526
+    },
+    {
+      "rod": 180,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.052027191212927204,
+      "rms_tangent_spin": 0.7192607226678644,
+      "mean_omega3": -0.051971570620998324,
+      "rms_total_angular_speed": 2.864607508128768,
+      "max_angular_component": 6.941144406830567
+    },
+    {
+      "rod": 181,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.3818471356174347,
+      "rms_tangent_spin": 10.071207566356515,
+      "mean_omega3": -2.389736846497261,
+      "rms_total_angular_speed": 10.568366355833035,
+      "max_angular_component": 31.46263296452766
+    },
+    {
+      "rod": 182,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.9312907199346854,
+      "rms_tangent_spin": 9.737238301010269,
+      "mean_omega3": 1.9397532640706294,
+      "rms_total_angular_speed": 10.28721700719982,
+      "max_angular_component": 28.647200896983463
+    },
+    {
+      "rod": 183,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -3.200710879417283,
+      "rms_tangent_spin": 11.350905280018255,
+      "mean_omega3": -3.193669326940941,
+      "rms_total_angular_speed": 11.803147269882183,
+      "max_angular_component": 35.33212799985028
+    },
+    {
+      "rod": 184,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.007737129196684,
+      "rms_tangent_spin": 10.49679562768458,
+      "mean_omega3": 2.0124086257469838,
+      "rms_total_angular_speed": 10.971868487740256,
+      "max_angular_component": 30.764788637061784
+    },
+    {
+      "rod": 185,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.3991897081438567,
+      "rms_tangent_spin": 9.874764220968226,
+      "mean_omega3": -2.3926509403033083,
+      "rms_total_angular_speed": 10.381136165881125,
+      "max_angular_component": 29.730980290391802
+    },
+    {
+      "rod": 186,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.992999887548848,
+      "rms_tangent_spin": 9.670875931417115,
+      "mean_omega3": 1.9824630640124843,
+      "rms_total_angular_speed": 10.186923277512575,
+      "max_angular_component": 29.548401546948888
+    },
+    {
+      "rod": 187,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.0886584810692645,
+      "rms_tangent_spin": 9.422234653941205,
+      "mean_omega3": -2.091457108174365,
+      "rms_total_angular_speed": 10.019703230685359,
+      "max_angular_component": 25.54217727984552
+    },
+    {
+      "rod": 188,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.0023209163146327,
+      "rms_tangent_spin": 9.615428380075478,
+      "mean_omega3": 2.0015795004343815,
+      "rms_total_angular_speed": 10.133797044079232,
+      "max_angular_component": 30.980796428339303
+    },
+    {
+      "rod": 189,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 4.327334157852979,
+      "rms_tangent_spin": 44.47714123886677,
+      "mean_omega3": 4.306956234733002,
+      "rms_total_angular_speed": 70.23082547775778,
+      "max_angular_component": 378.5410624324063
+    },
+    {
+      "rod": 19,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.204109319038754,
+      "rms_tangent_spin": 1.4772285511938539,
+      "mean_omega3": -1.2024438879560282,
+      "rms_total_angular_speed": 23.57917608573737,
+      "max_angular_component": 43.6875960519259
+    },
+    {
+      "rod": 190,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.3549689496308424,
+      "rms_tangent_spin": 49.37473800150668,
+      "mean_omega3": 1.3217953371060183,
+      "rms_total_angular_speed": 58.893378218002695,
+      "max_angular_component": 399.1564757044292
+    },
+    {
+      "rod": 191,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.138244918913898,
+      "rms_tangent_spin": 26.046017468399317,
+      "mean_omega3": -0.13896109624137845,
+      "rms_total_angular_speed": 60.68772900468357,
+      "max_angular_component": 540.6014216105432
+    },
+    {
+      "rod": 192,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -10.236386040546561,
+      "rms_tangent_spin": 88.47392768402287,
+      "mean_omega3": -10.258456614124837,
+      "rms_total_angular_speed": 107.84379959596914,
+      "max_angular_component": 854.6591065934773
+    },
+    {
+      "rod": 193,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.606849139210991,
+      "rms_tangent_spin": 42.84729651924312,
+      "mean_omega3": 2.607505283179884,
+      "rms_total_angular_speed": 76.45947209138463,
+      "max_angular_component": 461.42454644462873
+    },
+    {
+      "rod": 194,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 8.646447848734349,
+      "rms_tangent_spin": 62.965153418440025,
+      "mean_omega3": 8.621243038441483,
+      "rms_total_angular_speed": 72.6907947637409,
+      "max_angular_component": 541.388048984694
+    },
+    {
+      "rod": 195,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.4890637914707,
+      "rms_tangent_spin": 37.97199918351488,
+      "mean_omega3": 0.47763303189670075,
+      "rms_total_angular_speed": 63.490552324042646,
+      "max_angular_component": 418.8022843898039
+    },
+    {
+      "rod": 196,
+      "ring": false,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.8074102868972517,
+      "rms_tangent_spin": 74.2812394783528,
+      "mean_omega3": -1.7674457968914743,
+      "rms_total_angular_speed": 99.74120910866662,
+      "max_angular_component": 711.0955442248818
+    },
+    {
+      "rod": 2,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 4.039553883443243,
+      "rms_tangent_spin": 4.08484033644762,
+      "mean_omega3": 4.039724567257177,
+      "rms_total_angular_speed": 23.865886396598036,
+      "max_angular_component": 38.616492125592515
+    },
+    {
+      "rod": 20,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.6644667641381203,
+      "rms_tangent_spin": 2.7183609824405623,
+      "mean_omega3": -1.6667302402833883,
+      "rms_total_angular_speed": 22.375522520240306,
+      "max_angular_component": 45.85598348854154
+    },
+    {
+      "rod": 21,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.4375229165016272,
+      "rms_tangent_spin": 1.7994867686661784,
+      "mean_omega3": -1.4372281753825285,
+      "rms_total_angular_speed": 21.242331627154098,
+      "max_angular_component": 42.52142295942571
+    },
+    {
+      "rod": 22,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.448110167000673,
+      "rms_tangent_spin": 1.7895905237512995,
+      "mean_omega3": -1.4493790442272956,
+      "rms_total_angular_speed": 22.425267152948116,
+      "max_angular_component": 45.85626738029319
+    },
+    {
+      "rod": 23,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.8026770918539942,
+      "rms_tangent_spin": 1.1865542425217486,
+      "mean_omega3": -0.8077307883170196,
+      "rms_total_angular_speed": 24.258776046357163,
+      "max_angular_component": 42.24489835660732
+    },
+    {
+      "rod": 24,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.4308383419835544,
+      "rms_tangent_spin": 0.8650897828108728,
+      "mean_omega3": -0.43050555769576454,
+      "rms_total_angular_speed": 24.225043762412326,
+      "max_angular_component": 42.70253497950046
+    },
+    {
+      "rod": 25,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.005624794858984011,
+      "rms_tangent_spin": 1.3352944540966536,
+      "mean_omega3": 0.003897679847222407,
+      "rms_total_angular_speed": 24.202915307505805,
+      "max_angular_component": 45.17763201132341
+    },
+    {
+      "rod": 26,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.6679330037306394,
+      "rms_tangent_spin": 0.7766899350435605,
+      "mean_omega3": 0.6659908051049003,
+      "rms_total_angular_speed": 22.32561800276344,
+      "max_angular_component": 44.58510779954713
+    },
+    {
+      "rod": 27,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.0277127285495868,
+      "rms_tangent_spin": 1.0659498316862308,
+      "mean_omega3": 1.0298554387538932,
+      "rms_total_angular_speed": 21.327457854109973,
+      "max_angular_component": 45.33814989963221
+    },
+    {
+      "rod": 28,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.2202748488488204,
+      "rms_tangent_spin": 1.2792605707531606,
+      "mean_omega3": 1.2188768287710832,
+      "rms_total_angular_speed": 20.214011308355364,
+      "max_angular_component": 41.79759935783896
+    },
+    {
+      "rod": 29,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.2072631259796494,
+      "rms_tangent_spin": 1.4573883255594753,
+      "mean_omega3": 1.2057034002318747,
+      "rms_total_angular_speed": 22.0894937365661,
+      "max_angular_component": 44.33832648550067
+    },
+    {
+      "rod": 3,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 17.355493638558173,
+      "rms_tangent_spin": 17.364531242545503,
+      "mean_omega3": 17.364641567695458,
+      "rms_total_angular_speed": 25.902578957840213,
+      "max_angular_component": 37.94145503560452
+    },
+    {
+      "rod": 30,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.7437893155004456,
+      "rms_tangent_spin": 2.4329541511993003,
+      "mean_omega3": 1.751158327885238,
+      "rms_total_angular_speed": 20.846466443658073,
+      "max_angular_component": 45.82951452674673
+    },
+    {
+      "rod": 31,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.2309733676447714,
+      "rms_tangent_spin": 1.5436347894197384,
+      "mean_omega3": 1.2294410693182154,
+      "rms_total_angular_speed": 19.645325924421527,
+      "max_angular_component": 40.10466717460615
+    },
+    {
+      "rod": 32,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.8066247763223988,
+      "rms_tangent_spin": 1.9489956901825325,
+      "mean_omega3": 1.8021883632429039,
+      "rms_total_angular_speed": 21.518041107175094,
+      "max_angular_component": 45.03913075894966
+    },
+    {
+      "rod": 33,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.561956755443723,
+      "rms_tangent_spin": 0.8591342269925367,
+      "mean_omega3": 0.5593607350003139,
+      "rms_total_angular_speed": 23.48347635129418,
+      "max_angular_component": 43.453117982013595
+    },
+    {
+      "rod": 34,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.197091440705959,
+      "rms_tangent_spin": 0.28321346362861405,
+      "mean_omega3": -0.19993420708138387,
+      "rms_total_angular_speed": 20.55568932169992,
+      "max_angular_component": 45.22181544625566
+    },
+    {
+      "rod": 35,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.7179288071745693,
+      "rms_tangent_spin": 1.9900154736679672,
+      "mean_omega3": -0.7216787551437708,
+      "rms_total_angular_speed": 16.74672954549929,
+      "max_angular_component": 44.00148413879613
+    },
+    {
+      "rod": 36,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.0872964300854706,
+      "rms_tangent_spin": 2.0965689742460216,
+      "mean_omega3": -2.0878215644703086,
+      "rms_total_angular_speed": 21.440909946557266,
+      "max_angular_component": 41.34508517515711
+    },
+    {
+      "rod": 37,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.3936715960529324,
+      "rms_tangent_spin": 1.5141029053326944,
+      "mean_omega3": -1.3995218854757503,
+      "rms_total_angular_speed": 21.841973196940668,
+      "max_angular_component": 43.490625965713576
+    },
+    {
+      "rod": 38,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.0012530942605675,
+      "rms_tangent_spin": 1.1524536660018372,
+      "mean_omega3": -1.000850343406364,
+      "rms_total_angular_speed": 19.068935066065514,
+      "max_angular_component": 39.93515716560515
+    },
+    {
+      "rod": 39,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.9762637051351195,
+      "rms_tangent_spin": 2.1908888400530464,
+      "mean_omega3": -1.9847556394664019,
+      "rms_total_angular_speed": 21.53158487194923,
+      "max_angular_component": 44.07713185395793
+    },
+    {
+      "rod": 4,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -17.89299031356622,
+      "rms_tangent_spin": 17.894721203416278,
+      "mean_omega3": -17.90122618133754,
+      "rms_total_angular_speed": 28.972358266896446,
+      "max_angular_component": 42.16898102640516
+    },
+    {
+      "rod": 40,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.4574412545844747,
+      "rms_tangent_spin": 2.3622381573784987,
+      "mean_omega3": -0.4586721295236261,
+      "rms_total_angular_speed": 22.826146784353842,
+      "max_angular_component": 40.20961104939139
+    },
+    {
+      "rod": 41,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.860308871987472,
+      "rms_tangent_spin": 1.4539146869905373,
+      "mean_omega3": 0.8650070945841678,
+      "rms_total_angular_speed": 19.323152164428073,
+      "max_angular_component": 43.14586075227957
+    },
+    {
+      "rod": 42,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.5866211754284422,
+      "rms_tangent_spin": 0.8714683252078459,
+      "mean_omega3": -0.5879580182967474,
+      "rms_total_angular_speed": 20.59753840724536,
+      "max_angular_component": 38.96229588815495
+    },
+    {
+      "rod": 43,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.6296971051307437,
+      "rms_tangent_spin": 1.186887400301992,
+      "mean_omega3": 0.6323602346431956,
+      "rms_total_angular_speed": 18.118211261022427,
+      "max_angular_component": 44.09538008403838
+    },
+    {
+      "rod": 44,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.829306148344579,
+      "rms_tangent_spin": 2.891971298440704,
+      "mean_omega3": 2.8295496081730263,
+      "rms_total_angular_speed": 20.794545139633172,
+      "max_angular_component": 40.963692414115584
+    },
+    {
+      "rod": 45,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.5134571125727039,
+      "rms_tangent_spin": 1.588909833200335,
+      "mean_omega3": 1.5149826595140239,
+      "rms_total_angular_speed": 19.061885432195215,
+      "max_angular_component": 39.48561500543158
+    },
+    {
+      "rod": 46,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.142327015288528,
+      "rms_tangent_spin": 2.1952023412369095,
+      "mean_omega3": 2.140807932242093,
+      "rms_total_angular_speed": 19.93068353722002,
+      "max_angular_component": 40.3551599796403
+    },
+    {
+      "rod": 47,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.3182542261751427,
+      "rms_tangent_spin": 1.394144517918148,
+      "mean_omega3": 1.3237111046246104,
+      "rms_total_angular_speed": 19.98609676710092,
+      "max_angular_component": 41.14319234520816
+    },
+    {
+      "rod": 48,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.4857275044859422,
+      "rms_tangent_spin": 1.6849430177673066,
+      "mean_omega3": -1.4842931645450956,
+      "rms_total_angular_speed": 22.206432877701836,
+      "max_angular_component": 37.25991327647888
+    },
+    {
+      "rod": 49,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.8033111674749762,
+      "rms_tangent_spin": 2.2939100165591086,
+      "mean_omega3": -1.8028605904579849,
+      "rms_total_angular_speed": 22.25504454668962,
+      "max_angular_component": 38.24474607337362
+    },
+    {
+      "rod": 5,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -8.360053453238496,
+      "rms_tangent_spin": 9.547814662109975,
+      "mean_omega3": -8.363405977677942,
+      "rms_total_angular_speed": 25.521654691311504,
+      "max_angular_component": 41.73078347818535
+    },
+    {
+      "rod": 50,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.6079866084573218,
+      "rms_tangent_spin": 2.9780253305112265,
+      "mean_omega3": -2.6085891632047824,
+      "rms_total_angular_speed": 17.38118115195348,
+      "max_angular_component": 37.63439655472664
+    },
+    {
+      "rod": 51,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.9622491512044438,
+      "rms_tangent_spin": 2.160328964278324,
+      "mean_omega3": -1.9642374471626554,
+      "rms_total_angular_speed": 17.49116411493393,
+      "max_angular_component": 39.85136822947038
+    },
+    {
+      "rod": 52,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.16787593657769,
+      "rms_tangent_spin": 2.1780736962098355,
+      "mean_omega3": -1.1707178747704305,
+      "rms_total_angular_speed": 18.139351918331293,
+      "max_angular_component": 40.13144528309743
+    },
+    {
+      "rod": 53,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.7405408034625658,
+      "rms_tangent_spin": 3.4889549381456217,
+      "mean_omega3": -1.7446443302228858,
+      "rms_total_angular_speed": 19.106773999820582,
+      "max_angular_component": 36.51568736853038
+    },
+    {
+      "rod": 54,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.7918365886943957,
+      "rms_tangent_spin": 2.584852670469366,
+      "mean_omega3": 1.7895461331604914,
+      "rms_total_angular_speed": 21.751180233638575,
+      "max_angular_component": 36.89010555919362
+    },
+    {
+      "rod": 55,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.7114150368072714,
+      "rms_tangent_spin": 2.1494424464558883,
+      "mean_omega3": -0.7153371689979349,
+      "rms_total_angular_speed": 19.50952870325971,
+      "max_angular_component": 39.06401068642157
+    },
+    {
+      "rod": 56,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.5174248394700529,
+      "rms_tangent_spin": 1.5040069404192657,
+      "mean_omega3": -0.5227242733776217,
+      "rms_total_angular_speed": 20.15454778383173,
+      "max_angular_component": 37.960256877867444
+    },
+    {
+      "rod": 57,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 3.050768902880654,
+      "rms_tangent_spin": 3.349171214630574,
+      "mean_omega3": 3.059568485373677,
+      "rms_total_angular_speed": 20.18343198641973,
+      "max_angular_component": 35.38426121712161
+    },
+    {
+      "rod": 58,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -33.9034634193355,
+      "rms_tangent_spin": 33.98804508525682,
+      "mean_omega3": -33.916642065611335,
+      "rms_total_angular_speed": 39.87169217243838,
+      "max_angular_component": 38.400817872261285
+    },
+    {
+      "rod": 59,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 4.853745476495786,
+      "rms_tangent_spin": 4.9570255434233905,
+      "mean_omega3": 4.855522143999418,
+      "rms_total_angular_speed": 20.55882555238057,
+      "max_angular_component": 37.28900892310993
+    },
+    {
+      "rod": 6,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -12.115391424822198,
+      "rms_tangent_spin": 12.334444968022805,
+      "mean_omega3": -12.120590861193914,
+      "rms_total_angular_speed": 25.864737817047736,
+      "max_angular_component": 43.49744566546486
+    },
+    {
+      "rod": 60,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 5.7871812400342915,
+      "rms_tangent_spin": 5.996257832599469,
+      "mean_omega3": 5.785155306640564,
+      "rms_total_angular_speed": 21.277457143679822,
+      "max_angular_component": 40.17772958962381
+    },
+    {
+      "rod": 61,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 5.425161076162264,
+      "rms_tangent_spin": 5.573740604778656,
+      "mean_omega3": 5.41556640039532,
+      "rms_total_angular_speed": 20.095293435230076,
+      "max_angular_component": 42.01193620210703
+    },
+    {
+      "rod": 62,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 6.425819616244729,
+      "rms_tangent_spin": 6.54675259127116,
+      "mean_omega3": 6.433790676081668,
+      "rms_total_angular_speed": 24.14342040631989,
+      "max_angular_component": 48.698077801947626
+    },
+    {
+      "rod": 63,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -73.58702627086147,
+      "rms_tangent_spin": 73.70229951110345,
+      "mean_omega3": -73.5862511367098,
+      "rms_total_angular_speed": 73.75038090131946,
+      "max_angular_component": 80.18630453296574
+    },
+    {
+      "rod": 64,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -66.77313014381592,
+      "rms_tangent_spin": 66.81022517765206,
+      "mean_omega3": -66.77193155124463,
+      "rms_total_angular_speed": 66.82525007797376,
+      "max_angular_component": 70.68589754271375
+    },
+    {
+      "rod": 65,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 8.044002048009805,
+      "rms_tangent_spin": 8.092848413033382,
+      "mean_omega3": 8.044610582881441,
+      "rms_total_angular_speed": 8.227790035170012,
+      "max_angular_component": 10.158763765203283
+    },
+    {
+      "rod": 66,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 7.657325173093656,
+      "rms_tangent_spin": 7.695961750543516,
+      "mean_omega3": 7.657679838057686,
+      "rms_total_angular_speed": 7.8646892429161905,
+      "max_angular_component": 9.184640791912951
+    },
+    {
+      "rod": 67,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 6.7461701735740665,
+      "rms_tangent_spin": 6.791444299568872,
+      "mean_omega3": 6.747195167012999,
+      "rms_total_angular_speed": 7.056171346822519,
+      "max_angular_component": 8.200495376222953
+    },
+    {
+      "rod": 68,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 3.1357455371626015,
+      "rms_tangent_spin": 3.2273117680246086,
+      "mean_omega3": 3.1361116550351382,
+      "rms_total_angular_speed": 3.5261297293334777,
+      "max_angular_component": 4.2926941835995045
+    },
+    {
+      "rod": 69,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 3.3889784925588757,
+      "rms_tangent_spin": 3.479763800808799,
+      "mean_omega3": 3.3891109977312417,
+      "rms_total_angular_speed": 3.930897119806027,
+      "max_angular_component": 5.160698188921275
+    },
+    {
+      "rod": 7,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -19.293237078097206,
+      "rms_tangent_spin": 22.45891810994068,
+      "mean_omega3": -19.303319718182635,
+      "rms_total_angular_speed": 28.6766021993371,
+      "max_angular_component": 36.842508907473395
+    },
+    {
+      "rod": 70,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.6926195832567767,
+      "rms_tangent_spin": 1.8817179477325994,
+      "mean_omega3": 1.6922649375413727,
+      "rms_total_angular_speed": 2.982365496609111,
+      "max_angular_component": 5.170910645684566
+    },
+    {
+      "rod": 71,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.28108114124294936,
+      "rms_tangent_spin": 0.6495784835530665,
+      "mean_omega3": 0.28083484430615924,
+      "rms_total_angular_speed": 2.0004683781987196,
+      "max_angular_component": 4.036039890778058
+    },
+    {
+      "rod": 72,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.42550258534186175,
+      "rms_tangent_spin": 0.6897776414510222,
+      "mean_omega3": -0.4255846503292278,
+      "rms_total_angular_speed": 1.8653424945393644,
+      "max_angular_component": 3.312876315092976
+    },
+    {
+      "rod": 73,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.6850674784983558,
+      "rms_tangent_spin": 1.123256796840909,
+      "mean_omega3": -0.6851576523256215,
+      "rms_total_angular_speed": 2.0996270157170196,
+      "max_angular_component": 2.802346306228876
+    },
+    {
+      "rod": 74,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.4288626854565698,
+      "rms_tangent_spin": 1.5391127124515624,
+      "mean_omega3": 1.4289298054075972,
+      "rms_total_angular_speed": 2.582864762830448,
+      "max_angular_component": 4.236529856176518
+    },
+    {
+      "rod": 75,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.186592455417909,
+      "rms_tangent_spin": 2.432529154564832,
+      "mean_omega3": 2.186077822890822,
+      "rms_total_angular_speed": 3.5737802365330507,
+      "max_angular_component": 6.16512369332134
+    },
+    {
+      "rod": 76,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.401130579523986,
+      "rms_tangent_spin": 1.5724415953105617,
+      "mean_omega3": 1.401268854366559,
+      "rms_total_angular_speed": 2.658772867283332,
+      "max_angular_component": 3.7793700982457334
+    },
+    {
+      "rod": 77,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.41188131581999665,
+      "rms_tangent_spin": 1.0153738883036516,
+      "mean_omega3": 0.4121829363140139,
+      "rms_total_angular_speed": 1.9997599311436411,
+      "max_angular_component": 4.498130710367579
+    },
+    {
+      "rod": 78,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -1.5444320279943693,
+      "rms_tangent_spin": 1.9127162819536452,
+      "mean_omega3": -1.5438738629756767,
+      "rms_total_angular_speed": 3.8371809919432898,
+      "max_angular_component": 5.882272277758814
+    },
+    {
+      "rod": 79,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.364034420157382,
+      "rms_tangent_spin": 2.4250556247080786,
+      "mean_omega3": -2.3637589944457877,
+      "rms_total_angular_speed": 3.577128037408675,
+      "max_angular_component": 4.94939311421149
+    },
+    {
+      "rod": 8,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 22.090855656225482,
+      "rms_tangent_spin": 23.021974023023127,
+      "mean_omega3": 22.109388440985164,
+      "rms_total_angular_speed": 28.767697006498384,
+      "max_angular_component": 46.917528986098034
+    },
+    {
+      "rod": 80,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.3682962746013184,
+      "rms_tangent_spin": 1.3606171809868028,
+      "mean_omega3": -0.36703637680735063,
+      "rms_total_angular_speed": 5.04320941110567,
+      "max_angular_component": 8.680020370569299
+    },
+    {
+      "rod": 81,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.6563174561674963,
+      "rms_tangent_spin": 1.3070437778574202,
+      "mean_omega3": -0.6560260328326516,
+      "rms_total_angular_speed": 3.177512262627994,
+      "max_angular_component": 6.857523655561766
+    },
+    {
+      "rod": 82,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.6732966624278619,
+      "rms_tangent_spin": 1.4550370513432331,
+      "mean_omega3": 0.6741512064939679,
+      "rms_total_angular_speed": 5.279532194159544,
+      "max_angular_component": 8.715787068911222
+    },
+    {
+      "rod": 83,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.5103924680341967,
+      "rms_tangent_spin": 1.4028623660989343,
+      "mean_omega3": -0.5088438948929255,
+      "rms_total_angular_speed": 6.6238971757770395,
+      "max_angular_component": 14.891966778920668
+    },
+    {
+      "rod": 84,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.035535361871008,
+      "rms_tangent_spin": 2.913554768218823,
+      "mean_omega3": -2.0339839142911793,
+      "rms_total_angular_speed": 6.108977413379267,
+      "max_angular_component": 8.930061837572534
+    },
+    {
+      "rod": 85,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.7238264281856479,
+      "rms_tangent_spin": 3.053611394883446,
+      "mean_omega3": -0.7225819486496322,
+      "rms_total_angular_speed": 6.164316624813894,
+      "max_angular_component": 12.803342619266166
+    },
+    {
+      "rod": 86,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.6633625609262974,
+      "rms_tangent_spin": 2.1139305303751463,
+      "mean_omega3": 1.6644712288152868,
+      "rms_total_angular_speed": 5.63185342805671,
+      "max_angular_component": 11.867665686147053
+    },
+    {
+      "rod": 87,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.4266223236539535,
+      "rms_tangent_spin": 3.004128648830953,
+      "mean_omega3": 2.4293468067645763,
+      "rms_total_angular_speed": 8.785777472882879,
+      "max_angular_component": 23.743325438659106
+    },
+    {
+      "rod": 88,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.2795980586965753,
+      "rms_tangent_spin": 3.1667849323606676,
+      "mean_omega3": 0.28416727648223467,
+      "rms_total_angular_speed": 8.259968003158974,
+      "max_angular_component": 15.008490693932647
+    },
+    {
+      "rod": 89,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.5274207821067232,
+      "rms_tangent_spin": 2.0035972555874952,
+      "mean_omega3": 1.5291513443884481,
+      "rms_total_angular_speed": 8.273052694174591,
+      "max_angular_component": 14.648704695656082
+    },
+    {
+      "rod": 9,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 10.107447014514687,
+      "rms_tangent_spin": 11.099055327425129,
+      "mean_omega3": 10.113792901014843,
+      "rms_total_angular_speed": 26.19886096404111,
+      "max_angular_component": 44.447213022204224
+    },
+    {
+      "rod": 90,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 2.0871670591343023,
+      "rms_tangent_spin": 3.012572957746135,
+      "mean_omega3": 2.093518925955954,
+      "rms_total_angular_speed": 13.151901351152091,
+      "max_angular_component": 21.649390791223915
+    },
+    {
+      "rod": 91,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.0117385743643632,
+      "rms_tangent_spin": 2.262431657107822,
+      "mean_omega3": 1.0245931952288736,
+      "rms_total_angular_speed": 15.836736612612654,
+      "max_angular_component": 27.43130654152325
+    },
+    {
+      "rod": 92,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 1.0511757576440108,
+      "rms_tangent_spin": 2.8219209974231303,
+      "mean_omega3": 1.0684182911234796,
+      "rms_total_angular_speed": 19.1547457484366,
+      "max_angular_component": 29.56225574283714
+    },
+    {
+      "rod": 93,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.15608562282617805,
+      "rms_tangent_spin": 2.909094658056506,
+      "mean_omega3": 0.1786776616269518,
+      "rms_total_angular_speed": 24.528769877104754,
+      "max_angular_component": 52.575233274419155
+    },
+    {
+      "rod": 94,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.46187982636220093,
+      "rms_tangent_spin": 0.9348977274676661,
+      "mean_omega3": 0.4800602889421571,
+      "rms_total_angular_speed": 17.703863445588564,
+      "max_angular_component": 26.088599136016345
+    },
+    {
+      "rod": 95,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.5385526759444822,
+      "rms_tangent_spin": 1.692377409991236,
+      "mean_omega3": -0.4648457622065859,
+      "rms_total_angular_speed": 36.047379048899984,
+      "max_angular_component": 55.0402379507657
+    },
+    {
+      "rod": 96,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -0.4259911117554121,
+      "rms_tangent_spin": 1.6309317873903877,
+      "mean_omega3": -0.36101794691526456,
+      "rms_total_angular_speed": 33.3604477731841,
+      "max_angular_component": 64.77543535640092
+    },
+    {
+      "rod": 97,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -2.2457413339548102,
+      "rms_tangent_spin": 3.0847345154506676,
+      "mean_omega3": -2.167395912670752,
+      "rms_total_angular_speed": 31.720614796318948,
+      "max_angular_component": 57.17495956110248
+    },
+    {
+      "rod": 98,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.24890566320230775,
+      "rms_tangent_spin": 4.213689642286565,
+      "mean_omega3": 0.24915586700346565,
+      "rms_total_angular_speed": 27.67411753671678,
+      "max_angular_component": 60.46486626797115
+    },
+    {
+      "rod": 99,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 0.14652416423825634,
+      "rms_tangent_spin": 1.8138262294465994,
+      "mean_omega3": 0.26925196199678003,
+      "rms_total_angular_speed": 28.407602352628576,
+      "max_angular_component": 56.28969031547319
+    }
+  ],
+  "largest_abs_mean_tangent_spin": 73.58702627086147,
+  "largest_rms_tangent_spin": 88.47392768402287,
+  "top_mean_spin": [
+    {
+      "rod": 63,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -73.58702627086147,
+      "rms_tangent_spin": 73.70229951110345,
+      "mean_omega3": -73.5862511367098,
+      "rms_total_angular_speed": 73.75038090131946,
+      "max_angular_component": 80.18630453296574
+    },
+    {
+      "rod": 64,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -66.77313014381592,
+      "rms_tangent_spin": 66.81022517765206,
+      "mean_omega3": -66.77193155124463,
+      "rms_total_angular_speed": 66.82525007797376,
+      "max_angular_component": 70.68589754271375
+    },
+    {
+      "rod": 58,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -33.9034634193355,
+      "rms_tangent_spin": 33.98804508525682,
+      "mean_omega3": -33.916642065611335,
+      "rms_total_angular_speed": 39.87169217243838,
+      "max_angular_component": 38.400817872261285
+    },
+    {
+      "rod": 8,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 22.090855656225482,
+      "rms_tangent_spin": 23.021974023023127,
+      "mean_omega3": 22.109388440985164,
+      "rms_total_angular_speed": 28.767697006498384,
+      "max_angular_component": 46.917528986098034
+    },
+    {
+      "rod": 10,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 21.371405530030735,
+      "rms_tangent_spin": 41.5634181132803,
+      "mean_omega3": 21.390436955597465,
+      "rms_total_angular_speed": 49.19569489231002,
+      "max_angular_component": 73.39670880943059
+    },
+    {
+      "rod": 7,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -19.293237078097206,
+      "rms_tangent_spin": 22.45891810994068,
+      "mean_omega3": -19.303319718182635,
+      "rms_total_angular_speed": 28.6766021993371,
+      "max_angular_component": 36.842508907473395
+    },
+    {
+      "rod": 1,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -18.63383474166116,
+      "rms_tangent_spin": 18.637751532509398,
+      "mean_omega3": -18.63147965271883,
+      "rms_total_angular_speed": 27.477123600330316,
+      "max_angular_component": 40.74081688084514
+    },
+    {
+      "rod": 4,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -17.89299031356622,
+      "rms_tangent_spin": 17.894721203416278,
+      "mean_omega3": -17.90122618133754,
+      "rms_total_angular_speed": 28.972358266896446,
+      "max_angular_component": 42.16898102640516
+    },
+    {
+      "rod": 3,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": 17.355493638558173,
+      "rms_tangent_spin": 17.364531242545503,
+      "mean_omega3": 17.364641567695458,
+      "rms_total_angular_speed": 25.902578957840213,
+      "max_angular_component": 37.94145503560452
+    },
+    {
+      "rod": 12,
+      "ring": true,
+      "time": 3.800009999940724,
+      "mean_tangent_spin": -16.85567157787575,
+      "rms_tangent_spin": 16.858703850231482,
+      "mean_omega3": -16.86612305246607,
+      "rms_total_angular_speed": 27.40943219991644,
+      "max_angular_component": 42.43270327019472
+    }
+  ],
+  "scope": "Endpoint centerline tangents reconstructed from positions. Includes ring, straight and helical rods. Local spin is distinct from whole-arm rigid rotation or transverse bending motion."
+}

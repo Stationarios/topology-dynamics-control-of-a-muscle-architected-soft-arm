@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "time": 3.6400099999467814,
+  "elapsed_seconds": 150.91179439998814,
+  "numeric_fields_finite": 9456,
+  "rings": [
+    {
+      "ring": 1,
+      "initial_mean_spin": -1182.8519289598164,
+      "final_mean_spin": -365.90208996270206,
+      "absolute_mean_reduction_fraction": 0.6906611208010869,
+      "final_max_omega_component": 383.3069579071029,
+      "stretch_range": [
+        0.9796629046347681,
+        1.0096149640215202
+      ]
+    },
+    {
+      "ring": 63,
+      "initial_mean_spin": -2565.2570806939775,
+      "final_mean_spin": -697.9523377793,
+      "absolute_mean_reduction_fraction": 0.7279210949140102,
+      "final_max_omega_component": 976.8385298135206,
+      "stretch_range": [
+        0.9590325135064891,
+        1.0272937646372424
+      ]
+    },
+    {
+      "ring": 64,
+      "initial_mean_spin": -2422.072453428987,
+      "final_mean_spin": -789.6465450344706,
+      "absolute_mean_reduction_fraction": 0.6739789745279714,
+      "final_max_omega_component": 861.2402091491132,
+      "stretch_range": [
+        0.9590638362745756,
+        1.0269572851554405
+      ]
+    },
+    {
+      "ring": 98,
+      "initial_mean_spin": -4.132080842545896,
+      "final_mean_spin": 0.04733547427503328,
+      "absolute_mean_reduction_fraction": 0.988544397827931,
+      "final_max_omega_component": 21.919451462988143,
+      "stretch_range": [
+        0.9441298326185055,
+        1.0269277427034558
+      ]
+    }
+  ],
+  "centerline_callback_comparison": {
+    "new_time": 3.631889999947089,
+    "control_time": 3.631889999947089,
+    "rms_distance_mm": 0.0042491539636865545,
+    "tip_distance_mm": 0.005023020454707959
+  }
+}

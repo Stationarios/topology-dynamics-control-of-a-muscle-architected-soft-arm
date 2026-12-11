@@ -62,3 +62,8 @@ Run `run_local_weakness.py` to dispatch independent proximal/distal treatments a
 ## Club-load control
 
 `run_half_load.py` dispatches normal/proximal/distal activation runs with a 0.9 g club load. The isolated environment copy preserves stalk mass,geometry,and the original 39.8593 mm club length. Results and comparison definitions are in [half-load experiment log](../../reports/squid_half_load.md). `compare_half_load.py` compares these three runs with their existing 1.8 g counterparts. A feature-level force/impulse ledger supplements the standard observations.
+
+
+## Activation dose and spatial allocation
+
+`run_activation_profiles.py` runs five original-load (1.8 g) profiles, at most two concurrently, then exports comparison plots, sampled curves and pressure-force work. `--smoke` checks each profile with three steps. `compute_activation_profiles.py --profile PROFILE --output RUN` runs one profile. Profiles `proximal75` and `distal75` set the corresponding 19-ring block to 75% and keep the remaining rings at 100%. `uniform75` sets all rings to 75%. `favor_proximal` and `favor_distal` use 75% in the middle 58 rings and 100%/50% or 50%/100% in the 19-ring end blocks. The last three profiles each sum to 72 activation-amplitude units. Original physics, activation timing and numerical updates are retained. Snapshots are saved at 40 ms, 60 ms and completion. Logs and batch progress are in `reproduction/logs/squid_tentacle/activation-profiles-batch.json`.

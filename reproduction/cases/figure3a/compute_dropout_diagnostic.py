@@ -80,14 +80,18 @@ def main():
     parser.add_argument('--smoke-steps', type=int, default=0)
     parser.add_argument('--half-step', action='store_true', help='Continue at 5e-6 s from 3.6 s; retain original filter cadence')
     parser.add_argument('--gyro-midpoint', action='store_true', help='Use midpoint gyroscopic kick from the original 3.6 s checkpoint')
+    parser.add_argument('--geometry-reaction',action='store_true',help='Apply ring orientation reaction as a nodal force couple')
+    parser.add_argument('--step-divisor',type=int,choices=[1,2,4,8],default=1,help='Refinement with the source filter count retained per physical time')
     parser.add_argument('--stop-time',type=float,default=3.81)
     args = parser.parse_args()
     output = args.output.resolve()
     output.mkdir(parents=True, exist_ok=False)
     restart = ROOT / 'reproduction/runs/figure3a/wave-dropout-01/checkpoints/checkpoint-step-0050000/restart'
-    if args.half_step or args.gyro_midpoint:
+    divisor=2 if args.half_step else args.step_divisor
+    if args.half_step and args.step_divisor!=1:parser.error('Use either --half-step or --step-divisor')
+    if args.half_step or args.gyro_midpoint or args.geometry_reaction or divisor!=1:
         restart = ROOT / 'reproduction/runs/figure3a/dropout-diagnostic-01/checkpoints/step-0010000/restart'
-    assert not (args.half_step and args.gyro_midpoint), 'Run step-size and algorithm changes separately'
+    if divisor!=1 and args.gyro_midpoint and not args.geometry_reaction:parser.error('Combined refinement and gyro midpoint is reserved for the geometry-reaction validation')
     metadata = dict(status='initializing', restart=str(restart), stop_time=args.stop_time,
                     runner_sha256=hashlib.sha256(Path(__file__).read_bytes()).hexdigest(),
                     restart_policy='Restore arrays; synchronize periodic ghosts only; no extra rate filtering',
@@ -106,8 +110,8 @@ def main():
     os.chdir(ROOT / 'Cases/Figure3a/Transport')
     from Cases.Figure3a.Transport.set_environment import Environment
     env = Environment(2., **PARAMETERS)
-    if args.half_step:
-        env.time_step = 5e-6
+    if divisor!=1:
+        env.time_step = 1e-5/divisor
         env.total_steps = int(round(env.final_time / env.time_step / env.learning_step))
         env.step_skip = int(1. / (env.rendering_fps * env.time_step))
     env.reset()
@@ -120,6 +124,11 @@ def main():
         from angular_midpoint import install as install_midpoint
         metadata['angular_update']=install_midpoint(env)
         metadata['angular_update_sha256']=hashlib.sha256((Path(__file__).parent/'local_weakness/angular_midpoint.py').read_bytes()).hexdigest()
+    if args.geometry_reaction:
+        sys.path.insert(0,str(Path(__file__).parent/'connection_experiment'))
+        from geometry_reaction import install as install_reaction
+        metadata['connection_reaction']=install_reaction(env)
+        metadata['connection_reaction_sha256']=hashlib.sha256((Path(__file__).parent/'connection_experiment/geometry_reaction.py').read_bytes()).hexdigest()
     monitor = Monitor(env, output, smoke=bool(args.smoke_steps))
     if args.gyro_midpoint:
         # Retain dense phase tracing around the known failure; scan sparsely later.
@@ -129,7 +138,7 @@ def main():
                 original_scan(stage,time,force=force)
         monitor.scan=window_scan
         metadata['trace_policy']='Dense original phase policy through 3.85 s; full-rod stage scans every 1000 steps thereafter'
-    if args.half_step:
+    if divisor!=1:
         # Filters are discrete smoothing operators, not dt-scaled viscous terms.
         # Apply once per original 1e-5 s interval to preserve application count.
         filter_count = 0
@@ -137,17 +146,20 @@ def main():
             if type(constraint).__name__ in ('DampingFilterBC', 'DampingFilterBCRingRod'):
                 original = constraint.constrain_rates
                 def matched_rates(system, time, original=original):
-                    if monitor.step % 2 == 0:
+                    if monitor.step % divisor == 0:
                         return original(system, time)
                 constraint.constrain_rates = matched_rates
                 filter_count += 1
-        metadata.update(filter_policy='Original order-5 filter once per two half steps; original physical-time application count',
+        metadata.update(filter_policy=f'Original order-5 filter once per {divisor} refined steps; original physical-time application count',step_divisor=divisor,
                         matched_filter_constraints=filter_count,
-                        comparison='Half step with matched filter cadence; different within-interval splitting')
+                        comparison='Time-step refinement with matched filter cadence; different within-interval splitting')
     monitor.install()
     (output / 'checkpoints').mkdir()
-    milestones = deque(v for v in [3.6,3.7,3.75,3.78,3.8,3.85,4.,4.5,5.] if t<v<=args.stop_time)
-    limit = args.smoke_steps or int(np.ceil((args.stop_time - t) / env.time_step))
+    milestones = deque(v for v in [3.6,3.64,3.7,3.75,3.78,3.8,3.85,4.,4.5,5.] if t<v<=args.stop_time)
+    aligned_steps={v:int(np.ceil((v-float(t))/1e-5))*divisor for v in milestones}
+    limit = args.smoke_steps or int(np.ceil((args.stop_time - t)/1e-5))*divisor
+    metadata['checkpoint_alignment']='Milestones and stop use integer multiples of the original-step grid; refined checkpoints are after the same filter application'
+    write()
     last_checkpoint=time.perf_counter()
     metadata['status'] = 'integrating'
     write()
@@ -159,15 +171,19 @@ def main():
             if done:
                 monitor.scan('source_stop', t, force=True)
                 raise RuntimeError('Source stop without monitored nonfinite')
-            if (milestones and t >= milestones[0]) or step + 1 == limit or time.perf_counter()-last_checkpoint>=1800:
+            due=bool(milestones and step+1>=aligned_steps[milestones[0]])
+            if due or step + 1 == limit or time.perf_counter()-last_checkpoint>=1800:
                 monitor.scan('before_checkpoint',t,force=True)
                 destination = output / 'checkpoints' / f'step-{step+1:07d}'
                 destination.mkdir()
                 env.save_state(str(destination / 'restart'), t, verbose=False)
                 (destination / 'metadata.json').write_text(json.dumps(dict(time=float(t), valid_at_save=True)))
-                if milestones and t >= milestones[0]:
+                if due:
                     milestones.popleft()
                 last_checkpoint=time.perf_counter()
+            if step % 100 == 0 and args.geometry_reaction:
+                record=dict(time=float(t),step=step+1,rings={str(i):dict(mean_omega3=float(env.rod_list[i].omega_collection[2].mean()),max_omega=float(abs(env.rod_list[i].omega_collection).max()),max_transverse=float(np.linalg.norm(env.rod_list[i].omega_collection[:2],axis=0).max())) for i in [1,63,64,97,98,99]})
+                with (output/'rotation_summary.jsonl').open('a',encoding='utf-8') as stream:stream.write(json.dumps(record)+'\n')
             if step % 1000 == 0:
                 metadata.update(reached_time=float(t), completed_steps=step+1,
                                 elapsed_seconds=time.perf_counter()-started)

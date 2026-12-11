@@ -67,6 +67,9 @@ Stage-diagnostic-01 stopped as designed at 4.181530 s on rod195 directors,one st
 
 ## Current diagnostic status
 
-All simulation launches listed above have ended. The Figure3a zero-wave half-step continuation completed to 3.810005 s; the original-step gyroscopic-midpoint continuation completed to 5.000010 s. Post-processing shows suppressed transverse instability but persistent axial spin in the midpoint run. No additional simulation is queued by this audit.
+All simulation launches listed above have ended. The Figure3a zero-wave half-step continuation completed to 3.810005 s; the original-step gyroscopic-midpoint continuation completed to 5.000010 s. Post-processing shows suppressed transverse instability but persistent axial spin in the midpoint run. The subsequent geometry-reaction continuation is listed below.
 
 [Axial-spin investigation](reports/axial_origin.md) localizes the sustained connection torque. [Completed-case screening](reports/completed_rotation.md) checks thirteen original completed branches without advancing any simulation; squid's older callbacks do not store rotational energy. [Logs](logs/README.md) are grouped by case, including the historical scheduling records.
+
+
+Figure3a connection-reaction experiment: the four-node geometric reaction passed algebraic checks and a 40 ms complete-model test with reduced pre-existing spin. The full 3.6-5 s continuation and three time-step controls completed. The source-driven high-spin plateau is removed; quantitative whole-trajectory convergence is not established. [Validation results](reports/geometry_reaction_validation.md). [Experiment record](reports/figure3a_connection_reaction.md).

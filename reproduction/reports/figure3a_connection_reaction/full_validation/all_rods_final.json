@@ -1,0 +1,3328 @@
+{
+  "state": "D:\\octopus_sim\\topology-dynamics-control-of-a-muscle-architected-soft-arm\\reproduction\\runs\\figure3a\\dropout-geometry-reaction-01\\checkpoints\\step-0140000\\restart",
+  "rods": [
+    {
+      "rod": 0,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0,
+      "rms_tangent_spin": 0.0,
+      "mean_omega3": 0.0,
+      "rms_total_angular_speed": 0.0,
+      "max_angular_component": 0.0,
+      "min_director_tangent_cosine": 0.9999999999999998,
+      "cached_material_stretch_range": [
+        1.0,
+        1.0
+      ],
+      "max_shear_strain": 0.0
+    },
+    {
+      "rod": 1,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.011393223646147674,
+      "rms_tangent_spin": 0.039703673978149244,
+      "mean_omega3": -0.0005396198597858882,
+      "rms_total_angular_speed": 20.1995782557134,
+      "max_angular_component": 40.886511294454806,
+      "min_director_tangent_cosine": 0.998894207392119,
+      "cached_material_stretch_range": [
+        0.9795291209385414,
+        1.00800699922068
+      ],
+      "max_shear_strain": 0.04699451026823028
+    },
+    {
+      "rod": 10,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0013446938555505329,
+      "rms_tangent_spin": 0.07179680118755803,
+      "mean_omega3": 0.002099282464785887,
+      "rms_total_angular_speed": 23.98570370284481,
+      "max_angular_component": 45.73793663848714,
+      "min_director_tangent_cosine": 0.9988327894548477,
+      "cached_material_stretch_range": [
+        0.978695314958952,
+        1.0255963615534673
+      ],
+      "max_shear_strain": 0.048597450566382226
+    },
+    {
+      "rod": 100,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.06754010570269661,
+      "rms_tangent_spin": 1.201440349452997,
+      "mean_omega3": -0.0007319582706310168,
+      "rms_total_angular_speed": 34.97224198648609,
+      "max_angular_component": 78.7247526679858,
+      "min_director_tangent_cosine": 0.9973971254778964,
+      "cached_material_stretch_range": [
+        0.9261332481131942,
+        0.943262923160384
+      ],
+      "max_shear_strain": 0.06836804273556919
+    },
+    {
+      "rod": 101,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.040670679054011595,
+      "rms_tangent_spin": 1.5636124856568545,
+      "mean_omega3": -0.0032965675314404865,
+      "rms_total_angular_speed": 42.99154681466459,
+      "max_angular_component": 102.49275357345834,
+      "min_director_tangent_cosine": 0.9976888464461231,
+      "cached_material_stretch_range": [
+        0.921716644367739,
+        0.9412350133386778
+      ],
+      "max_shear_strain": 0.0636606266330096
+    },
+    {
+      "rod": 102,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.043423318792068,
+      "rms_tangent_spin": 1.4298331019190098,
+      "mean_omega3": 0.008474690175268052,
+      "rms_total_angular_speed": 31.86235345722431,
+      "max_angular_component": 73.57343926917662,
+      "min_director_tangent_cosine": 0.9976566623068315,
+      "cached_material_stretch_range": [
+        0.9217467909196011,
+        0.9419656165634257
+      ],
+      "max_shear_strain": 0.06363401524237397
+    },
+    {
+      "rod": 103,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.06803465637390645,
+      "rms_tangent_spin": 1.9345339023956782,
+      "mean_omega3": 0.011202219209482145,
+      "rms_total_angular_speed": 40.11288515441296,
+      "max_angular_component": 82.1327282408313,
+      "min_director_tangent_cosine": 0.9977157610202124,
+      "cached_material_stretch_range": [
+        0.924751801440192,
+        0.9408202545561759
+      ],
+      "max_shear_strain": 0.06357772553507608
+    },
+    {
+      "rod": 104,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.041970424640837445,
+      "rms_tangent_spin": 1.651263836925939,
+      "mean_omega3": 0.0018722081722492012,
+      "rms_total_angular_speed": 43.991383204118875,
+      "max_angular_component": 95.25266138600317,
+      "min_director_tangent_cosine": 0.9972092628949466,
+      "cached_material_stretch_range": [
+        0.923700642003293,
+        0.9424974101275986
+      ],
+      "max_shear_strain": 0.07040505887570643
+    },
+    {
+      "rod": 105,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.06219355936844036,
+      "rms_tangent_spin": 2.0265320606651906,
+      "mean_omega3": -0.00014736937561012908,
+      "rms_total_angular_speed": 46.812197913246095,
+      "max_angular_component": 143.26804169705582,
+      "min_director_tangent_cosine": 0.9969417769904227,
+      "cached_material_stretch_range": [
+        0.9243092655159629,
+        0.9428543536154336
+      ],
+      "max_shear_strain": 0.07356975437291312
+    },
+    {
+      "rod": 106,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.15527241480162227,
+      "rms_tangent_spin": 2.833230804264342,
+      "mean_omega3": 0.0008998760985037879,
+      "rms_total_angular_speed": 44.15253578845958,
+      "max_angular_component": 106.65959819565344,
+      "min_director_tangent_cosine": 0.997257940321193,
+      "cached_material_stretch_range": [
+        0.9210882968356077,
+        0.9468542629898523
+      ],
+      "max_shear_strain": 0.0698588060416976
+    },
+    {
+      "rod": 107,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0010304292885634947,
+      "rms_tangent_spin": 2.0282472417671498,
+      "mean_omega3": -0.002047980176287223,
+      "rms_total_angular_speed": 44.435502703218425,
+      "max_angular_component": 102.17188948770237,
+      "min_director_tangent_cosine": 0.9972155798910746,
+      "cached_material_stretch_range": [
+        0.9225951319772703,
+        0.9448150697499365
+      ],
+      "max_shear_strain": 0.07039840055724421
+    },
+    {
+      "rod": 108,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.1456609726160337,
+      "rms_tangent_spin": 1.844605211549927,
+      "mean_omega3": 0.009652428360388843,
+      "rms_total_angular_speed": 39.2182141713507,
+      "max_angular_component": 75.22515123935824,
+      "min_director_tangent_cosine": 0.9977409655683133,
+      "cached_material_stretch_range": [
+        0.924684173812974,
+        0.9410902792230941
+      ],
+      "max_shear_strain": 0.0628222579262806
+    },
+    {
+      "rod": 109,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.044197367318650295,
+      "rms_tangent_spin": 4.102599101388784,
+      "mean_omega3": 0.0504082619008507,
+      "rms_total_angular_speed": 48.790156022967125,
+      "max_angular_component": 123.53905848778571,
+      "min_director_tangent_cosine": 0.9970536413743267,
+      "cached_material_stretch_range": [
+        0.9191358013410807,
+        0.940087065351948
+      ],
+      "max_shear_strain": 0.072314538572749
+    },
+    {
+      "rod": 11,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.007949327771670539,
+      "rms_tangent_spin": 0.02890317577400992,
+      "mean_omega3": 0.00810699684348633,
+      "rms_total_angular_speed": 21.4072020403235,
+      "max_angular_component": 44.92665207699967,
+      "min_director_tangent_cosine": 0.9986659982963569,
+      "cached_material_stretch_range": [
+        0.9840961868594492,
+        1.0085909925387164
+      ],
+      "max_shear_strain": 0.05185278560081199
+    },
+    {
+      "rod": 110,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.08801050184560158,
+      "rms_tangent_spin": 2.761854717090889,
+      "mean_omega3": 0.02355977887179126,
+      "rms_total_angular_speed": 59.25460937279391,
+      "max_angular_component": 129.01574731748477,
+      "min_director_tangent_cosine": 0.9968636989468372,
+      "cached_material_stretch_range": [
+        0.9139636583103571,
+        0.9426448624188534
+      ],
+      "max_shear_strain": 0.0734060105562785
+    },
+    {
+      "rod": 111,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.04515520146714884,
+      "rms_tangent_spin": 3.7792514171325764,
+      "mean_omega3": -0.006695402923029193,
+      "rms_total_angular_speed": 60.89995445860476,
+      "max_angular_component": 151.20352994982306,
+      "min_director_tangent_cosine": 0.9971338118355124,
+      "cached_material_stretch_range": [
+        0.9114325355492838,
+        0.9358120610282242
+      ],
+      "max_shear_strain": 0.07029354118377298
+    },
+    {
+      "rod": 112,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0313421722175633,
+      "rms_tangent_spin": 7.297889011638082,
+      "mean_omega3": 0.022440573979642407,
+      "rms_total_angular_speed": 66.36695036138325,
+      "max_angular_component": 129.28472796351141,
+      "min_director_tangent_cosine": 0.9974067803366434,
+      "cached_material_stretch_range": [
+        0.9098336856746918,
+        0.9317794216599684
+      ],
+      "max_shear_strain": 0.06680885602497222
+    },
+    {
+      "rod": 113,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.05193739911453852,
+      "rms_tangent_spin": 6.973277936125076,
+      "mean_omega3": 0.07267623112640456,
+      "rms_total_angular_speed": 64.10730042176371,
+      "max_angular_component": 139.948613086691,
+      "min_director_tangent_cosine": 0.9971166710882798,
+      "cached_material_stretch_range": [
+        0.9045975954202481,
+        0.927779570586566
+      ],
+      "max_shear_strain": 0.06949275783611716
+    },
+    {
+      "rod": 114,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.13647048045147708,
+      "rms_tangent_spin": 3.208730007448325,
+      "mean_omega3": -0.04209344645456481,
+      "rms_total_angular_speed": 63.95537295616326,
+      "max_angular_component": 135.5579649831519,
+      "min_director_tangent_cosine": 0.9973772425402259,
+      "cached_material_stretch_range": [
+        0.9019385132493208,
+        0.9263472581782872
+      ],
+      "max_shear_strain": 0.06676354779602921
+    },
+    {
+      "rod": 115,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.058109059858539557,
+      "rms_tangent_spin": 2.5662411519053494,
+      "mean_omega3": 0.006264136336971582,
+      "rms_total_angular_speed": 54.31001248496545,
+      "max_angular_component": 103.71429874290715,
+      "min_director_tangent_cosine": 0.9971135095424081,
+      "cached_material_stretch_range": [
+        0.8973289363258515,
+        0.918370208096298
+      ],
+      "max_shear_strain": 0.06884640832416741
+    },
+    {
+      "rod": 116,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.13869697722632326,
+      "rms_tangent_spin": 3.8920430729399134,
+      "mean_omega3": 0.04241283682956389,
+      "rms_total_angular_speed": 83.45304044880197,
+      "max_angular_component": 196.37500556287787,
+      "min_director_tangent_cosine": 0.9971240059704601,
+      "cached_material_stretch_range": [
+        0.8897716097662793,
+        0.9160319494656312
+      ],
+      "max_shear_strain": 0.06816164681292021
+    },
+    {
+      "rod": 117,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.08334917335466097,
+      "rms_tangent_spin": 4.459131284963133,
+      "mean_omega3": 0.013308638718465637,
+      "rms_total_angular_speed": 69.29985834688625,
+      "max_angular_component": 136.26349752463213,
+      "min_director_tangent_cosine": 0.9970154898032203,
+      "cached_material_stretch_range": [
+        0.8906938914274074,
+        0.9091007807512651
+      ],
+      "max_shear_strain": 0.06975868223680932
+    },
+    {
+      "rod": 118,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.06281312535072985,
+      "rms_tangent_spin": 7.873159490888954,
+      "mean_omega3": -0.02331897244848129,
+      "rms_total_angular_speed": 67.10689712111964,
+      "max_angular_component": 130.33861261983188,
+      "min_director_tangent_cosine": 0.9967308596260016,
+      "cached_material_stretch_range": [
+        0.8837587230341591,
+        0.9091131297322479
+      ],
+      "max_shear_strain": 0.07255041899211294
+    },
+    {
+      "rod": 119,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.07630530173843861,
+      "rms_tangent_spin": 4.934363825945267,
+      "mean_omega3": 0.032965057017989664,
+      "rms_total_angular_speed": 86.57503815820081,
+      "max_angular_component": 191.55676708686744,
+      "min_director_tangent_cosine": 0.9970867271653918,
+      "cached_material_stretch_range": [
+        0.8796737801969727,
+        0.9057930837458078
+      ],
+      "max_shear_strain": 0.06801082083905745
+    },
+    {
+      "rod": 12,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.004698540817886698,
+      "rms_tangent_spin": 0.051219093723185824,
+      "mean_omega3": 0.005916250670652826,
+      "rms_total_angular_speed": 21.712244302973726,
+      "max_angular_component": 43.39189158686724,
+      "min_director_tangent_cosine": 0.9988189794978443,
+      "cached_material_stretch_range": [
+        0.98227643094927,
+        1.0103737463470657
+      ],
+      "max_shear_strain": 0.04922758908152274
+    },
+    {
+      "rod": 120,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.07022926226393,
+      "rms_tangent_spin": 3.567808615974145,
+      "mean_omega3": -0.04692600006254084,
+      "rms_total_angular_speed": 70.0054372057479,
+      "max_angular_component": 180.19720084111967,
+      "min_director_tangent_cosine": 0.9975360715418996,
+      "cached_material_stretch_range": [
+        0.8762801722233775,
+        0.8984818769092364
+      ],
+      "max_shear_strain": 0.06331748087043364
+    },
+    {
+      "rod": 121,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.13195828406065555,
+      "rms_tangent_spin": 4.492206335875154,
+      "mean_omega3": 0.03188930315318048,
+      "rms_total_angular_speed": 100.79737378979132,
+      "max_angular_component": 218.28798567315192,
+      "min_director_tangent_cosine": 0.9971915630125472,
+      "cached_material_stretch_range": [
+        0.8717757340657145,
+        0.8990172850870485
+      ],
+      "max_shear_strain": 0.06673403733866264
+    },
+    {
+      "rod": 122,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.04073798736192025,
+      "rms_tangent_spin": 3.8281818091778197,
+      "mean_omega3": -0.0027035850150189944,
+      "rms_total_angular_speed": 98.04163814114914,
+      "max_angular_component": 216.42788868923384,
+      "min_director_tangent_cosine": 0.9973106251794986,
+      "cached_material_stretch_range": [
+        0.869721630794475,
+        0.8959218034430272
+      ],
+      "max_shear_strain": 0.06428746800680314
+    },
+    {
+      "rod": 123,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.04788184148527312,
+      "rms_tangent_spin": 2.5903712726564785,
+      "mean_omega3": -0.012124733561887946,
+      "rms_total_angular_speed": 103.03436100761004,
+      "max_angular_component": 200.78035530261832,
+      "min_director_tangent_cosine": 0.9971099862562269,
+      "cached_material_stretch_range": [
+        0.8640886521664337,
+        0.8931821050954397
+      ],
+      "max_shear_strain": 0.0666386231571642
+    },
+    {
+      "rod": 124,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.04007211194869118,
+      "rms_tangent_spin": 4.886566180748633,
+      "mean_omega3": -0.0068036102736435565,
+      "rms_total_angular_speed": 74.10868070659265,
+      "max_angular_component": 157.7399518184106,
+      "min_director_tangent_cosine": 0.9970544000440329,
+      "cached_material_stretch_range": [
+        0.8645744787106547,
+        0.8880242496546339
+      ],
+      "max_shear_strain": 0.06700455281095252
+    },
+    {
+      "rod": 125,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.018680259358835393,
+      "rms_tangent_spin": 3.088680527092154,
+      "mean_omega3": -0.02712747271583682,
+      "rms_total_angular_speed": 98.79010098568533,
+      "max_angular_component": 218.63030967537668,
+      "min_director_tangent_cosine": 0.9970611052746465,
+      "cached_material_stretch_range": [
+        0.8615308787762286,
+        0.8857870508204464
+      ],
+      "max_shear_strain": 0.06809044712033567
+    },
+    {
+      "rod": 126,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.09321039139718854,
+      "rms_tangent_spin": 2.3516629787122034,
+      "mean_omega3": 0.0034744094744213693,
+      "rms_total_angular_speed": 107.65392293855076,
+      "max_angular_component": 234.04272803795024,
+      "min_director_tangent_cosine": 0.9969993014800826,
+      "cached_material_stretch_range": [
+        0.8598400114585321,
+        0.8827565280811024
+      ],
+      "max_shear_strain": 0.06727921306428689
+    },
+    {
+      "rod": 127,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.009392113621157171,
+      "rms_tangent_spin": 3.0667807215534695,
+      "mean_omega3": 0.018148859487366487,
+      "rms_total_angular_speed": 67.40445029254748,
+      "max_angular_component": 152.09067241398552,
+      "min_director_tangent_cosine": 0.9973691655329441,
+      "cached_material_stretch_range": [
+        0.8577129051703891,
+        0.8782869858155611
+      ],
+      "max_shear_strain": 0.06379878887853273
+    },
+    {
+      "rod": 128,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.00957720454937716,
+      "rms_tangent_spin": 2.852736001273637,
+      "mean_omega3": 0.02295341580214507,
+      "rms_total_angular_speed": 71.70818327875158,
+      "max_angular_component": 153.45951744094108,
+      "min_director_tangent_cosine": 0.9968906709949944,
+      "cached_material_stretch_range": [
+        0.8541770761497927,
+        0.8736577913444147
+      ],
+      "max_shear_strain": 0.06830182460826875
+    },
+    {
+      "rod": 129,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.05854664349311263,
+      "rms_tangent_spin": 2.2304326526475813,
+      "mean_omega3": 0.0034599337821934056,
+      "rms_total_angular_speed": 90.21878619276721,
+      "max_angular_component": 192.6605536358407,
+      "min_director_tangent_cosine": 0.9969829069472176,
+      "cached_material_stretch_range": [
+        0.8526297135984614,
+        0.8734206426545581
+      ],
+      "max_shear_strain": 0.0676711160607509
+    },
+    {
+      "rod": 13,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.012544671557401826,
+      "rms_tangent_spin": 0.05512343905063319,
+      "mean_omega3": 0.006435495728173271,
+      "rms_total_angular_speed": 23.793408213665092,
+      "max_angular_component": 43.78971586568049,
+      "min_director_tangent_cosine": 0.9988033839292075,
+      "cached_material_stretch_range": [
+        0.9817345027260843,
+        1.0091813991915664
+      ],
+      "max_shear_strain": 0.049145928805642156
+    },
+    {
+      "rod": 130,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.04903020028663163,
+      "rms_tangent_spin": 2.838682137562305,
+      "mean_omega3": 0.0004951659876162751,
+      "rms_total_angular_speed": 80.44484462711232,
+      "max_angular_component": 169.94722624538014,
+      "min_director_tangent_cosine": 0.9972557713597886,
+      "cached_material_stretch_range": [
+        0.8517007873967807,
+        0.8733057568591214
+      ],
+      "max_shear_strain": 0.06404952957650571
+    },
+    {
+      "rod": 131,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.02934594599295668,
+      "rms_tangent_spin": 2.920160316022757,
+      "mean_omega3": -0.006121934725211986,
+      "rms_total_angular_speed": 101.60664285919229,
+      "max_angular_component": 213.23024056701865,
+      "min_director_tangent_cosine": 0.9967214968256022,
+      "cached_material_stretch_range": [
+        0.8446433955929313,
+        0.8700564764733764
+      ],
+      "max_shear_strain": 0.07032325285971064
+    },
+    {
+      "rod": 132,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.02134175485263614,
+      "rms_tangent_spin": 2.0613934786796873,
+      "mean_omega3": -0.010010153092163021,
+      "rms_total_angular_speed": 95.32738445769995,
+      "max_angular_component": 202.12609156780252,
+      "min_director_tangent_cosine": 0.9971656006677404,
+      "cached_material_stretch_range": [
+        0.8461193642623799,
+        0.8699965437734153
+      ],
+      "max_shear_strain": 0.06398004186655018
+    },
+    {
+      "rod": 133,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.01805897318742211,
+      "rms_tangent_spin": 3.547411122509432,
+      "mean_omega3": 0.017172131019028303,
+      "rms_total_angular_speed": 93.33496327386781,
+      "max_angular_component": 184.5071115290572,
+      "min_director_tangent_cosine": 0.9972045341482315,
+      "cached_material_stretch_range": [
+        0.8424717890490168,
+        0.8669706567368044
+      ],
+      "max_shear_strain": 0.06497702904758675
+    },
+    {
+      "rod": 134,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.006652475131677371,
+      "rms_tangent_spin": 2.7301778689444793,
+      "mean_omega3": 0.003325592658138221,
+      "rms_total_angular_speed": 111.46819199358671,
+      "max_angular_component": 230.26232053637676,
+      "min_director_tangent_cosine": 0.996848164357637,
+      "cached_material_stretch_range": [
+        0.8400013049576689,
+        0.8652427603107744
+      ],
+      "max_shear_strain": 0.06672312056408387
+    },
+    {
+      "rod": 135,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.10808011945792936,
+      "rms_tangent_spin": 3.2039779415968526,
+      "mean_omega3": 0.026730883719201737,
+      "rms_total_angular_speed": 89.6729081793907,
+      "max_angular_component": 187.86423602078597,
+      "min_director_tangent_cosine": 0.9965523839799175,
+      "cached_material_stretch_range": [
+        0.8356995558518717,
+        0.8675106421654111
+      ],
+      "max_shear_strain": 0.06932775358682554
+    },
+    {
+      "rod": 136,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.014881294533991252,
+      "rms_tangent_spin": 4.303190182467471,
+      "mean_omega3": 0.0048516046619726085,
+      "rms_total_angular_speed": 93.68885723835707,
+      "max_angular_component": 226.718862004684,
+      "min_director_tangent_cosine": 0.9959236668918333,
+      "cached_material_stretch_range": [
+        0.832462893644765,
+        0.8622085783255451
+      ],
+      "max_shear_strain": 0.07728668689925433
+    },
+    {
+      "rod": 137,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.07525912073047217,
+      "rms_tangent_spin": 4.119907110109383,
+      "mean_omega3": 0.044797502545307746,
+      "rms_total_angular_speed": 53.9408907686005,
+      "max_angular_component": 130.0498666672945,
+      "min_director_tangent_cosine": 0.9973546540541562,
+      "cached_material_stretch_range": [
+        0.8374438802452798,
+        0.8621962259285003
+      ],
+      "max_shear_strain": 0.061372048809728526
+    },
+    {
+      "rod": 138,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.22295693658697022,
+      "rms_tangent_spin": 4.56960698558593,
+      "mean_omega3": 0.053066256887002616,
+      "rms_total_angular_speed": 111.738006671568,
+      "max_angular_component": 246.04983471075093,
+      "min_director_tangent_cosine": 0.9968904051620243,
+      "cached_material_stretch_range": [
+        0.8277607309431622,
+        0.8653680416515855
+      ],
+      "max_shear_strain": 0.06717908855525724
+    },
+    {
+      "rod": 139,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.24234459983923812,
+      "rms_tangent_spin": 5.489327967382293,
+      "mean_omega3": 0.06636071680460409,
+      "rms_total_angular_speed": 115.78445473195119,
+      "max_angular_component": 241.54253901611838,
+      "min_director_tangent_cosine": 0.9965604699843553,
+      "cached_material_stretch_range": [
+        0.821683166621629,
+        0.8671445488538173
+      ],
+      "max_shear_strain": 0.0703265993751371
+    },
+    {
+      "rod": 14,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.007976515035739016,
+      "rms_tangent_spin": 0.025172182323431647,
+      "mean_omega3": 0.008490470124621782,
+      "rms_total_angular_speed": 24.869110827723617,
+      "max_angular_component": 43.515737451181764,
+      "min_director_tangent_cosine": 0.9986930948077755,
+      "cached_material_stretch_range": [
+        0.9818183525427225,
+        1.0054935475940636
+      ],
+      "max_shear_strain": 0.05127804486613685
+    },
+    {
+      "rod": 140,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.19330644941935224,
+      "rms_tangent_spin": 4.58883505633723,
+      "mean_omega3": -0.009680365536310197,
+      "rms_total_angular_speed": 70.82272320178932,
+      "max_angular_component": 157.85446992033016,
+      "min_director_tangent_cosine": 0.9973561906732229,
+      "cached_material_stretch_range": [
+        0.8264477873938126,
+        0.8586662338265566
+      ],
+      "max_shear_strain": 0.06164153704117041
+    },
+    {
+      "rod": 141,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.047133996335665326,
+      "rms_tangent_spin": 4.844924875532046,
+      "mean_omega3": 0.0641059331950905,
+      "rms_total_angular_speed": 121.12449287864243,
+      "max_angular_component": 245.09857331473646,
+      "min_director_tangent_cosine": 0.9969308681646233,
+      "cached_material_stretch_range": [
+        0.8251953913945719,
+        0.8605789661192148
+      ],
+      "max_shear_strain": 0.06510575994443012
+    },
+    {
+      "rod": 142,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.01686479889534389,
+      "rms_tangent_spin": 5.229594070953508,
+      "mean_omega3": 0.023728628113574922,
+      "rms_total_angular_speed": 57.35006835566742,
+      "max_angular_component": 133.27119801644545,
+      "min_director_tangent_cosine": 0.9974600354306886,
+      "cached_material_stretch_range": [
+        0.825410872945558,
+        0.8523235648387911
+      ],
+      "max_shear_strain": 0.05988465665031736
+    },
+    {
+      "rod": 143,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.3170272870047529,
+      "rms_tangent_spin": 7.1155103049015445,
+      "mean_omega3": 0.03974185884601154,
+      "rms_total_angular_speed": 81.63576839275196,
+      "max_angular_component": 196.56364957172713,
+      "min_director_tangent_cosine": 0.9971972950855781,
+      "cached_material_stretch_range": [
+        0.8174226364160224,
+        0.8516875434153233
+      ],
+      "max_shear_strain": 0.06285502813270756
+    },
+    {
+      "rod": 144,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.21082630539097505,
+      "rms_tangent_spin": 7.660963663635003,
+      "mean_omega3": 0.07064672714159634,
+      "rms_total_angular_speed": 102.38937279798378,
+      "max_angular_component": 261.3834500287666,
+      "min_director_tangent_cosine": 0.9966649419100634,
+      "cached_material_stretch_range": [
+        0.8090166681524391,
+        0.8555202259316627
+      ],
+      "max_shear_strain": 0.06645871534558516
+    },
+    {
+      "rod": 145,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.13998212062996895,
+      "rms_tangent_spin": 4.309450777924441,
+      "mean_omega3": 0.03753437905382269,
+      "rms_total_angular_speed": 66.94513317433326,
+      "max_angular_component": 136.8779375890136,
+      "min_director_tangent_cosine": 0.9961219650666413,
+      "cached_material_stretch_range": [
+        0.811123693943093,
+        0.8484249996603165
+      ],
+      "max_shear_strain": 0.07347299688713131
+    },
+    {
+      "rod": 146,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0399663496602356,
+      "rms_tangent_spin": 10.6556526468122,
+      "mean_omega3": -0.051396459985722134,
+      "rms_total_angular_speed": 95.29372785815715,
+      "max_angular_component": 228.8913720840436,
+      "min_director_tangent_cosine": 0.996251589807315,
+      "cached_material_stretch_range": [
+        0.8164212229376322,
+        0.8449252949902263
+      ],
+      "max_shear_strain": 0.07198742484396409
+    },
+    {
+      "rod": 147,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.1735723186622254,
+      "rms_tangent_spin": 5.746202121030099,
+      "mean_omega3": -0.11816250660287438,
+      "rms_total_angular_speed": 106.42823528489389,
+      "max_angular_component": 224.50793200498003,
+      "min_director_tangent_cosine": 0.9969586616871233,
+      "cached_material_stretch_range": [
+        0.8131033508896871,
+        0.850399493760345
+      ],
+      "max_shear_strain": 0.06366157534977634
+    },
+    {
+      "rod": 148,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.35405850657179305,
+      "rms_tangent_spin": 10.448660684327752,
+      "mean_omega3": -0.09140835399629381,
+      "rms_total_angular_speed": 148.70514105623778,
+      "max_angular_component": 277.86380715105906,
+      "min_director_tangent_cosine": 0.9959408132969316,
+      "cached_material_stretch_range": [
+        0.8062889575991831,
+        0.8624239571260014
+      ],
+      "max_shear_strain": 0.07461049066919698
+    },
+    {
+      "rod": 149,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.8886712107818575,
+      "rms_tangent_spin": 10.128083768129704,
+      "mean_omega3": -0.08906467207515548,
+      "rms_total_angular_speed": 150.60438241931817,
+      "max_angular_component": 340.3950976538325,
+      "min_director_tangent_cosine": 0.995211723694775,
+      "cached_material_stretch_range": [
+        0.8233871270224687,
+        0.8725106268500831
+      ],
+      "max_shear_strain": 0.08309227598630023
+    },
+    {
+      "rod": 15,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0030891153278389412,
+      "rms_tangent_spin": 0.03514607324287752,
+      "mean_omega3": 0.0034350009725877596,
+      "rms_total_angular_speed": 22.288705202374036,
+      "max_angular_component": 45.41029545374734,
+      "min_director_tangent_cosine": 0.998801236226809,
+      "cached_material_stretch_range": [
+        0.9785092572993341,
+        1.0049358232001737
+      ],
+      "max_shear_strain": 0.04906178044656754
+    },
+    {
+      "rod": 150,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.34507775230667265,
+      "rms_tangent_spin": 3.6292338097221433,
+      "mean_omega3": -0.13377443672943445,
+      "rms_total_angular_speed": 26.750977208760556,
+      "max_angular_component": 74.95593849330383,
+      "min_director_tangent_cosine": 0.9985340181674249,
+      "cached_material_stretch_range": [
+        0.8576476188398104,
+        0.888659220223448
+      ],
+      "max_shear_strain": 0.04706473397347043
+    },
+    {
+      "rod": 151,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.12530766244565966,
+      "rms_tangent_spin": 9.07225362765879,
+      "mean_omega3": -0.06982260222873116,
+      "rms_total_angular_speed": 18.80214291798704,
+      "max_angular_component": 38.69540864085162,
+      "min_director_tangent_cosine": 0.99845014090824,
+      "cached_material_stretch_range": [
+        0.873764057465621,
+        0.9035984443497416
+      ],
+      "max_shear_strain": 0.049580213039460544
+    },
+    {
+      "rod": 152,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.07943481059407916,
+      "rms_tangent_spin": 7.3623120735381455,
+      "mean_omega3": 0.006926117965803158,
+      "rms_total_angular_speed": 48.6646656491867,
+      "max_angular_component": 112.31563526865314,
+      "min_director_tangent_cosine": 0.9983258240184822,
+      "cached_material_stretch_range": [
+        0.8747661700151166,
+        0.9166531397143678
+      ],
+      "max_shear_strain": 0.05146175923025222
+    },
+    {
+      "rod": 153,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.24452603498724876,
+      "rms_tangent_spin": 8.102640068329373,
+      "mean_omega3": 0.234957082488288,
+      "rms_total_angular_speed": 90.49962297657498,
+      "max_angular_component": 210.22926543060262,
+      "min_director_tangent_cosine": 0.9976942554013818,
+      "cached_material_stretch_range": [
+        0.8721532033720036,
+        0.916107772301773
+      ],
+      "max_shear_strain": 0.05946900213279272
+    },
+    {
+      "rod": 154,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.24537079873932582,
+      "rms_tangent_spin": 12.172480795670934,
+      "mean_omega3": -0.18286346924040905,
+      "rms_total_angular_speed": 160.98772996998304,
+      "max_angular_component": 303.79015935311145,
+      "min_director_tangent_cosine": 0.997831662258641,
+      "cached_material_stretch_range": [
+        0.8729023446174077,
+        0.9042485033446832
+      ],
+      "max_shear_strain": 0.05887549129720276
+    },
+    {
+      "rod": 155,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.525288569402395,
+      "rms_tangent_spin": 9.936177108107026,
+      "mean_omega3": -0.11742059483097193,
+      "rms_total_angular_speed": 130.79503696388758,
+      "max_angular_component": 254.54038891895817,
+      "min_director_tangent_cosine": 0.9974722395868151,
+      "cached_material_stretch_range": [
+        0.8703765510953241,
+        0.907516945456144
+      ],
+      "max_shear_strain": 0.06306483125523964
+    },
+    {
+      "rod": 156,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.3147773170777402,
+      "rms_tangent_spin": 13.021003936014335,
+      "mean_omega3": -0.24357146730494747,
+      "rms_total_angular_speed": 177.85780684249795,
+      "max_angular_component": 347.6429339023254,
+      "min_director_tangent_cosine": 0.9981357577412796,
+      "cached_material_stretch_range": [
+        0.868182797611114,
+        0.9106526183762991
+      ],
+      "max_shear_strain": 0.05611825254134353
+    },
+    {
+      "rod": 157,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.36032871596035465,
+      "rms_tangent_spin": 11.465083294787288,
+      "mean_omega3": -0.46230116804641386,
+      "rms_total_angular_speed": 224.5467373328256,
+      "max_angular_component": 354.10275326773115,
+      "min_director_tangent_cosine": 0.9976028873845839,
+      "cached_material_stretch_range": [
+        0.8704669651757261,
+        0.9057251943081446
+      ],
+      "max_shear_strain": 0.06045967381796915
+    },
+    {
+      "rod": 158,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.1351953400360614,
+      "rms_tangent_spin": 15.56614989405476,
+      "mean_omega3": -0.1256932404382205,
+      "rms_total_angular_speed": 152.88996505419098,
+      "max_angular_component": 300.15580638647896,
+      "min_director_tangent_cosine": 0.9966888335091009,
+      "cached_material_stretch_range": [
+        0.863750481903214,
+        0.8990387225900608
+      ],
+      "max_shear_strain": 0.07176483309897033
+    },
+    {
+      "rod": 159,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.2129350094352908,
+      "rms_tangent_spin": 22.488993380649305,
+      "mean_omega3": -0.2228911739883536,
+      "rms_total_angular_speed": 176.5163904522486,
+      "max_angular_component": 347.1120343411631,
+      "min_director_tangent_cosine": 0.9965817648878122,
+      "cached_material_stretch_range": [
+        0.8524156678560716,
+        0.9043306556061661
+      ],
+      "max_shear_strain": 0.07287869995704278
+    },
+    {
+      "rod": 16,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.008941604488133335,
+      "rms_tangent_spin": 0.03218151119288732,
+      "mean_omega3": 0.009360983348064978,
+      "rms_total_angular_speed": 23.5336333719268,
+      "max_angular_component": 43.483909035395484,
+      "min_director_tangent_cosine": 0.9986806271990893,
+      "cached_material_stretch_range": [
+        0.9786755421008695,
+        1.005747060845918
+      ],
+      "max_shear_strain": 0.05138206134474772
+    },
+    {
+      "rod": 160,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.05991910442510573,
+      "rms_tangent_spin": 10.745912797657542,
+      "mean_omega3": -0.33250626582760745,
+      "rms_total_angular_speed": 235.55640331822815,
+      "max_angular_component": 553.105985426695,
+      "min_director_tangent_cosine": 0.9966638705481582,
+      "cached_material_stretch_range": [
+        0.8545235527965517,
+        0.8939494184333292
+      ],
+      "max_shear_strain": 0.07146986244061107
+    },
+    {
+      "rod": 161,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.5746081922285201,
+      "rms_tangent_spin": 13.845699454152573,
+      "mean_omega3": 0.43217747654759026,
+      "rms_total_angular_speed": 140.4582735756889,
+      "max_angular_component": 322.21361801456396,
+      "min_director_tangent_cosine": 0.9980870323402127,
+      "cached_material_stretch_range": [
+        0.8574098499918125,
+        0.8947318484059638
+      ],
+      "max_shear_strain": 0.05330622116374508
+    },
+    {
+      "rod": 162,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.2765405617651341,
+      "rms_tangent_spin": 12.9537563065379,
+      "mean_omega3": 0.07457651353385727,
+      "rms_total_angular_speed": 272.8520516225442,
+      "max_angular_component": 466.0557292568912,
+      "min_director_tangent_cosine": 0.9977530969209646,
+      "cached_material_stretch_range": [
+        0.8512810037704429,
+        0.8904092004424388
+      ],
+      "max_shear_strain": 0.05785065849334423
+    },
+    {
+      "rod": 163,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.3892796403630146,
+      "rms_tangent_spin": 13.087662975866387,
+      "mean_omega3": 0.2761368367499428,
+      "rms_total_angular_speed": 237.58414275875697,
+      "max_angular_component": 532.2126993305926,
+      "min_director_tangent_cosine": 0.9972082607994553,
+      "cached_material_stretch_range": [
+        0.8558833769058618,
+        0.8979810834452427
+      ],
+      "max_shear_strain": 0.06671595032973804
+    },
+    {
+      "rod": 164,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.07243147426222407,
+      "rms_tangent_spin": 9.86922655909376,
+      "mean_omega3": 0.01905467976649895,
+      "rms_total_angular_speed": 251.76789489306776,
+      "max_angular_component": 498.61226816693966,
+      "min_director_tangent_cosine": 0.9977825694052427,
+      "cached_material_stretch_range": [
+        0.8481454026041246,
+        0.8894907246428926
+      ],
+      "max_shear_strain": 0.05767169089963447
+    },
+    {
+      "rod": 165,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.3740535467630416,
+      "rms_tangent_spin": 14.016356620885112,
+      "mean_omega3": -0.3838137309956643,
+      "rms_total_angular_speed": 219.8223958247396,
+      "max_angular_component": 406.326700191871,
+      "min_director_tangent_cosine": 0.9972805308743503,
+      "cached_material_stretch_range": [
+        0.8448630894648733,
+        0.9019975238917238
+      ],
+      "max_shear_strain": 0.06546614319119515
+    },
+    {
+      "rod": 166,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.7845935958137118,
+      "rms_tangent_spin": 19.67657790709141,
+      "mean_omega3": 1.077136063419038,
+      "rms_total_angular_speed": 298.19752240106357,
+      "max_angular_component": 599.5508024886202,
+      "min_director_tangent_cosine": 0.9965463900212922,
+      "cached_material_stretch_range": [
+        0.8406480242187563,
+        0.8915964503219737
+      ],
+      "max_shear_strain": 0.07177414642367051
+    },
+    {
+      "rod": 167,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.5474397559346578,
+      "rms_tangent_spin": 15.25584074064845,
+      "mean_omega3": 1.0717291519586039,
+      "rms_total_angular_speed": 304.3320307328991,
+      "max_angular_component": 544.6694313865221,
+      "min_director_tangent_cosine": 0.9965164013612792,
+      "cached_material_stretch_range": [
+        0.8389480918913806,
+        0.8907980318805754
+      ],
+      "max_shear_strain": 0.07510975381105542
+    },
+    {
+      "rod": 168,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.3884945642459098,
+      "rms_tangent_spin": 18.289542521847974,
+      "mean_omega3": -0.5518918092085066,
+      "rms_total_angular_speed": 160.20915195143402,
+      "max_angular_component": 309.3728702179445,
+      "min_director_tangent_cosine": 0.9979390429245228,
+      "cached_material_stretch_range": [
+        0.8334609733969436,
+        0.8847745156560056
+      ],
+      "max_shear_strain": 0.05608323781571568
+    },
+    {
+      "rod": 169,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.9398336319778476,
+      "rms_tangent_spin": 16.929804932823927,
+      "mean_omega3": -1.081064104180426,
+      "rms_total_angular_speed": 283.36965820610686,
+      "max_angular_component": 617.5545529757399,
+      "min_director_tangent_cosine": 0.9975777166440354,
+      "cached_material_stretch_range": [
+        0.8308468347227786,
+        0.8839448456391545
+      ],
+      "max_shear_strain": 0.06270757282223446
+    },
+    {
+      "rod": 17,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0016645956172678695,
+      "rms_tangent_spin": 0.04532006312851608,
+      "mean_omega3": 0.005953435526393716,
+      "rms_total_angular_speed": 24.46845338703184,
+      "max_angular_component": 43.074690533397664,
+      "min_director_tangent_cosine": 0.9987858334898367,
+      "cached_material_stretch_range": [
+        0.9732645480270983,
+        1.005557599795075
+      ],
+      "max_shear_strain": 0.04939931356078277
+    },
+    {
+      "rod": 170,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.1354599669397139,
+      "rms_tangent_spin": 12.747251641027956,
+      "mean_omega3": -0.08720420593624034,
+      "rms_total_angular_speed": 353.5012685500379,
+      "max_angular_component": 810.9599347537583,
+      "min_director_tangent_cosine": 0.9984187426779534,
+      "cached_material_stretch_range": [
+        0.8167533762357932,
+        0.8637418725875787
+      ],
+      "max_shear_strain": 0.04909410288986775
+    },
+    {
+      "rod": 171,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.04092340464493027,
+      "rms_tangent_spin": 7.963209909911472,
+      "mean_omega3": -0.059653215233282174,
+      "rms_total_angular_speed": 144.64259895900025,
+      "max_angular_component": 282.264956121877,
+      "min_director_tangent_cosine": 0.9991343199541854,
+      "cached_material_stretch_range": [
+        0.8621134379014411,
+        0.8900015167945498
+      ],
+      "max_shear_strain": 0.03558655841375802
+    },
+    {
+      "rod": 172,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.06748725622560751,
+      "rms_tangent_spin": 7.9313304681348455,
+      "mean_omega3": 0.05063678867994152,
+      "rms_total_angular_speed": 55.80838402869591,
+      "max_angular_component": 147.53842039956825,
+      "min_director_tangent_cosine": 0.9994974609500917,
+      "cached_material_stretch_range": [
+        0.8855587832924703,
+        0.9059603587595549
+      ],
+      "max_shear_strain": 0.028892274367341493
+    },
+    {
+      "rod": 173,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.1041633199872912,
+      "rms_tangent_spin": 7.631958076492584,
+      "mean_omega3": -0.14562334389278622,
+      "rms_total_angular_speed": 83.82133347224669,
+      "max_angular_component": 188.2143925247896,
+      "min_director_tangent_cosine": 0.9993000834704003,
+      "cached_material_stretch_range": [
+        0.8849460286257015,
+        0.8989691983575174
+      ],
+      "max_shear_strain": 0.0334331015808285
+    },
+    {
+      "rod": 174,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.032807900212862506,
+      "rms_tangent_spin": 5.217593300236589,
+      "mean_omega3": -0.008078368870383735,
+      "rms_total_angular_speed": 75.86121622449973,
+      "max_angular_component": 155.97953798846316,
+      "min_director_tangent_cosine": 0.9992740458271501,
+      "cached_material_stretch_range": [
+        0.8846182034633784,
+        0.910135993158173
+      ],
+      "max_shear_strain": 0.03385080776566787
+    },
+    {
+      "rod": 175,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.1796246330090919,
+      "rms_tangent_spin": 4.8267804203370845,
+      "mean_omega3": 0.1716872236892301,
+      "rms_total_angular_speed": 66.22965012774746,
+      "max_angular_component": 153.8825125339821,
+      "min_director_tangent_cosine": 0.9992896523081318,
+      "cached_material_stretch_range": [
+        0.8743532627596885,
+        0.9035353699858705
+      ],
+      "max_shear_strain": 0.03434097326729206
+    },
+    {
+      "rod": 176,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.03167829564653797,
+      "rms_tangent_spin": 11.940983601469894,
+      "mean_omega3": -0.03055023073111336,
+      "rms_total_angular_speed": 155.92264652605786,
+      "max_angular_component": 305.4425178365257,
+      "min_director_tangent_cosine": 0.9986403749754678,
+      "cached_material_stretch_range": [
+        0.879868634299181,
+        0.9055918884176285
+      ],
+      "max_shear_strain": 0.04547502801451796
+    },
+    {
+      "rod": 177,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.09608727188585604,
+      "rms_tangent_spin": 10.01351982978527,
+      "mean_omega3": -0.06528584295046916,
+      "rms_total_angular_speed": 112.2187553571158,
+      "max_angular_component": 243.50794778515132,
+      "min_director_tangent_cosine": 0.9993974026339002,
+      "cached_material_stretch_range": [
+        0.8772927491921408,
+        0.9054240887119821
+      ],
+      "max_shear_strain": 0.030617342283571304
+    },
+    {
+      "rod": 178,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.035669494448166715,
+      "rms_tangent_spin": 17.545942292332693,
+      "mean_omega3": 0.05340392874227788,
+      "rms_total_angular_speed": 185.11374440621296,
+      "max_angular_component": 403.67470373329866,
+      "min_director_tangent_cosine": 0.9991713535554279,
+      "cached_material_stretch_range": [
+        0.8750718432785688,
+        0.9029719425285839
+      ],
+      "max_shear_strain": 0.036423258711014955
+    },
+    {
+      "rod": 179,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.66855393471785,
+      "rms_tangent_spin": 23.77880587622414,
+      "mean_omega3": -0.9598918767462361,
+      "rms_total_angular_speed": 239.2001386755408,
+      "max_angular_component": 481.35239837016803,
+      "min_director_tangent_cosine": 0.9984061029718154,
+      "cached_material_stretch_range": [
+        0.8699826385090028,
+        0.9090570121062924
+      ],
+      "max_shear_strain": 0.051236272223555826
+    },
+    {
+      "rod": 18,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.004042767785987914,
+      "rms_tangent_spin": 0.07041359187090568,
+      "mean_omega3": 0.0052031653126343586,
+      "rms_total_angular_speed": 24.287929646151465,
+      "max_angular_component": 43.45243751512548,
+      "min_director_tangent_cosine": 0.9987935197480409,
+      "cached_material_stretch_range": [
+        0.9774263823783929,
+        1.0044821232178094
+      ],
+      "max_shear_strain": 0.04947370050370977
+    },
+    {
+      "rod": 180,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.20752906569250962,
+      "rms_tangent_spin": 1.069007960947454,
+      "mean_omega3": 0.1956150183659408,
+      "rms_total_angular_speed": 4.252480622576842,
+      "max_angular_component": 32.21031282362677,
+      "min_director_tangent_cosine": 0.9928130087224905,
+      "cached_material_stretch_range": [
+        0.8197848523224079,
+        1.0298032597510507
+      ],
+      "max_shear_strain": 0.09984406926576579
+    },
+    {
+      "rod": 181,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.4935747859914922,
+      "rms_tangent_spin": 6.5469769783050005,
+      "mean_omega3": 0.5622431338037274,
+      "rms_total_angular_speed": 225.03276074013007,
+      "max_angular_component": 2539.7780819630425,
+      "min_director_tangent_cosine": 0.9764476446876739,
+      "cached_material_stretch_range": [
+        0.812841771444104,
+        1.0387868518189527
+      ],
+      "max_shear_strain": 0.18065947588587486
+    },
+    {
+      "rod": 182,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.10722430216809518,
+      "rms_tangent_spin": 6.301819517354456,
+      "mean_omega3": 0.5348344886897007,
+      "rms_total_angular_speed": 140.46440803035415,
+      "max_angular_component": 1444.1823612456135,
+      "min_director_tangent_cosine": 0.9760487356877748,
+      "cached_material_stretch_range": [
+        0.8127503546171582,
+        1.0374029760136239
+      ],
+      "max_shear_strain": 0.18215945323190194
+    },
+    {
+      "rod": 183,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.2832192512732546,
+      "rms_tangent_spin": 5.54648075364563,
+      "mean_omega3": -0.17637373348173344,
+      "rms_total_angular_speed": 71.29856714142082,
+      "max_angular_component": 492.46562784237375,
+      "min_director_tangent_cosine": 0.9764550646752883,
+      "cached_material_stretch_range": [
+        0.8099498823447001,
+        1.0350263881812736
+      ],
+      "max_shear_strain": 0.18064553252554766
+    },
+    {
+      "rod": 184,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.6120254619520349,
+      "rms_tangent_spin": 6.304646657100925,
+      "mean_omega3": -0.5366487064657478,
+      "rms_total_angular_speed": 104.67277055676027,
+      "max_angular_component": 1031.3128733655142,
+      "min_director_tangent_cosine": 0.9760737515744641,
+      "cached_material_stretch_range": [
+        0.8094948777439916,
+        1.0348589684165086
+      ],
+      "max_shear_strain": 0.18208122650559672
+    },
+    {
+      "rod": 185,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.0544425831164275,
+      "rms_tangent_spin": 8.459222895690123,
+      "mean_omega3": 1.3869020146238051,
+      "rms_total_angular_speed": 114.84321250159513,
+      "max_angular_component": 1275.5538078156587,
+      "min_director_tangent_cosine": 0.9764324400866857,
+      "cached_material_stretch_range": [
+        0.8108485512022546,
+        1.0372147580181486
+      ],
+      "max_shear_strain": 0.18073333986618367
+    },
+    {
+      "rod": 186,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.19003499575632216,
+      "rms_tangent_spin": 6.7346476907521655,
+      "mean_omega3": -0.34294627506635333,
+      "rms_total_angular_speed": 44.64097676036665,
+      "max_angular_component": 262.5402916695813,
+      "min_director_tangent_cosine": 0.9760647211266602,
+      "cached_material_stretch_range": [
+        0.8099624950878367,
+        1.0373207678009249
+      ],
+      "max_shear_strain": 0.18210702744621923
+    },
+    {
+      "rod": 187,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.043540043100706624,
+      "rms_tangent_spin": 3.0693419200931644,
+      "mean_omega3": -0.3791668007348764,
+      "rms_total_angular_speed": 72.70884893727005,
+      "max_angular_component": 551.1927278011734,
+      "min_director_tangent_cosine": 0.9764496692646845,
+      "cached_material_stretch_range": [
+        0.8082696651632515,
+        1.034887959378183
+      ],
+      "max_shear_strain": 0.20509287184546413
+    },
+    {
+      "rod": 188,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.07681285572515142,
+      "rms_tangent_spin": 4.5139198366894915,
+      "mean_omega3": 0.025797880902952503,
+      "rms_total_angular_speed": 215.94666783005286,
+      "max_angular_component": 2242.4863168490756,
+      "min_director_tangent_cosine": 0.9760514585132021,
+      "cached_material_stretch_range": [
+        0.8093609954518874,
+        1.0348922332402761
+      ],
+      "max_shear_strain": 0.18214215351235005
+    },
+    {
+      "rod": 189,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 2.7542670880081044,
+      "rms_tangent_spin": 35.69612841111461,
+      "mean_omega3": 2.732695981303521,
+      "rms_total_angular_speed": 254.64091394540338,
+      "max_angular_component": 3978.5162745750395,
+      "min_director_tangent_cosine": 0.9988157292071015,
+      "cached_material_stretch_range": [
+        0.9267075713650388,
+        1.0358371911134845
+      ],
+      "max_shear_strain": 0.05641084041815478
+    },
+    {
+      "rod": 19,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.008594380075173122,
+      "rms_tangent_spin": 0.03705939299713764,
+      "mean_omega3": 0.00936565402489586,
+      "rms_total_angular_speed": 23.576795517924342,
+      "max_angular_component": 42.98800505926219,
+      "min_director_tangent_cosine": 0.998642992905013,
+      "cached_material_stretch_range": [
+        0.9751876821831312,
+        1.000295576645326
+      ],
+      "max_shear_strain": 0.05186272178755431
+    },
+    {
+      "rod": 190,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 2.805289574808888,
+      "rms_tangent_spin": 26.67722000520028,
+      "mean_omega3": 2.7969218183084905,
+      "rms_total_angular_speed": 104.56601111686497,
+      "max_angular_component": 749.1627691939547,
+      "min_director_tangent_cosine": 0.9989478780129042,
+      "cached_material_stretch_range": [
+        0.9274347603493224,
+        1.0261723443220436
+      ],
+      "max_shear_strain": 0.04267048126160274
+    },
+    {
+      "rod": 191,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -1.7092820270620332,
+      "rms_tangent_spin": 38.15761036923976,
+      "mean_omega3": -1.7164432115170523,
+      "rms_total_angular_speed": 90.6175021601423,
+      "max_angular_component": 678.4105848876085,
+      "min_director_tangent_cosine": 0.9990698905919961,
+      "cached_material_stretch_range": [
+        0.9286348395340588,
+        1.0362143097938064
+      ],
+      "max_shear_strain": 0.04097847587111014
+    },
+    {
+      "rod": 192,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.691042543479588,
+      "rms_tangent_spin": 18.41669203335898,
+      "mean_omega3": 1.7304581177642706,
+      "rms_total_angular_speed": 118.99739888684854,
+      "max_angular_component": 1306.2120322067203,
+      "min_director_tangent_cosine": 0.9991184381427124,
+      "cached_material_stretch_range": [
+        0.9298136030980343,
+        1.0288700756877276
+      ],
+      "max_shear_strain": 0.038993017717538964
+    },
+    {
+      "rod": 193,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.2691904994420509,
+      "rms_tangent_spin": 40.565967042896865,
+      "mean_omega3": 1.2725964712334095,
+      "rms_total_angular_speed": 114.21830534961256,
+      "max_angular_component": 771.819441015141,
+      "min_director_tangent_cosine": 0.9989499380002145,
+      "cached_material_stretch_range": [
+        0.9271104704819051,
+        1.0403940838447063
+      ],
+      "max_shear_strain": 0.04286496653940489
+    },
+    {
+      "rod": 194,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.36827773751857174,
+      "rms_tangent_spin": 40.828873882052235,
+      "mean_omega3": -0.36746318665378364,
+      "rms_total_angular_speed": 126.05862942626666,
+      "max_angular_component": 1299.8841613467785,
+      "min_director_tangent_cosine": 0.998798337743227,
+      "cached_material_stretch_range": [
+        0.9299917550730883,
+        1.0358176505279564
+      ],
+      "max_shear_strain": 0.04603890151682525
+    },
+    {
+      "rod": 195,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -5.78151202804714,
+      "rms_tangent_spin": 68.36200273947162,
+      "mean_omega3": -5.777787152149699,
+      "rms_total_angular_speed": 122.42929500102319,
+      "max_angular_component": 1204.1362316326145,
+      "min_director_tangent_cosine": 0.9991631778060431,
+      "cached_material_stretch_range": [
+        0.9300840348739728,
+        1.0325791579706363
+      ],
+      "max_shear_strain": 0.039099027722923785
+    },
+    {
+      "rod": 196,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -1.4313950612156385,
+      "rms_tangent_spin": 20.523168288759987,
+      "mean_omega3": -1.447438798920853,
+      "rms_total_angular_speed": 110.13621826239546,
+      "max_angular_component": 983.1777784073864,
+      "min_director_tangent_cosine": 0.9988345213287408,
+      "cached_material_stretch_range": [
+        0.928206032529215,
+        1.0349546355081483
+      ],
+      "max_shear_strain": 0.04572268927978156
+    },
+    {
+      "rod": 2,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0029614519936424963,
+      "rms_tangent_spin": 0.035733644926711806,
+      "mean_omega3": 0.0012314857873640095,
+      "rms_total_angular_speed": 23.53020437554109,
+      "max_angular_component": 39.78658892407232,
+      "min_director_tangent_cosine": 0.9989602900976173,
+      "cached_material_stretch_range": [
+        0.9789900113864349,
+        1.0079126840948653
+      ],
+      "max_shear_strain": 0.045922044501626874
+    },
+    {
+      "rod": 20,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.004140631600567999,
+      "rms_tangent_spin": 0.033822447421735305,
+      "mean_omega3": 0.0033973441181878563,
+      "rms_total_angular_speed": 22.147706374399018,
+      "max_angular_component": 45.18653836333094,
+      "min_director_tangent_cosine": 0.9988010543606249,
+      "cached_material_stretch_range": [
+        0.9752094453035934,
+        1.0009120404783183
+      ],
+      "max_shear_strain": 0.0487435288380348
+    },
+    {
+      "rod": 21,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.008048133814088115,
+      "rms_tangent_spin": 0.05315174751042349,
+      "mean_omega3": 0.008048120782711447,
+      "rms_total_angular_speed": 21.182760067571373,
+      "max_angular_component": 43.029129830746214,
+      "min_director_tangent_cosine": 0.998636266774521,
+      "cached_material_stretch_range": [
+        0.9749660195451756,
+        1.0017184620335564
+      ],
+      "max_shear_strain": 0.052318048711820775
+    },
+    {
+      "rod": 22,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.006342901935060275,
+      "rms_tangent_spin": 0.071900964779536,
+      "mean_omega3": 0.005927463438071959,
+      "rms_total_angular_speed": 22.299165107275126,
+      "max_angular_component": 45.25995901513911,
+      "min_director_tangent_cosine": 0.9987868906179143,
+      "cached_material_stretch_range": [
+        0.9739718278351578,
+        0.9983491181955227
+      ],
+      "max_shear_strain": 0.04901734937720225
+    },
+    {
+      "rod": 23,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.011717614635199974,
+      "rms_tangent_spin": 0.05334195327369383,
+      "mean_omega3": 0.004759883105661273,
+      "rms_total_angular_speed": 24.195305336998953,
+      "max_angular_component": 42.84974120603525,
+      "min_director_tangent_cosine": 0.9987879173402711,
+      "cached_material_stretch_range": [
+        0.9737976755556302,
+        0.9990370870468459
+      ],
+      "max_shear_strain": 0.0491001787984521
+    },
+    {
+      "rod": 24,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.006020331927706787,
+      "rms_tangent_spin": 0.05694704426341031,
+      "mean_omega3": 0.006405243917229189,
+      "rms_total_angular_speed": 24.315338498658612,
+      "max_angular_component": 42.622523665854814,
+      "min_director_tangent_cosine": 0.9986317474934747,
+      "cached_material_stretch_range": [
+        0.9737420992383381,
+        0.9948617066548655
+      ],
+      "max_shear_strain": 0.05217097457971271
+    },
+    {
+      "rod": 25,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.004142279374067032,
+      "rms_tangent_spin": 0.09012545329356002,
+      "mean_omega3": 0.003656889317881691,
+      "rms_total_angular_speed": 24.137041606337384,
+      "max_angular_component": 44.26159068172356,
+      "min_director_tangent_cosine": 0.9987928139204876,
+      "cached_material_stretch_range": [
+        0.9726124763439778,
+        0.9954123340226435
+      ],
+      "max_shear_strain": 0.04899668743846038
+    },
+    {
+      "rod": 26,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.004326849834756917,
+      "rms_tangent_spin": 0.06850939750585235,
+      "mean_omega3": 0.0038523461185378813,
+      "rms_total_angular_speed": 22.305076349762135,
+      "max_angular_component": 44.43353272521209,
+      "min_director_tangent_cosine": 0.9986239123715565,
+      "cached_material_stretch_range": [
+        0.9713516518439174,
+        0.995597253581765
+      ],
+      "max_shear_strain": 0.05201400271990478
+    },
+    {
+      "rod": 27,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.004322165296638282,
+      "rms_tangent_spin": 0.04956992796460791,
+      "mean_omega3": 0.005091472646322872,
+      "rms_total_angular_speed": 21.286841582619456,
+      "max_angular_component": 44.70942513822925,
+      "min_director_tangent_cosine": 0.9987790738835404,
+      "cached_material_stretch_range": [
+        0.9688538700764194,
+        0.9920051784686061
+      ],
+      "max_shear_strain": 0.04868942094467184
+    },
+    {
+      "rod": 28,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.005358113585870719,
+      "rms_tangent_spin": 0.08266118413377085,
+      "mean_omega3": 0.004471853825402711,
+      "rms_total_angular_speed": 20.199515742341553,
+      "max_angular_component": 42.01931689849714,
+      "min_director_tangent_cosine": 0.9987303730325602,
+      "cached_material_stretch_range": [
+        0.9724776407422652,
+        0.991599054324267
+      ],
+      "max_shear_strain": 0.04991379960473762
+    },
+    {
+      "rod": 29,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0024741746737003936,
+      "rms_tangent_spin": 0.10413073766294041,
+      "mean_omega3": 0.0020052605429481955,
+      "rms_total_angular_speed": 22.079526070779238,
+      "max_angular_component": 44.48019417579803,
+      "min_director_tangent_cosine": 0.9986066543913842,
+      "cached_material_stretch_range": [
+        0.9713149249835477,
+        0.9878503146845924
+      ],
+      "max_shear_strain": 0.05211501865847734
+    },
+    {
+      "rod": 3,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0033448579881078565,
+      "rms_tangent_spin": 0.03115508268030736,
+      "mean_omega3": 0.0008393366849889228,
+      "rms_total_angular_speed": 19.186568560322435,
+      "max_angular_component": 38.166996386773334,
+      "min_director_tangent_cosine": 0.9989329378191462,
+      "cached_material_stretch_range": [
+        0.9822079549946384,
+        1.0099942487370466
+      ],
+      "max_shear_strain": 0.04677418429045846
+    },
+    {
+      "rod": 30,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.003249463100498863,
+      "rms_tangent_spin": 0.07130435282301434,
+      "mean_omega3": 0.004624728624094467,
+      "rms_total_angular_speed": 20.69554011952074,
+      "max_angular_component": 45.749171510160835,
+      "min_director_tangent_cosine": 0.9987792229798287,
+      "cached_material_stretch_range": [
+        0.9700215879555841,
+        0.9859168694987697
+      ],
+      "max_shear_strain": 0.04864907214665346
+    },
+    {
+      "rod": 31,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0008067170741268267,
+      "rms_tangent_spin": 0.08236690478885343,
+      "mean_omega3": -0.001745075329220133,
+      "rms_total_angular_speed": 19.759675063767435,
+      "max_angular_component": 40.39584710339799,
+      "min_director_tangent_cosine": 0.9986158838750854,
+      "cached_material_stretch_range": [
+        0.9690446332058288,
+        0.9875233480062982
+      ],
+      "max_shear_strain": 0.05188008408907246
+    },
+    {
+      "rod": 32,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.003291580938823607,
+      "rms_tangent_spin": 0.08325596834631509,
+      "mean_omega3": 0.0039722628686218895,
+      "rms_total_angular_speed": 21.37604768193847,
+      "max_angular_component": 44.97150052968208,
+      "min_director_tangent_cosine": 0.9987758768931121,
+      "cached_material_stretch_range": [
+        0.9676133277713038,
+        0.9850735621748125
+      ],
+      "max_shear_strain": 0.048635971579077134
+    },
+    {
+      "rod": 33,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0010720665564896426,
+      "rms_tangent_spin": 0.0494591191286137,
+      "mean_omega3": 0.002897204150658203,
+      "rms_total_angular_speed": 23.373021238236834,
+      "max_angular_component": 42.98851811127013,
+      "min_director_tangent_cosine": 0.9987440130877804,
+      "cached_material_stretch_range": [
+        0.9689429903875124,
+        0.9832972778906617
+      ],
+      "max_shear_strain": 0.049276698047316936
+    },
+    {
+      "rod": 34,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.00021770242450832588,
+      "rms_tangent_spin": 0.08507213306741336,
+      "mean_omega3": -0.002583114862473417,
+      "rms_total_angular_speed": 20.443071215438472,
+      "max_angular_component": 44.574940086579616,
+      "min_director_tangent_cosine": 0.9985828260548454,
+      "cached_material_stretch_range": [
+        0.9678640039638364,
+        0.9806075633337391
+      ],
+      "max_shear_strain": 0.052020137166617145
+    },
+    {
+      "rod": 35,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.005998490926546349,
+      "rms_tangent_spin": 0.0651174524982829,
+      "mean_omega3": 0.004449398653960582,
+      "rms_total_angular_speed": 16.577330595381625,
+      "max_angular_component": 44.34859637743154,
+      "min_director_tangent_cosine": 0.9987581628687257,
+      "cached_material_stretch_range": [
+        0.9667929709168296,
+        0.9784535042032584
+      ],
+      "max_shear_strain": 0.048788143347473056
+    },
+    {
+      "rod": 36,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.004376561252651262,
+      "rms_tangent_spin": 0.05900858332845585,
+      "mean_omega3": -0.0034477979875756305,
+      "rms_total_angular_speed": 21.35888981794939,
+      "max_angular_component": 41.30297080575743,
+      "min_director_tangent_cosine": 0.9986311104098669,
+      "cached_material_stretch_range": [
+        0.9656659906559542,
+        0.9796070496918522
+      ],
+      "max_shear_strain": 0.051257584041079926
+    },
+    {
+      "rod": 37,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0021056186653643826,
+      "rms_tangent_spin": 0.07608844998875837,
+      "mean_omega3": 0.0022631943518005423,
+      "rms_total_angular_speed": 21.735273852940765,
+      "max_angular_component": 43.4874323341089,
+      "min_director_tangent_cosine": 0.998808247327365,
+      "cached_material_stretch_range": [
+        0.9646101625257465,
+        0.9770249651282102
+      ],
+      "max_shear_strain": 0.0477888820684991
+    },
+    {
+      "rod": 38,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0023232649775662456,
+      "rms_tangent_spin": 0.1348243442578594,
+      "mean_omega3": 0.0014987877841346163,
+      "rms_total_angular_speed": 19.128154355530608,
+      "max_angular_component": 40.711537449039604,
+      "min_director_tangent_cosine": 0.9987609679576489,
+      "cached_material_stretch_range": [
+        0.9649484958600775,
+        0.9752016258130013
+      ],
+      "max_shear_strain": 0.04859309211623898
+    },
+    {
+      "rod": 39,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0017344282522238387,
+      "rms_tangent_spin": 0.13739363153065284,
+      "mean_omega3": -0.0037221073453054246,
+      "rms_total_angular_speed": 21.31856397358814,
+      "max_angular_component": 43.75407997712683,
+      "min_director_tangent_cosine": 0.9986143198720101,
+      "cached_material_stretch_range": [
+        0.9645784965632819,
+        0.9736259719268724
+      ],
+      "max_shear_strain": 0.05126660778106814
+    },
+    {
+      "rod": 4,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0019637474113449716,
+      "rms_tangent_spin": 0.020610899410854026,
+      "mean_omega3": 0.0015975979821807435,
+      "rms_total_angular_speed": 22.76716357338001,
+      "max_angular_component": 42.77685656933558,
+      "min_director_tangent_cosine": 0.9987714413628099,
+      "cached_material_stretch_range": [
+        0.9820766674711625,
+        1.0092810330862891
+      ],
+      "max_shear_strain": 0.04989170507400232
+    },
+    {
+      "rod": 40,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0017928747443802095,
+      "rms_tangent_spin": 0.07627263106079617,
+      "mean_omega3": 0.0026398826741409554,
+      "rms_total_angular_speed": 22.676411420877848,
+      "max_angular_component": 40.10281789177837,
+      "min_director_tangent_cosine": 0.9987994136483426,
+      "cached_material_stretch_range": [
+        0.960996802305201,
+        0.9723199615643758
+      ],
+      "max_shear_strain": 0.04775425951810819
+    },
+    {
+      "rod": 41,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.005739764814774652,
+      "rms_tangent_spin": 0.08071115333860751,
+      "mean_omega3": -0.00554646380455729,
+      "rms_total_angular_speed": 19.375206645839967,
+      "max_angular_component": 43.67745382393933,
+      "min_director_tangent_cosine": 0.9986513925964047,
+      "cached_material_stretch_range": [
+        0.960125346478356,
+        0.971994964154912
+      ],
+      "max_shear_strain": 0.050467329562329424
+    },
+    {
+      "rod": 42,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0004925574234100255,
+      "rms_tangent_spin": 0.10950847752875398,
+      "mean_omega3": -0.00043706283601794985,
+      "rms_total_angular_speed": 20.69548225855344,
+      "max_angular_component": 39.470097241327956,
+      "min_director_tangent_cosine": 0.9988171827178842,
+      "cached_material_stretch_range": [
+        0.9605868114847469,
+        0.9703241979758395
+      ],
+      "max_shear_strain": 0.04733352436466024
+    },
+    {
+      "rod": 43,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.007146035978196426,
+      "rms_tangent_spin": 0.09540125029546771,
+      "mean_omega3": -0.0010612322421043319,
+      "rms_total_angular_speed": 17.982194236022423,
+      "max_angular_component": 43.7028963206086,
+      "min_director_tangent_cosine": 0.9987909886652924,
+      "cached_material_stretch_range": [
+        0.9599924321925677,
+        0.9691785295552885
+      ],
+      "max_shear_strain": 0.04771947345197738
+    },
+    {
+      "rod": 44,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0025293396414189026,
+      "rms_tangent_spin": 0.06948065434672573,
+      "mean_omega3": -0.006107605970334719,
+      "rms_total_angular_speed": 20.55236178810923,
+      "max_angular_component": 41.22638410889037,
+      "min_director_tangent_cosine": 0.9986499075339519,
+      "cached_material_stretch_range": [
+        0.9592552224934267,
+        0.9684344525319881
+      ],
+      "max_shear_strain": 0.050309490092629104
+    },
+    {
+      "rod": 45,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0015670573181182118,
+      "rms_tangent_spin": 0.11542631181880784,
+      "mean_omega3": 0.0008245259601008123,
+      "rms_total_angular_speed": 18.832192398385086,
+      "max_angular_component": 38.81178121178822,
+      "min_director_tangent_cosine": 0.9988224126818622,
+      "cached_material_stretch_range": [
+        0.9573144336234778,
+        0.9664209191397185
+      ],
+      "max_shear_strain": 0.046968109522640966
+    },
+    {
+      "rod": 46,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0014231085439112598,
+      "rms_tangent_spin": 0.07791728347053653,
+      "mean_omega3": -0.003094846627143713,
+      "rms_total_angular_speed": 19.813928461711363,
+      "max_angular_component": 40.00210080118478,
+      "min_director_tangent_cosine": 0.9986840511096762,
+      "cached_material_stretch_range": [
+        0.9556916351618786,
+        0.967211924548002
+      ],
+      "max_shear_strain": 0.04952164716443766
+    },
+    {
+      "rod": 47,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0030816908278139183,
+      "rms_tangent_spin": 0.12102673553045004,
+      "mean_omega3": -0.0014023506861929088,
+      "rms_total_angular_speed": 19.942670206042642,
+      "max_angular_component": 40.13587232740294,
+      "min_director_tangent_cosine": 0.9988495212651576,
+      "cached_material_stretch_range": [
+        0.9534851302856481,
+        0.9643805143385984
+      ],
+      "max_shear_strain": 0.04616122267858626
+    },
+    {
+      "rod": 48,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.002156391376050576,
+      "rms_tangent_spin": 0.1024386744871429,
+      "mean_omega3": -0.0014494917370126963,
+      "rms_total_angular_speed": 22.081591102749364,
+      "max_angular_component": 37.21825547621849,
+      "min_director_tangent_cosine": 0.9988286898743195,
+      "cached_material_stretch_range": [
+        0.953921693532929,
+        0.9633409241275147
+      ],
+      "max_shear_strain": 0.046554891231411946
+    },
+    {
+      "rod": 49,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.004541256794421814,
+      "rms_tangent_spin": 0.11205074114251812,
+      "mean_omega3": -0.0031594256915697333,
+      "rms_total_angular_speed": 22.113713790049218,
+      "max_angular_component": 38.3043155349113,
+      "min_director_tangent_cosine": 0.9986969785337607,
+      "cached_material_stretch_range": [
+        0.951875902448331,
+        0.9624630336726637
+      ],
+      "max_shear_strain": 0.04895513519296032
+    },
+    {
+      "rod": 5,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0006415643125238978,
+      "rms_tangent_spin": 0.07087340358053916,
+      "mean_omega3": 0.0004626208230394252,
+      "rms_total_angular_speed": 23.619829569208637,
+      "max_angular_component": 41.39579342969239,
+      "min_director_tangent_cosine": 0.998899013828096,
+      "cached_material_stretch_range": [
+        0.9816486023385299,
+        1.0091982351139006
+      ],
+      "max_shear_strain": 0.04708258673017437
+    },
+    {
+      "rod": 50,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0003398593430000409,
+      "rms_tangent_spin": 0.10746409047954529,
+      "mean_omega3": 0.0014990454537583957,
+      "rms_total_angular_speed": 17.18448560595319,
+      "max_angular_component": 38.50368271881145,
+      "min_director_tangent_cosine": 0.9988425018112278,
+      "cached_material_stretch_range": [
+        0.9517131651442318,
+        0.9604870715834296
+      ],
+      "max_shear_strain": 0.04618663190138556
+    },
+    {
+      "rod": 51,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0001559053985288654,
+      "rms_tangent_spin": 0.1727355244778454,
+      "mean_omega3": 0.0010562955107723565,
+      "rms_total_angular_speed": 17.347921785115417,
+      "max_angular_component": 39.55506071583902,
+      "min_director_tangent_cosine": 0.9987139801418053,
+      "cached_material_stretch_range": [
+        0.9493044724781281,
+        0.9605561060393021
+      ],
+      "max_shear_strain": 0.0486536403674273
+    },
+    {
+      "rod": 52,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0008407480151240772,
+      "rms_tangent_spin": 0.1303478023260064,
+      "mean_omega3": 0.0012567704862264301,
+      "rms_total_angular_speed": 18.103342599052656,
+      "max_angular_component": 39.244357410301674,
+      "min_director_tangent_cosine": 0.9988778434956622,
+      "cached_material_stretch_range": [
+        0.9488487168912038,
+        0.9576599213846093
+      ],
+      "max_shear_strain": 0.045395213496721765
+    },
+    {
+      "rod": 53,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -4.848863361954919e-05,
+      "rms_tangent_spin": 0.14154618485141215,
+      "mean_omega3": 0.001945774231274572,
+      "rms_total_angular_speed": 18.765970605697163,
+      "max_angular_component": 37.33302577775431,
+      "min_director_tangent_cosine": 0.9988835746408129,
+      "cached_material_stretch_range": [
+        0.9482022150127751,
+        0.9565699038963363
+      ],
+      "max_shear_strain": 0.04528751125250035
+    },
+    {
+      "rod": 54,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0019982428605249958,
+      "rms_tangent_spin": 0.10156292608302665,
+      "mean_omega3": -4.061857127863194e-05,
+      "rms_total_angular_speed": 21.585584814819086,
+      "max_angular_component": 36.76905837366084,
+      "min_director_tangent_cosine": 0.9987453167429304,
+      "cached_material_stretch_range": [
+        0.9469585395526873,
+        0.9554081776674879
+      ],
+      "max_shear_strain": 0.047943574499183836
+    },
+    {
+      "rod": 55,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.009122069133179412,
+      "rms_tangent_spin": 0.16158790228877243,
+      "mean_omega3": 0.0027254820550590086,
+      "rms_total_angular_speed": 19.40093286994886,
+      "max_angular_component": 39.22887845249733,
+      "min_director_tangent_cosine": 0.9989045631363409,
+      "cached_material_stretch_range": [
+        0.9440965362520538,
+        0.9531799682752078
+      ],
+      "max_shear_strain": 0.04468477739779736
+    },
+    {
+      "rod": 56,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.009776978842117106,
+      "rms_tangent_spin": 0.13276804558175298,
+      "mean_omega3": 0.0020245847243473697,
+      "rms_total_angular_speed": 19.986943188002734,
+      "max_angular_component": 37.041567430503505,
+      "min_director_tangent_cosine": 0.9987733130293733,
+      "cached_material_stretch_range": [
+        0.9432789262994649,
+        0.9532151317862123
+      ],
+      "max_shear_strain": 0.047119795137401985
+    },
+    {
+      "rod": 57,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -8.231200925003235e-07,
+      "rms_tangent_spin": 0.17893716282521074,
+      "mean_omega3": 0.004078000985853232,
+      "rms_total_angular_speed": 19.748060836993716,
+      "max_angular_component": 35.1520012114687,
+      "min_director_tangent_cosine": 0.9988985284106758,
+      "cached_material_stretch_range": [
+        0.9423315325617035,
+        0.9511904114728053
+      ],
+      "max_shear_strain": 0.04457781438380021
+    },
+    {
+      "rod": 58,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.012944872757669885,
+      "rms_tangent_spin": 0.18041860690342584,
+      "mean_omega3": 0.005668360869057717,
+      "rms_total_angular_speed": 20.94470300865553,
+      "max_angular_component": 35.951171536539036,
+      "min_director_tangent_cosine": 0.9989003058823647,
+      "cached_material_stretch_range": [
+        0.9416834628454085,
+        0.9515677551375166
+      ],
+      "max_shear_strain": 0.04458018157449617
+    },
+    {
+      "rod": 59,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.007148796430845236,
+      "rms_tangent_spin": 0.17830668297618396,
+      "mean_omega3": 0.0014248828876429933,
+      "rms_total_angular_speed": 19.978260152793535,
+      "max_angular_component": 37.19889137037627,
+      "min_director_tangent_cosine": 0.9987250862838617,
+      "cached_material_stretch_range": [
+        0.9409670827971159,
+        0.9536699178496214
+      ],
+      "max_shear_strain": 0.04807832664915409
+    },
+    {
+      "rod": 6,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.00416773145835388,
+      "rms_tangent_spin": 0.033665196205675055,
+      "mean_omega3": 0.003771232219169565,
+      "rms_total_angular_speed": 22.75086804569688,
+      "max_angular_component": 43.928071438528605,
+      "min_director_tangent_cosine": 0.9987291726394147,
+      "cached_material_stretch_range": [
+        0.9816955825762593,
+        1.0110719943259883
+      ],
+      "max_shear_strain": 0.05091053244082724
+    },
+    {
+      "rod": 60,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.010098281445171312,
+      "rms_tangent_spin": 0.17883200158957518,
+      "mean_omega3": 0.0034878794616741205,
+      "rms_total_angular_speed": 20.43852813488972,
+      "max_angular_component": 40.83668435569883,
+      "min_director_tangent_cosine": 0.9988348224748165,
+      "cached_material_stretch_range": [
+        0.9451457821168149,
+        0.9534658853473336
+      ],
+      "max_shear_strain": 0.04604130244368304
+    },
+    {
+      "rod": 61,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.00940976134248705,
+      "rms_tangent_spin": 0.25339797010445536,
+      "mean_omega3": 0.000935075525781047,
+      "rms_total_angular_speed": 19.393626564618195,
+      "max_angular_component": 41.96810413237007,
+      "min_director_tangent_cosine": 0.998490827671614,
+      "cached_material_stretch_range": [
+        0.9455073315245259,
+        0.964115339819039
+      ],
+      "max_shear_strain": 0.05287921600394947
+    },
+    {
+      "rod": 62,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.009068232208908344,
+      "rms_tangent_spin": 0.2547520006367677,
+      "mean_omega3": 0.002923364414094276,
+      "rms_total_angular_speed": 23.36125615516758,
+      "max_angular_component": 49.66356920440309,
+      "min_director_tangent_cosine": 0.9985252419698407,
+      "cached_material_stretch_range": [
+        0.9447282873943639,
+        0.9701389766516472
+      ],
+      "max_shear_strain": 0.05257507337339886
+    },
+    {
+      "rod": 63,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.04832658693857127,
+      "rms_tangent_spin": 0.14511263076404354,
+      "mean_omega3": 0.047918445326498846,
+      "rms_total_angular_speed": 0.4356877896656406,
+      "max_angular_component": 0.7168592801990027,
+      "min_director_tangent_cosine": 0.9999011843874128,
+      "cached_material_stretch_range": [
+        0.9611075833688885,
+        1.026896735111693
+      ],
+      "max_shear_strain": 0.014434278920394047
+    },
+    {
+      "rod": 64,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0655873292929469,
+      "rms_tangent_spin": 0.15935382037026044,
+      "mean_omega3": -0.06538214919721289,
+      "rms_total_angular_speed": 0.47391215528831115,
+      "max_angular_component": 0.7312566794184197,
+      "min_director_tangent_cosine": 0.9999883925967156,
+      "cached_material_stretch_range": [
+        0.961020584196435,
+        1.0263707805411102
+      ],
+      "max_shear_strain": 0.0046405929909868054
+    },
+    {
+      "rod": 65,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.019375041729120107,
+      "rms_tangent_spin": 0.12188481735812558,
+      "mean_omega3": 0.019453952605839726,
+      "rms_total_angular_speed": 0.414859964610659,
+      "max_angular_component": 0.7009491193274613,
+      "min_director_tangent_cosine": 0.9999837719880532,
+      "cached_material_stretch_range": [
+        0.9630756844797316,
+        1.026601262195132
+      ],
+      "max_shear_strain": 0.005489819472926755
+    },
+    {
+      "rod": 66,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.013765216369628528,
+      "rms_tangent_spin": 0.13952308686728304,
+      "mean_omega3": -0.013772972577756218,
+      "rms_total_angular_speed": 0.3769725016352749,
+      "max_angular_component": 0.7734483374702654,
+      "min_director_tangent_cosine": 0.999992714278538,
+      "cached_material_stretch_range": [
+        0.9617699618630767,
+        1.026697690910344
+      ],
+      "max_shear_strain": 0.003914756725661132
+    },
+    {
+      "rod": 67,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0555385303803307,
+      "rms_tangent_spin": 0.1373548325406768,
+      "mean_omega3": -0.05567254328302089,
+      "rms_total_angular_speed": 0.6012754260766132,
+      "max_angular_component": 1.005038843998818,
+      "min_director_tangent_cosine": 0.9999876922977203,
+      "cached_material_stretch_range": [
+        0.9681085113956919,
+        1.0267100076801894
+      ],
+      "max_shear_strain": 0.005092525574174685
+    },
+    {
+      "rod": 68,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.10002997065092836,
+      "rms_tangent_spin": 0.18850336310617447,
+      "mean_omega3": -0.10004095112317508,
+      "rms_total_angular_speed": 0.6646163548599653,
+      "max_angular_component": 1.0304649734932425,
+      "min_director_tangent_cosine": 0.9999975336218481,
+      "cached_material_stretch_range": [
+        0.9723351967719073,
+        1.0267522199357426
+      ],
+      "max_shear_strain": 0.002279802373603703
+    },
+    {
+      "rod": 69,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0437772354905643,
+      "rms_tangent_spin": 0.12012711700212508,
+      "mean_omega3": -0.04368045711355465,
+      "rms_total_angular_speed": 0.6219247833284729,
+      "max_angular_component": 1.0412329574581942,
+      "min_director_tangent_cosine": 0.9999994070173025,
+      "cached_material_stretch_range": [
+        0.9705525333766976,
+        1.0268124666795222
+      ],
+      "max_shear_strain": 0.001059593806859308
+    },
+    {
+      "rod": 7,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.002465357042711965,
+      "rms_tangent_spin": 0.0650376077871152,
+      "mean_omega3": 0.002278954479883188,
+      "rms_total_angular_speed": 17.86198424105731,
+      "max_angular_component": 33.5835792162913,
+      "min_director_tangent_cosine": 0.9988259825201833,
+      "cached_material_stretch_range": [
+        0.9851008266016519,
+        1.01194938488863
+      ],
+      "max_shear_strain": 0.048950633024280696
+    },
+    {
+      "rod": 70,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.003087675724300457,
+      "rms_tangent_spin": 0.1187349608854713,
+      "mean_omega3": -0.003036321188995053,
+      "rms_total_angular_speed": 0.7386426516611817,
+      "max_angular_component": 1.5188696156044472,
+      "min_director_tangent_cosine": 0.9999973804586004,
+      "cached_material_stretch_range": [
+        0.974621728137114,
+        1.0267137971973779
+      ],
+      "max_shear_strain": 0.0023516921555017277
+    },
+    {
+      "rod": 71,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.008191649990799958,
+      "rms_tangent_spin": 0.1547889324193079,
+      "mean_omega3": 0.008321390257692702,
+      "rms_total_angular_speed": 0.7572623956579849,
+      "max_angular_component": 1.338127282074199,
+      "min_director_tangent_cosine": 0.9999969311016272,
+      "cached_material_stretch_range": [
+        0.9740868418613317,
+        1.0268584421565161
+      ],
+      "max_shear_strain": 0.002548235867578046
+    },
+    {
+      "rod": 72,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.018850181366777224,
+      "rms_tangent_spin": 0.1672723373641622,
+      "mean_omega3": -0.018879134888802298,
+      "rms_total_angular_speed": 0.8194817480210479,
+      "max_angular_component": 1.3052628350783264,
+      "min_director_tangent_cosine": 0.9999978087357154,
+      "cached_material_stretch_range": [
+        0.9735821593166061,
+        1.0269061536259767
+      ],
+      "max_shear_strain": 0.002150818802568462
+    },
+    {
+      "rod": 73,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.03893549286037515,
+      "rms_tangent_spin": 0.18487166052958165,
+      "mean_omega3": -0.038822736401869895,
+      "rms_total_angular_speed": 0.9416884221284357,
+      "max_angular_component": 1.523403473735597,
+      "min_director_tangent_cosine": 0.9999974421909099,
+      "cached_material_stretch_range": [
+        0.9749624828007312,
+        1.0268868374302667
+      ],
+      "max_shear_strain": 0.0023182010319442005
+    },
+    {
+      "rod": 74,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.007630682924180995,
+      "rms_tangent_spin": 0.1256077031334613,
+      "mean_omega3": 0.007651867986692798,
+      "rms_total_angular_speed": 1.0204669794904195,
+      "max_angular_component": 1.9192656333533915,
+      "min_director_tangent_cosine": 0.9999989388172273,
+      "cached_material_stretch_range": [
+        0.9746482778540548,
+        1.0269239698488022
+      ],
+      "max_shear_strain": 0.0015004811777469568
+    },
+    {
+      "rod": 75,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.00146633974804087,
+      "rms_tangent_spin": 0.13268923151847192,
+      "mean_omega3": -0.0015707061728176986,
+      "rms_total_angular_speed": 1.0585767543825328,
+      "max_angular_component": 1.9444225869815097,
+      "min_director_tangent_cosine": 0.9999962891407103,
+      "cached_material_stretch_range": [
+        0.9746107000497559,
+        1.026728693120832
+      ],
+      "max_shear_strain": 0.002795532584041099
+    },
+    {
+      "rod": 76,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.00010073994835745337,
+      "rms_tangent_spin": 0.13324806509959222,
+      "mean_omega3": 1.0110015347744583e-06,
+      "rms_total_angular_speed": 1.1054146748271314,
+      "max_angular_component": 1.7639036664746641,
+      "min_director_tangent_cosine": 0.9999990245965933,
+      "cached_material_stretch_range": [
+        0.9737105173014097,
+        1.0268674815667103
+      ],
+      "max_shear_strain": 0.0014309877985571133
+    },
+    {
+      "rod": 77,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.014693468429632603,
+      "rms_tangent_spin": 0.17508189613638384,
+      "mean_omega3": 0.014757222314534876,
+      "rms_total_angular_speed": 1.019966154053539,
+      "max_angular_component": 2.3458680173343986,
+      "min_director_tangent_cosine": 0.9999986506779264,
+      "cached_material_stretch_range": [
+        0.97416161013419,
+        1.0267925234094502
+      ],
+      "max_shear_strain": 0.0016799901781938986
+    },
+    {
+      "rod": 78,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.0036339629293981545,
+      "rms_tangent_spin": 0.18324306112857153,
+      "mean_omega3": -0.0035304071669267217,
+      "rms_total_angular_speed": 1.468036233786361,
+      "max_angular_component": 2.4364635930472662,
+      "min_director_tangent_cosine": 0.9999961438595857,
+      "cached_material_stretch_range": [
+        0.9731217946594657,
+        1.0268058116208088
+      ],
+      "max_shear_strain": 0.002849985808605707
+    },
+    {
+      "rod": 79,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.006581764186923534,
+      "rms_tangent_spin": 0.1926182778052833,
+      "mean_omega3": -0.0064734115825095945,
+      "rms_total_angular_speed": 2.024996431376661,
+      "max_angular_component": 3.616152124815135,
+      "min_director_tangent_cosine": 0.999998413380789,
+      "cached_material_stretch_range": [
+        0.9720218466595018,
+        1.026749044865949
+      ],
+      "max_shear_strain": 0.0018325081065213868
+    },
+    {
+      "rod": 8,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.004010627630120158,
+      "rms_tangent_spin": 0.0774683653729443,
+      "mean_omega3": 0.00271796728659269,
+      "rms_total_angular_speed": 17.16216504453068,
+      "max_angular_component": 47.0062933722938,
+      "min_director_tangent_cosine": 0.9988084687749109,
+      "cached_material_stretch_range": [
+        0.9850244924664151,
+        1.0129149853775536
+      ],
+      "max_shear_strain": 0.049239384717900625
+    },
+    {
+      "rod": 80,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.005174155046430651,
+      "rms_tangent_spin": 0.14584107258828444,
+      "mean_omega3": -0.00514629328225481,
+      "rms_total_angular_speed": 2.240031080787895,
+      "max_angular_component": 3.9100081920220155,
+      "min_director_tangent_cosine": 0.9999992104663566,
+      "cached_material_stretch_range": [
+        0.9746432208104785,
+        1.026729635599005
+      ],
+      "max_shear_strain": 0.0012900934301273146
+    },
+    {
+      "rod": 81,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.019029153478383926,
+      "rms_tangent_spin": 0.2107472548633458,
+      "mean_omega3": -0.018697640431217386,
+      "rms_total_angular_speed": 2.3712565427546353,
+      "max_angular_component": 3.9949319997751416,
+      "min_director_tangent_cosine": 0.9999983193184065,
+      "cached_material_stretch_range": [
+        0.9708205519328071,
+        1.0268554047525664
+      ],
+      "max_shear_strain": 0.0018701083551979714
+    },
+    {
+      "rod": 82,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.010573471698224124,
+      "rms_tangent_spin": 0.23228608491400451,
+      "mean_omega3": -0.010032879527805936,
+      "rms_total_angular_speed": 3.4633162605437526,
+      "max_angular_component": 4.73599669725074,
+      "min_director_tangent_cosine": 0.9999975086748883,
+      "cached_material_stretch_range": [
+        0.972389955681225,
+        1.0268483724571416
+      ],
+      "max_shear_strain": 0.002303282166447219
+    },
+    {
+      "rod": 83,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.07241324735060739,
+      "rms_tangent_spin": 0.21863655659619974,
+      "mean_omega3": 0.0726481204925056,
+      "rms_total_angular_speed": 3.0724931670323574,
+      "max_angular_component": 5.381406618226009,
+      "min_director_tangent_cosine": 0.9999975287166634,
+      "cached_material_stretch_range": [
+        0.9726043862482643,
+        1.0267564112092222
+      ],
+      "max_shear_strain": 0.002314807795875605
+    },
+    {
+      "rod": 84,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.012031335212286947,
+      "rms_tangent_spin": 0.12613258891351362,
+      "mean_omega3": 0.011788647621574187,
+      "rms_total_angular_speed": 3.9615692948700834,
+      "max_angular_component": 6.130478632254221,
+      "min_director_tangent_cosine": 0.9999970733893802,
+      "cached_material_stretch_range": [
+        0.9684245993871529,
+        1.0267208833319783
+      ],
+      "max_shear_strain": 0.0024697539823383434
+    },
+    {
+      "rod": 85,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0016970148889115632,
+      "rms_tangent_spin": 0.18272910187081165,
+      "mean_omega3": 0.0026606383323431572,
+      "rms_total_angular_speed": 4.239177992169745,
+      "max_angular_component": 5.9794461200767515,
+      "min_director_tangent_cosine": 0.999996651414377,
+      "cached_material_stretch_range": [
+        0.9702799736385793,
+        1.0267491479248188
+      ],
+      "max_shear_strain": 0.002657303104689378
+    },
+    {
+      "rod": 86,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.018025041133847487,
+      "rms_tangent_spin": 0.2639592700492433,
+      "mean_omega3": 0.018990942862020948,
+      "rms_total_angular_speed": 5.815000449872576,
+      "max_angular_component": 8.75528784895141,
+      "min_director_tangent_cosine": 0.9999959041182677,
+      "cached_material_stretch_range": [
+        0.9723128141906159,
+        1.0268073940702465
+      ],
+      "max_shear_strain": 0.0029471104996127455
+    },
+    {
+      "rod": 87,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.04761030106711808,
+      "rms_tangent_spin": 0.3371994177003367,
+      "mean_omega3": 0.04959064021971508,
+      "rms_total_angular_speed": 5.504476106720841,
+      "max_angular_component": 11.586329965629822,
+      "min_director_tangent_cosine": 0.9999957959705517,
+      "cached_material_stretch_range": [
+        0.9703392470832285,
+        1.0268775775949257
+      ],
+      "max_shear_strain": 0.0030221014999617054
+    },
+    {
+      "rod": 88,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.024365207504882913,
+      "rms_tangent_spin": 0.26895841717910013,
+      "mean_omega3": 0.026252998995460596,
+      "rms_total_angular_speed": 7.580178356838475,
+      "max_angular_component": 11.99667032587578,
+      "min_director_tangent_cosine": 0.9999959346169052,
+      "cached_material_stretch_range": [
+        0.9686875954083397,
+        1.0267192615041527
+      ],
+      "max_shear_strain": 0.0028868503514200773
+    },
+    {
+      "rod": 89,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.045439755957664085,
+      "rms_tangent_spin": 0.18022828333052157,
+      "mean_omega3": -0.04231423128276762,
+      "rms_total_angular_speed": 6.371696096395945,
+      "max_angular_component": 9.823009312839707,
+      "min_director_tangent_cosine": 0.9999963847414322,
+      "cached_material_stretch_range": [
+        0.97272997106449,
+        1.0268319196193905
+      ],
+      "max_shear_strain": 0.0027071241103779013
+    },
+    {
+      "rod": 9,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.005297495726868202,
+      "rms_tangent_spin": 0.04122818482247512,
+      "mean_omega3": 0.005857684441052998,
+      "rms_total_angular_speed": 23.693853807071363,
+      "max_angular_component": 44.718185186103824,
+      "min_director_tangent_cosine": 0.9986780297499278,
+      "cached_material_stretch_range": [
+        0.9836265354338014,
+        1.0100420226780111
+      ],
+      "max_shear_strain": 0.05161145961185514
+    },
+    {
+      "rod": 90,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.021264879351064934,
+      "rms_tangent_spin": 0.4353771181617063,
+      "mean_omega3": -0.01462774149418806,
+      "rms_total_angular_speed": 11.037129488703311,
+      "max_angular_component": 22.897584930221363,
+      "min_director_tangent_cosine": 0.9999971243714377,
+      "cached_material_stretch_range": [
+        0.9707628272950539,
+        1.0267937149853097
+      ],
+      "max_shear_strain": 0.0024552165538721457
+    },
+    {
+      "rod": 91,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.058169731753558176,
+      "rms_tangent_spin": 0.2951179119506941,
+      "mean_omega3": -0.046294975044319085,
+      "rms_total_angular_speed": 11.993167566501517,
+      "max_angular_component": 21.391262391307436,
+      "min_director_tangent_cosine": 0.9999913942235765,
+      "cached_material_stretch_range": [
+        0.9699985937006852,
+        1.02687648346754
+      ],
+      "max_shear_strain": 0.004258751197139638
+    },
+    {
+      "rod": 92,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.06867533679260304,
+      "rms_tangent_spin": 0.42573144359073023,
+      "mean_omega3": -0.059950530178738706,
+      "rms_total_angular_speed": 17.25713715991073,
+      "max_angular_component": 37.217567717101225,
+      "min_director_tangent_cosine": 0.9999966219341604,
+      "cached_material_stretch_range": [
+        0.9700869254830166,
+        1.0268948534385842
+      ],
+      "max_shear_strain": 0.002701621581459476
+    },
+    {
+      "rod": 93,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.04930211638253324,
+      "rms_tangent_spin": 0.5247681743713652,
+      "mean_omega3": -0.036390699668047664,
+      "rms_total_angular_speed": 14.920107964792308,
+      "max_angular_component": 22.498995408882195,
+      "min_director_tangent_cosine": 0.9999902618809108,
+      "cached_material_stretch_range": [
+        0.967689566894997,
+        1.0268048779911654
+      ],
+      "max_shear_strain": 0.004535680473521348
+    },
+    {
+      "rod": 94,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.025478708669174212,
+      "rms_tangent_spin": 0.5183818131552835,
+      "mean_omega3": 0.03725135053365421,
+      "rms_total_angular_speed": 25.270222197092433,
+      "max_angular_component": 35.14461733367964,
+      "min_director_tangent_cosine": 0.9999826970499456,
+      "cached_material_stretch_range": [
+        0.9692577897397124,
+        1.0267664087979242
+      ],
+      "max_shear_strain": 0.0059652665860389425
+    },
+    {
+      "rod": 95,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.12807836723602578,
+      "rms_tangent_spin": 0.4105657665753584,
+      "mean_omega3": -0.11030734112844691,
+      "rms_total_angular_speed": 19.501213711880204,
+      "max_angular_component": 37.226347228831806,
+      "min_director_tangent_cosine": 0.999968303296009,
+      "cached_material_stretch_range": [
+        0.9676252061915758,
+        1.0267163015200933
+      ],
+      "max_shear_strain": 0.008204211930703413
+    },
+    {
+      "rod": 96,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.10751275273082547,
+      "rms_tangent_spin": 0.7384157922837818,
+      "mean_omega3": 0.1468593957776924,
+      "rms_total_angular_speed": 24.180509047021694,
+      "max_angular_component": 45.04427467957698,
+      "min_director_tangent_cosine": 0.9999815911292003,
+      "cached_material_stretch_range": [
+        0.958524487219493,
+        1.0268522893074687
+      ],
+      "max_shear_strain": 0.006121106750723232
+    },
+    {
+      "rod": 97,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.08042999427247922,
+      "rms_tangent_spin": 0.878993573127849,
+      "mean_omega3": 0.11217956225668076,
+      "rms_total_angular_speed": 24.744426545523424,
+      "max_angular_component": 49.2925069274803,
+      "min_director_tangent_cosine": 0.999958249606085,
+      "cached_material_stretch_range": [
+        0.9603732133875994,
+        1.0269154767118107
+      ],
+      "max_shear_strain": 0.009353289745008727
+    },
+    {
+      "rod": 98,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.02734573210875981,
+      "rms_tangent_spin": 0.8959041132421269,
+      "mean_omega3": 0.0038257059894376334,
+      "rms_total_angular_speed": 31.889194748411818,
+      "max_angular_component": 53.343708296028694,
+      "min_director_tangent_cosine": 0.9998085585742404,
+      "cached_material_stretch_range": [
+        0.9413505677273624,
+        1.0262743759986896
+      ],
+      "max_shear_strain": 0.018491665075616108
+    },
+    {
+      "rod": 99,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 0.0444038533217145,
+      "rms_tangent_spin": 1.2426107816848382,
+      "mean_omega3": -0.012551253673780804,
+      "rms_total_angular_speed": 38.038806630100446,
+      "max_angular_component": 77.04268217536006,
+      "min_director_tangent_cosine": 0.9975317540181529,
+      "cached_material_stretch_range": [
+        0.9297074272594872,
+        0.9690891391275066
+      ],
+      "max_shear_strain": 0.06755964630270894
+    }
+  ],
+  "global_min_director_tangent_cosine": 0.9760487356877748,
+  "global_cached_material_stretch_range": [
+    0.8062889575991831,
+    1.0403940838447063
+  ],
+  "global_max_shear_strain": 0.20509287184546413,
+  "largest_abs_mean_tangent_spin": 5.78151202804714,
+  "largest_rms_tangent_spin": 68.36200273947162,
+  "top_mean_spin": [
+    {
+      "rod": 195,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -5.78151202804714,
+      "rms_tangent_spin": 68.36200273947162,
+      "mean_omega3": -5.777787152149699,
+      "rms_total_angular_speed": 122.42929500102319,
+      "max_angular_component": 1204.1362316326145,
+      "min_director_tangent_cosine": 0.9991631778060431,
+      "cached_material_stretch_range": [
+        0.9300840348739728,
+        1.0325791579706363
+      ],
+      "max_shear_strain": 0.039099027722923785
+    },
+    {
+      "rod": 190,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 2.805289574808888,
+      "rms_tangent_spin": 26.67722000520028,
+      "mean_omega3": 2.7969218183084905,
+      "rms_total_angular_speed": 104.56601111686497,
+      "max_angular_component": 749.1627691939547,
+      "min_director_tangent_cosine": 0.9989478780129042,
+      "cached_material_stretch_range": [
+        0.9274347603493224,
+        1.0261723443220436
+      ],
+      "max_shear_strain": 0.04267048126160274
+    },
+    {
+      "rod": 189,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 2.7542670880081044,
+      "rms_tangent_spin": 35.69612841111461,
+      "mean_omega3": 2.732695981303521,
+      "rms_total_angular_speed": 254.64091394540338,
+      "max_angular_component": 3978.5162745750395,
+      "min_director_tangent_cosine": 0.9988157292071015,
+      "cached_material_stretch_range": [
+        0.9267075713650388,
+        1.0358371911134845
+      ],
+      "max_shear_strain": 0.05641084041815478
+    },
+    {
+      "rod": 166,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.7845935958137118,
+      "rms_tangent_spin": 19.67657790709141,
+      "mean_omega3": 1.077136063419038,
+      "rms_total_angular_speed": 298.19752240106357,
+      "max_angular_component": 599.5508024886202,
+      "min_director_tangent_cosine": 0.9965463900212922,
+      "cached_material_stretch_range": [
+        0.8406480242187563,
+        0.8915964503219737
+      ],
+      "max_shear_strain": 0.07177414642367051
+    },
+    {
+      "rod": 191,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -1.7092820270620332,
+      "rms_tangent_spin": 38.15761036923976,
+      "mean_omega3": -1.7164432115170523,
+      "rms_total_angular_speed": 90.6175021601423,
+      "max_angular_component": 678.4105848876085,
+      "min_director_tangent_cosine": 0.9990698905919961,
+      "cached_material_stretch_range": [
+        0.9286348395340588,
+        1.0362143097938064
+      ],
+      "max_shear_strain": 0.04097847587111014
+    },
+    {
+      "rod": 192,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.691042543479588,
+      "rms_tangent_spin": 18.41669203335898,
+      "mean_omega3": 1.7304581177642706,
+      "rms_total_angular_speed": 118.99739888684854,
+      "max_angular_component": 1306.2120322067203,
+      "min_director_tangent_cosine": 0.9991184381427124,
+      "cached_material_stretch_range": [
+        0.9298136030980343,
+        1.0288700756877276
+      ],
+      "max_shear_strain": 0.038993017717538964
+    },
+    {
+      "rod": 196,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -1.4313950612156385,
+      "rms_tangent_spin": 20.523168288759987,
+      "mean_omega3": -1.447438798920853,
+      "rms_total_angular_speed": 110.13621826239546,
+      "max_angular_component": 983.1777784073864,
+      "min_director_tangent_cosine": 0.9988345213287408,
+      "cached_material_stretch_range": [
+        0.928206032529215,
+        1.0349546355081483
+      ],
+      "max_shear_strain": 0.04572268927978156
+    },
+    {
+      "rod": 193,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.2691904994420509,
+      "rms_tangent_spin": 40.565967042896865,
+      "mean_omega3": 1.2725964712334095,
+      "rms_total_angular_speed": 114.21830534961256,
+      "max_angular_component": 771.819441015141,
+      "min_director_tangent_cosine": 0.9989499380002145,
+      "cached_material_stretch_range": [
+        0.9271104704819051,
+        1.0403940838447063
+      ],
+      "max_shear_strain": 0.04286496653940489
+    },
+    {
+      "rod": 185,
+      "ring": false,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": 1.0544425831164275,
+      "rms_tangent_spin": 8.459222895690123,
+      "mean_omega3": 1.3869020146238051,
+      "rms_total_angular_speed": 114.84321250159513,
+      "max_angular_component": 1275.5538078156587,
+      "min_director_tangent_cosine": 0.9764324400866857,
+      "cached_material_stretch_range": [
+        0.8108485512022546,
+        1.0372147580181486
+      ],
+      "max_shear_strain": 0.18073333986618367
+    },
+    {
+      "rod": 169,
+      "ring": true,
+      "time": 5.000009999895295,
+      "mean_tangent_spin": -0.9398336319778476,
+      "rms_tangent_spin": 16.929804932823927,
+      "mean_omega3": -1.081064104180426,
+      "rms_total_angular_speed": 283.36965820610686,
+      "max_angular_component": 617.5545529757399,
+      "min_director_tangent_cosine": 0.9975777166440354,
+      "cached_material_stretch_range": [
+        0.8308468347227786,
+        0.8839448456391545
+      ],
+      "max_shear_strain": 0.06270757282223446
+    }
+  ],
+  "scope": "Endpoint centerline tangents reconstructed from positions. Includes ring, straight and helical rods. Local spin is distinct from whole-arm rigid rotation or transverse bending motion."
+}

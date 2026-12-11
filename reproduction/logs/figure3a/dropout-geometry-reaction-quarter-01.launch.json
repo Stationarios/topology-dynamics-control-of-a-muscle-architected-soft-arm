@@ -1,0 +1,7 @@
+{
+  "status": "launched",
+  "pid": 153660,
+  "step_divisor": "4",
+  "stop": "3.64",
+  "run": "dropout-geometry-reaction-quarter-01"
+}

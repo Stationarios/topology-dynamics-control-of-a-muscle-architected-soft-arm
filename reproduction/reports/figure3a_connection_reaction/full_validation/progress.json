@@ -1,0 +1,22 @@
+{
+  "coarse": {
+    "status": "completed",
+    "time": 5.000009999895295,
+    "steps": 140000
+  },
+  "half": {
+    "status": "completed",
+    "time": 3.8100099999403456,
+    "steps": 42000
+  },
+  "quarter": {
+    "status": "completed",
+    "time": 3.6400099999467814,
+    "steps": 16000
+  },
+  "eighth": {
+    "status": "completed",
+    "time": 3.6400099999609923,
+    "steps": 32000
+  }
+}

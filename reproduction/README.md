@@ -92,3 +92,6 @@ Figure3a local stiffening-wave weakness: scale 0.5 completed; scale 0 stopped in
 - [Minimal rotation laboratory](minimal_models/rotation/index.html): adjustable reduced equation with Chinese explanatory text, analytic solution and two numerical methods.
 
 Loose launcher stdout/stderr logs, batch-state JSON and launch records are stored under `logs/CASE/`. [Log index](logs/README.md) documents the layout and the relocation manifest. Figure3a's recent progress logs are `logs/figure3a/dropout-diagnostic-01.*.log`, `dropout-halfstep-01.*.log` and `dropout-gyro-midpoint-01.*.log`. Existing per-run compute and chain-stage logs remain within their run directories. Shared batch dispatchers write to the case log folder. The historical one-shot handoff script is `common/overnight_handoff.ps1`.
+
+
+Figure3a connection-reaction experiment: the four-node geometric reaction passed algebraic checks and a 40 ms complete-model test with reduced pre-existing spin. The full 3.6-5 s continuation and three time-step controls completed. The source-driven high-spin plateau is removed; quantitative whole-trajectory convergence is not established. [Validation results](reports/geometry_reaction_validation.md). [Experiment record](reports/figure3a_connection_reaction.md).
